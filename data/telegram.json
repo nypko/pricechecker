@@ -66,7 +66,7 @@
   },
   "honor-robot-phone": {
    "left": "",
-   "ref": 1666.17
+   "ref": 1667.13
   },
   "huawei-mate-80": {
    "left": "import tax",
@@ -98,7 +98,7 @@
   },
   "huawei-mate-x7": {
    "left": "",
-   "ref": 1881.21
+   "ref": 1882.17
   },
   "huawei-mate-x8": {
    "left": "shipping and import tax",
@@ -106,7 +106,7 @@
   },
   "huawei-mate-xt-2-ultimate-design": {
    "left": "",
-   "ref": 3602.49
+   "ref": 3603.45
   },
   "huawei-pura-80-ultra": {
    "left": "",
@@ -138,7 +138,7 @@
   },
   "huawei-pura-x-max": {
    "left": "",
-   "ref": 1666.17
+   "ref": 1667.13
   },
   "huawei-pura-x-view": {
    "left": "",
@@ -549,5 +549,5 @@
    "ref": 876.09
   }
  },
- "updated": "2026-11-28T23:24:30Z"
+ "updated": "2026-11-29T04:24:27Z"
 }

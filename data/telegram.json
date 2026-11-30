@@ -2,7 +2,7 @@
  "phones": {
   "apple-iphone-18-pro": {
    "left": "",
-   "ref": 1419.95
+   "ref": 1420.95
   },
   "apple-iphone-18-pro-max": {
    "left": "",
@@ -10,7 +10,7 @@
   },
   "apple-iphone-duo": {
    "left": "",
-   "ref": 2632.89
+   "ref": 2300.95
   },
   "google-pixel-10-pro": {
    "left": "",
@@ -38,7 +38,7 @@
   },
   "honor-magic-8-pro": {
    "left": "",
-   "ref": 892.41
+   "ref": 894.33
   },
   "honor-magic-8-pro-air": {
    "left": "import tax",
@@ -62,11 +62,11 @@
   },
   "honor-magic-v6": {
    "left": "",
-   "ref": 1370.49
+   "ref": 1372.41
   },
   "honor-robot-phone": {
    "left": "",
-   "ref": 1667.13
+   "ref": 1669.05
   },
   "huawei-mate-80": {
    "left": "import tax",
@@ -78,7 +78,7 @@
   },
   "huawei-mate-80-pro-max": {
    "left": "",
-   "ref": 1128.57
+   "ref": 1130.49
   },
   "huawei-mate-90": {
    "left": "import tax",
@@ -90,15 +90,15 @@
   },
   "huawei-mate-90-pro-max": {
    "left": "",
-   "ref": 1568.25
+   "ref": 1570.17
   },
   "huawei-mate-90-rs": {
    "left": "",
-   "ref": 2138.49
+   "ref": 2142.33
   },
   "huawei-mate-x7": {
    "left": "",
-   "ref": 1882.17
+   "ref": 1884.09
   },
   "huawei-mate-x8": {
    "left": "shipping and import tax",
@@ -106,11 +106,11 @@
   },
   "huawei-mate-xt-2-ultimate-design": {
    "left": "",
-   "ref": 3603.45
+   "ref": 3608.25
   },
   "huawei-pura-80-ultra": {
    "left": "",
-   "ref": 1348.41
+   "ref": 1350.33
   },
   "huawei-pura-90": {
    "left": "import tax",
@@ -126,23 +126,23 @@
   },
   "huawei-pura-90-pro-max": {
    "left": "",
-   "ref": 1064.25
+   "ref": 1066.17
   },
   "huawei-pura-90s-pro": {
    "left": "",
-   "ref": 901.05
+   "ref": 902.01
   },
   "huawei-pura-90s-pro-max": {
    "left": "",
-   "ref": 1040.25
+   "ref": 1041.21
   },
   "huawei-pura-x-max": {
    "left": "",
-   "ref": 1667.13
+   "ref": 1669.05
   },
   "huawei-pura-x-view": {
    "left": "",
-   "ref": 1064.25
+   "ref": 1066.17
   },
   "iqoo-15": {
    "left": "",
@@ -174,7 +174,7 @@
   },
   "oneplus-16": {
    "left": "",
-   "ref": 1051.77
+   "ref": 1053.69
   },
   "oppo-find-n5": {
    "left": "",
@@ -190,7 +190,7 @@
   },
   "oppo-find-x10-e": {
    "left": "import tax",
-   "ref": 878.51
+   "ref": 879.59
   },
   "oppo-find-x10-pro-max": {
    "left": "",
@@ -414,6 +414,12 @@
     "eur": 1376.95,
     "slug": "apple-iphone-18-pro",
     "was": 1420.95
+   },
+   {
+    "at": "2026-11-30T04:10:24Z",
+    "eur": 2300.95,
+    "slug": "apple-iphone-duo",
+    "was": 2632.89
    }
   ],
   "realme-gt-8-pro": {
@@ -422,7 +428,7 @@
   },
   "redmagic-12-pro-plus": {
    "left": "",
-   "ref": 1148.73
+   "ref": 1149.69
   },
   "redmi-k100-pro": {
    "left": "",
@@ -462,7 +468,7 @@
   },
   "sony-xperia-1-viii": {
    "left": "",
-   "ref": 1430.01
+   "ref": 1431.93
   },
   "vivo-x-fold-6": {
    "left": "",
@@ -474,7 +480,7 @@
   },
   "vivo-x300-fe": {
    "left": "",
-   "ref": 967.29
+   "ref": 968.25
   },
   "vivo-x300-pro": {
    "left": "",
@@ -530,7 +536,7 @@
   },
   "xiaomi-17t-pro": {
    "left": "",
-   "ref": 752.25
+   "ref": 753.21
   },
   "xiaomi-18-fold": {
    "left": "",
@@ -546,8 +552,8 @@
   },
   "xiaomi-mix-flip-2": {
    "left": "",
-   "ref": 876.09
+   "ref": 877.05
   }
  },
- "updated": "2026-11-29T04:24:27Z"
+ "updated": "2026-11-30T04:10:25Z"
 }

@@ -163,6 +163,22 @@
 1729.0,
 1
 ],
+"aduk|huawei-mate-x8|china|12/256": [
+1899.0,
+1
+],
+"aduk|huawei-mate-x8|china|12/512": [
+2099.0,
+1
+],
+"aduk|huawei-mate-x8|china|16/1024": [
+2549.0,
+1
+],
+"aduk|huawei-mate-x8|china|16/512": [
+2299.0,
+1
+],
 "aduk|huawei-mate-xt-2-ultimate-design|china|16/1024": [
 3899.0,
 1
@@ -660,99 +676,99 @@
 1
 ],
 "averagedad|apple-iphone-duo|china|12/1024": [
-4403.0,
+4382.0,
 1
 ],
 "averagedad|apple-iphone-duo|china|12/256": [
-3068.0,
+3054.0,
 1
 ],
 "averagedad|apple-iphone-duo|china|12/512": [
-3736.0,
+3718.0,
 1
 ],
 "averagedad|honor-magic-8-pro-air|china|12/256": [
-827.0,
+823.0,
 1
 ],
 "averagedad|honor-magic-8-pro-air|china|16/1024": [
-1037.0,
+1033.0,
 1
 ],
 "averagedad|honor-magic-8-pro-air|china|16/512": [
-957.0,
+953.0,
 1
 ],
 "averagedad|honor-magic-8-pro|china|12/256": [
-1027.0,
+1022.0,
 1
 ],
 "averagedad|honor-magic-8-pro|china|16/1024": [
-1187.0,
+1181.0,
 1
 ],
 "averagedad|honor-magic-8-pro|china|16/512": [
-1107.0,
+1102.0,
 1
 ],
 "averagedad|honor-magic-8-pro|global|12/512": [
-1133.0,
+1128.0,
 1
 ],
 "averagedad|honor-magic-8-pro|global|16/1024": [
-1267.0,
+1261.0,
 1
 ],
 "averagedad|honor-magic-9-pro-max|china|12/256": [
-1200.0,
+1195.0,
 1
 ],
 "averagedad|honor-magic-9-pro-max|china|12/512": [
-1294.0,
+1288.0,
 1
 ],
 "averagedad|honor-magic-9-pro-max|china|16/1024": [
-1467.0,
+1460.0,
 1
 ],
 "averagedad|honor-magic-9-pro-max|china|16/512": [
-1374.0,
+1367.0,
 1
 ],
 "averagedad|honor-magic-9-pro-max|global|12/512": [
-1601.0,
+1593.0,
 1
 ],
 "averagedad|honor-magic-9-pro-max|global|16/1024": [
-2134.0,
+2124.0,
 1
 ],
 "averagedad|honor-magic-v6|china|12/256": [
-1574.0,
+1567.0,
 1
 ],
 "averagedad|honor-magic-v6|china|16/1024": [
-2001.0,
+1992.0,
 1
 ],
 "averagedad|honor-magic-v6|china|16/512": [
-1841.0,
+1832.0,
 1
 ],
 "averagedad|honor-magic-v6|global|16/1024": [
-1867.0,
+1859.0,
 1
 ],
 "averagedad|honor-magic-v6|global|16/512": [
-1734.0,
+1726.0,
 1
 ],
 "averagedad|honor-robot-phone|china|12/512": [
-1734.0,
+1726.0,
 1
 ],
 "averagedad|honor-robot-phone|china|16/1024": [
-2001.0,
+1992.0,
 1
 ],
 "averagedad|huawei-mate-80-pro-max|china|16/1024": [
@@ -776,67 +792,83 @@
 1
 ],
 "averagedad|huawei-mate-90-pro-max|china|12/512": [
-1841.0,
+1832.0,
 1
 ],
 "averagedad|huawei-mate-90-pro-max|china|16/1024": [
-2468.0,
+2456.0,
 1
 ],
 "averagedad|huawei-mate-90-pro-max|china|16/512": [
-2001.0,
+1992.0,
 1
 ],
 "averagedad|huawei-mate-90-rs|china|16/1024": [
-3002.0,
+2988.0,
 1
 ],
 "averagedad|huawei-mate-90-rs|china|16/2048": [
-3602.0,
+3585.0,
 1
 ],
 "averagedad|huawei-mate-90-rs|china|16/512": [
-2535.0,
+2523.0,
 1
 ],
 "averagedad|huawei-mate-x7|china|12/512": [
-2535.0,
+2523.0,
 1
 ],
 "averagedad|huawei-mate-x7|china|16/1024": [
-2868.0,
+2855.0,
 1
 ],
 "averagedad|huawei-mate-x7|china|16/512": [
-2668.0,
+2656.0,
 1
 ],
 "averagedad|huawei-mate-x7|china|20/1024": [
-3068.0,
+3054.0,
 1
 ],
 "averagedad|huawei-mate-x7|global|16/512": [
-2268.0,
+2257.0,
+1
+],
+"averagedad|huawei-mate-x8|china|12/256": [
+2523.0,
+1
+],
+"averagedad|huawei-mate-x8|china|12/512": [
+2789.0,
+1
+],
+"averagedad|huawei-mate-x8|china|16/1024": [
+3386.0,
+1
+],
+"averagedad|huawei-mate-x8|china|16/512": [
+3054.0,
 1
 ],
 "averagedad|huawei-mate-xt-2-ultimate-design|china|16/1024": [
-5204.0,
+5179.0,
 1
 ],
 "averagedad|huawei-mate-xt-2-ultimate-design|china|16/2048": [
-7005.0,
+6973.0,
 1
 ],
 "averagedad|huawei-mate-xt-2-ultimate-design|china|16/256": [
-4336.0,
+4316.0,
 1
 ],
 "averagedad|huawei-mate-xt-2-ultimate-design|china|16/512": [
-4803.0,
+4781.0,
 1
 ],
 "averagedad|huawei-pura-80-ultra|china|16/1024": [
-1667.0,
+1659.0,
 1
 ],
 "averagedad|huawei-pura-80-ultra|global|16/1024": [
@@ -844,75 +876,75 @@
 1
 ],
 "averagedad|huawei-pura-80-ultra|global|16/512": [
-1534.0,
+1527.0,
 1
 ],
 "averagedad|huawei-pura-90-pro-max|china|12/256": [
-1227.0,
+1221.0,
 1
 ],
 "averagedad|huawei-pura-90-pro-max|china|16/1024": [
-1587.0,
+1580.0,
 1
 ],
 "averagedad|huawei-pura-90-pro-max|china|16/512": [
-1440.0,
+1434.0,
 1
 ],
 "averagedad|huawei-pura-90-pro|china|12/256": [
-1093.0,
+1088.0,
 1
 ],
 "averagedad|huawei-pura-90-pro|china|16/1024": [
-1440.0,
+1434.0,
 1
 ],
 "averagedad|huawei-pura-90-pro|china|16/512": [
-1227.0,
+1221.0,
 1
 ],
 "averagedad|huawei-pura-90s-pro-max|global|12/512": [
-1133.0,
+1128.0,
 1
 ],
 "averagedad|huawei-pura-90s-pro|global|12/256": [
-1000.0,
+995.0,
 1
 ],
 "averagedad|huawei-pura-90s-pro|global|12/512": [
-1107.0,
+1102.0,
 1
 ],
 "averagedad|huawei-pura-90|china|12/256": [
-933.0,
+929.0,
 1
 ],
 "averagedad|huawei-pura-90|china|16/512": [
-1067.0,
+1062.0,
 1
 ],
 "averagedad|huawei-pura-x-max|china|12/256": [
-1934.0,
+1925.0,
 1
 ],
 "averagedad|huawei-pura-x-max|china|16/1024": [
-2401.0,
+2390.0,
 1
 ],
 "averagedad|huawei-pura-x-max|china|16/512": [
-2201.0,
+2191.0,
 1
 ],
 "averagedad|huawei-pura-x-view|china|12/1024": [
-1574.0,
+1567.0,
 1
 ],
 "averagedad|huawei-pura-x-view|china|12/256": [
-1133.0,
+1128.0,
 1
 ],
 "averagedad|huawei-pura-x-view|china|12/512": [
-1334.0,
+1327.0,
 1
 ],
 "averagedad|huawei-pura-x-view|china|16/1024": [
@@ -920,99 +952,99 @@
 1
 ],
 "averagedad|iqoo-15|china|12/256": [
-786.0,
+783.0,
 1
 ],
 "averagedad|iqoo-15|china|16/1024": [
-1000.0,
+995.0,
 1
 ],
 "averagedad|iqoo-15|china|16/512": [
-907.0,
+902.0,
 1
 ],
 "averagedad|oneplus-15|china|12/256": [
-800.0,
+796.0,
 1
 ],
 "averagedad|oneplus-15|china|16/1024": [
-1027.0,
+1022.0,
 1
 ],
 "averagedad|oneplus-15|china|16/512": [
-933.0,
+929.0,
 1
 ],
 "averagedad|oneplus-16|china|12/256": [
-1107.0,
+1102.0,
 1
 ],
 "averagedad|oneplus-16|china|12/512": [
-1227.0,
+1221.0,
 1
 ],
 "averagedad|oneplus-16|china|16/1024": [
-1467.0,
+1460.0,
 1
 ],
 "averagedad|oneplus-16|china|16/512": [
-1334.0,
+1327.0,
 1
 ],
 "averagedad|oppo-find-n6|china|16/1024": [
-1934.0,
+1925.0,
 1
 ],
 "averagedad|oppo-find-n6|global|16/512": [
-1867.0,
+1859.0,
 1
 ],
 "averagedad|oppo-find-x10-e|china|12/256": [
-920.0,
+916.0,
 1
 ],
 "averagedad|oppo-find-x10-e|china|16/512": [
-1013.0,
+1009.0,
 1
 ],
 "averagedad|oppo-find-x10-pro-max|china|12/256": [
-1173.0,
+1168.0,
 1
 ],
 "averagedad|oppo-find-x10-pro-max|china|12/512": [
-1254.0,
+1248.0,
 1
 ],
 "averagedad|oppo-find-x10-pro-max|china|16/1024": [
-1467.0,
+1460.0,
 1
 ],
 "averagedad|oppo-find-x10-pro-max|china|16/512": [
-1320.0,
+1314.0,
 1
 ],
 "averagedad|oppo-find-x10-pro-max|global|16/512": [
-1707.0,
+1699.0,
 1
 ],
 "averagedad|oppo-find-x10|china|12/256": [
-1000.0,
+995.0,
 1
 ],
 "averagedad|oppo-find-x10|china|12/512": [
-1133.0,
+1128.0,
 1
 ],
 "averagedad|oppo-find-x10|china|16/1024": [
-1334.0,
+1327.0,
 1
 ],
 "averagedad|oppo-find-x10|china|16/512": [
-1200.0,
+1195.0,
 1
 ],
 "averagedad|oppo-find-x10|global|12/512": [
-1467.0,
+1460.0,
 1
 ],
 "averagedad|oppo-find-x9-pro|china|12/256": [
@@ -1028,107 +1060,107 @@
 1
 ],
 "averagedad|oppo-find-x9-ultra|china|12/256": [
-1267.0,
+1261.0,
 1
 ],
 "averagedad|oppo-find-x9-ultra|china|16/1024": [
-1667.0,
+1659.0,
 1
 ],
 "averagedad|oppo-find-x9-ultra|china|16/512": [
-1467.0,
+1460.0,
 1
 ],
 "averagedad|oppo-find-x9-ultra|china|base": [
-2401.0,
+2390.0,
 1
 ],
 "averagedad|oppo-find-x9-ultra|global|12/512": [
-1574.0,
+1567.0,
 1
 ],
 "averagedad|oppo-find-x9-ultra|global|16/1024": [
-1841.0,
+1832.0,
 1
 ],
 "averagedad|redmagic-12-pro-plus|global|12/256": [
-1307.0,
+1301.0,
 1
 ],
 "averagedad|redmagic-12-pro-plus|global|16/1024": [
-1667.0,
+1659.0,
 1
 ],
 "averagedad|redmagic-12-pro-plus|global|16/512": [
-1440.0,
+1434.0,
 1
 ],
 "averagedad|redmi-k100-pro-max|china|12/256": [
-867.0,
+863.0,
 1
 ],
 "averagedad|redmi-k100-pro-max|china|16/1024": [
-1133.0,
+1128.0,
 1
 ],
 "averagedad|redmi-k100-pro-max|china|16/512": [
-933.0,
+929.0,
 1
 ],
 "averagedad|redmi-k100-pro-max|global|12/256": [
-907.0,
+902.0,
 1
 ],
 "averagedad|redmi-k100-pro-max|global|16/512": [
-1040.0,
+1035.0,
 1
 ],
 "averagedad|samsung-galaxy-z-fold-8-ultra|china|12/512": [
-2468.0,
+2456.0,
 1
 ],
 "averagedad|samsung-galaxy-z-fold-8-ultra|china|16/1024": [
-2735.0,
+2722.0,
 1
 ],
 "averagedad|samsung-galaxy-z-fold-8|china|12/512": [
-2161.0,
+2151.0,
 1
 ],
 "averagedad|samsung-galaxy-z-fold-8|china|16/1024": [
-2468.0,
+2456.0,
 1
 ],
 "averagedad|sony-xperia-1-viii|china|12/256": [
-1707.0,
+1699.0,
 1
 ],
 "averagedad|sony-xperia-1-viii|china|12/512": [
-1841.0,
+1832.0,
 1
 ],
 "averagedad|vivo-x-fold-6|china|12/256": [
-1334.0,
+1327.0,
 1
 ],
 "averagedad|vivo-x-fold-6|china|16/1024": [
-1734.0,
+1726.0,
 1
 ],
 "averagedad|vivo-x-fold-6|china|16/512": [
-1601.0,
+1593.0,
 1
 ],
 "averagedad|vivo-x-fold-6|global|12/512": [
-2068.0,
+2058.0,
 1
 ],
 "averagedad|vivo-x300-fe|global|12/256": [
-1200.0,
+1195.0,
 1
 ],
 "averagedad|vivo-x300-fe|global|12/512": [
-1294.0,
+1288.0,
 1
 ],
 "averagedad|vivo-x300-pro|global|16/512": [
@@ -1136,79 +1168,79 @@
 1
 ],
 "averagedad|vivo-x300-ultra|china|12/256": [
-1251.0,
+1245.0,
 1
 ],
 "averagedad|vivo-x300-ultra|china|16/1024": [
-1574.0,
+1567.0,
 1
 ],
 "averagedad|vivo-x300-ultra|china|16/512": [
-1400.0,
+1394.0,
 1
 ],
 "averagedad|vivo-x300-ultra|global|16/1024": [
-1854.0,
+1845.0,
 1
 ],
 "averagedad|vivo-x300-ultra|global|16/512": [
-1707.0,
+1699.0,
 1
 ],
 "averagedad|vivo-x500-pro-max|china|12/1024": [
-1601.0,
+1593.0,
 1
 ],
 "averagedad|vivo-x500-pro-max|china|12/256": [
-1214.0,
+1208.0,
 1
 ],
 "averagedad|vivo-x500-pro-max|china|12/512": [
-1360.0,
+1354.0,
 1
 ],
 "averagedad|vivo-x500-pro-max|china|16/1024": [
-2401.0,
+2390.0,
 1
 ],
 "averagedad|vivo-x500-pro-max|china|16/512": [
-1440.0,
+1434.0,
 1
 ],
 "averagedad|vivo-x500-pro-max|global|12/512": [
-1801.0,
+1792.0,
 1
 ],
 "averagedad|vivo-x500-pro|china|12/1024": [
-1534.0,
+1527.0,
 1
 ],
 "averagedad|vivo-x500-pro|china|12/256": [
-1200.0,
+1195.0,
 1
 ],
 "averagedad|vivo-x500-pro|china|12/512": [
-1374.0,
+1367.0,
 1
 ],
 "averagedad|vivo-x500-pro|china|16/1024": [
-1667.0,
+1659.0,
 1
 ],
 "averagedad|vivo-x500-pro|china|16/512": [
-1440.0,
+1434.0,
 1
 ],
 "averagedad|vivo-x500|china|12/1024": [
-1334.0,
+1327.0,
 1
 ],
 "averagedad|vivo-x500|china|12/256": [
-1027.0,
+1022.0,
 1
 ],
 "averagedad|vivo-x500|china|12/512": [
-1133.0,
+1128.0,
 1
 ],
 "averagedad|xiaomi-17-pro-max|china|12/512": [
@@ -1236,35 +1268,35 @@
 1
 ],
 "averagedad|xiaomi-17-ultra-leica-edition|china|16/1024": [
-1574.0,
+1567.0,
 1
 ],
 "averagedad|xiaomi-17-ultra-leica-edition|china|16/512": [
-1400.0,
+1394.0,
 1
 ],
 "averagedad|xiaomi-17-ultra-leica-edition|global|16/1024": [
-2001.0,
+1992.0,
 1
 ],
 "averagedad|xiaomi-17-ultra|china|12/512": [
-1133.0,
+1128.0,
 1
 ],
 "averagedad|xiaomi-17-ultra|china|16/1024": [
-1307.0,
+1301.0,
 1
 ],
 "averagedad|xiaomi-17-ultra|china|16/512": [
-1173.0,
+1168.0,
 1
 ],
 "averagedad|xiaomi-17-ultra|global|16/1024": [
-1467.0,
+1460.0,
 1
 ],
 "averagedad|xiaomi-17-ultra|global|16/512": [
-1360.0,
+1354.0,
 1
 ],
 "averagedad|xiaomi-17|global|12/256": [
@@ -1276,67 +1308,67 @@
 1
 ],
 "averagedad|xiaomi-18-fold|china|12/256": [
-1867.0,
+1859.0,
 1
 ],
 "averagedad|xiaomi-18-fold|china|12/512": [
-2001.0,
+1992.0,
 1
 ],
 "averagedad|xiaomi-18-fold|china|16/1024": [
-2468.0,
+2456.0,
 1
 ],
 "averagedad|xiaomi-18-fold|china|16/512": [
-2134.0,
+2124.0,
 1
 ],
 "averagedad|xiaomi-18-pro-max|china|12/256": [
-1214.0,
+1208.0,
 1
 ],
 "averagedad|xiaomi-18-pro-max|china|12/512": [
-1360.0,
+1354.0,
 1
 ],
 "averagedad|xiaomi-18-pro-max|china|16/1024": [
-1667.0,
+1659.0,
 1
 ],
 "averagedad|xiaomi-18-pro-max|china|16/512": [
-1507.0,
+1500.0,
 1
 ],
 "averagedad|xiaomi-18-pro-max|global|12/256": [
-1440.0,
+1434.0,
 1
 ],
 "averagedad|xiaomi-18-pro-max|global|12/512": [
-1574.0,
+1567.0,
 1
 ],
 "averagedad|xiaomi-18-pro|china|12/256": [
-1040.0,
+1035.0,
 1
 ],
 "averagedad|xiaomi-18-pro|china|12/512": [
-1200.0,
+1195.0,
 1
 ],
 "averagedad|xiaomi-18-pro|china|16/1024": [
-1507.0,
+1500.0,
 1
 ],
 "averagedad|xiaomi-18-pro|china|16/512": [
-1334.0,
+1327.0,
 1
 ],
 "averagedad|xiaomi-18-pro|global|12/256": [
-1307.0,
+1301.0,
 1
 ],
 "averagedad|xiaomi-18-pro|global|12/512": [
-1440.0,
+1434.0,
 1
 ],
 "averagedad|xiaomi-mix-flip-2|china|12/256": [
@@ -2384,7 +2416,7 @@
 1
 ],
 "gomibo|apple-iphone-18-pro|global|12/256": [
-1419.0,
+1433.0,
 1
 ],
 "gomibo|apple-iphone-18-pro|global|12/512": [
@@ -2401,14 +2433,14 @@
 ],
 "gomibo|apple-iphone-duo|global|12/256": [
 2299.0,
-1
+0
 ],
 "gomibo|apple-iphone-duo|global|12/512": [
 2549.0,
-1
+0
 ],
 "gomibo|google-pixel-10-pro-xl|global|16/256": [
-952.0,
+899.0,
 0
 ],
 "gomibo|google-pixel-10-pro|global|16/128": [
@@ -2440,7 +2472,7 @@
 1
 ],
 "gomibo|honor-magic-8-pro|global|12/512": [
-991.0,
+966.0,
 1
 ],
 "gomibo|honor-magic-8-pro|global|16/1024": [
@@ -2452,7 +2484,7 @@
 1
 ],
 "gomibo|honor-magic-v6|global|16/1024": [
-1659.0,
+1639.0,
 1
 ],
 "gomibo|honor-magic-v6|global|16/512": [
@@ -2464,7 +2496,7 @@
 0
 ],
 "gomibo|motorola-razr-fold|global|16/512": [
-1326.0,
+1323.0,
 1
 ],
 "gomibo|oneplus-15|global|12/256": [
@@ -2488,7 +2520,7 @@
 1
 ],
 "gomibo|oppo-find-x10-pro-max|global|16/512": [
-1539.0,
+1529.0,
 1
 ],
 "gomibo|oppo-find-x10|global|12/256": [
@@ -2500,7 +2532,7 @@
 1
 ],
 "gomibo|oppo-find-x9-pro|global|16/512": [
-1188.0,
+1162.0,
 1
 ],
 "gomibo|oppo-find-x9-ultra|global|12/512": [
@@ -2548,7 +2580,7 @@
 1
 ],
 "gomibo|samsung-galaxy-s26-plus|global|12/512": [
-1006.0,
+1011.0,
 1
 ],
 "gomibo|samsung-galaxy-s26-ultra|global|12/256": [
@@ -2556,7 +2588,7 @@
 1
 ],
 "gomibo|samsung-galaxy-s26-ultra|global|12/512": [
-1256.0,
+1180.0,
 1
 ],
 "gomibo|samsung-galaxy-s26-ultra|global|16/1024": [
@@ -2576,7 +2608,7 @@
 1
 ],
 "gomibo|samsung-galaxy-z-flip-8|global|12/256": [
-867.0,
+838.0,
 1
 ],
 "gomibo|samsung-galaxy-z-flip-8|global|12/512": [
@@ -2584,11 +2616,11 @@
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|12/256": [
-1406.0,
+1454.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|12/512": [
-1624.0,
+1636.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|16/1024": [
@@ -2652,7 +2684,7 @@
 1
 ],
 "gomibo|xiaomi-17-ultra|global|16/1024": [
-1275.0,
+1294.0,
 1
 ],
 "gomibo|xiaomi-17-ultra|global|16/512": [
@@ -2664,11 +2696,11 @@
 0
 ],
 "gomibo|xiaomi-17t-pro|global|12/512": [
-699.0,
+697.0,
 0
 ],
 "gomibo|xiaomi-17t|global|12/256": [
-502.0,
+494.0,
 1
 ],
 "gomibo|xiaomi-17t|global|12/512": [
@@ -2680,8 +2712,8 @@
 0
 ],
 "gomibo|xiaomi-17|global|12/512": [
-869.0,
-0
+888.0,
+1
 ],
 "gomibo|xiaomi-18-pro-max|global|12/256": [
 1599.0,
@@ -2800,7 +2832,7 @@
 1
 ],
 "mobilemarvel|honor-magic-v6|china|16/1024": [
-1918.0,
+1919.0,
 1
 ],
 "mobilemarvel|honor-magic-v6|china|16/512": [
@@ -3044,7 +3076,7 @@
 1
 ],
 "mobilemarvel|oppo-find-x10|china|16/512": [
-1182.0,
+1183.0,
 1
 ],
 "mobilemarvel|oppo-find-x10|global|12/256": [
@@ -3116,7 +3148,7 @@
 1
 ],
 "mobilemarvel|oppo-find-x9|global|16/512": [
-985.0,
+986.0,
 1
 ],
 "mobilemarvel|redmagic-12-pro-plus|china|12/256": [
@@ -3168,7 +3200,7 @@
 1
 ],
 "mobilemarvel|redmi-k90-pro-max|china|12/256": [
-708.0,
+709.0,
 1
 ],
 "mobilemarvel|redmi-k90-pro-max|china|12/512": [
@@ -3204,7 +3236,7 @@
 1
 ],
 "mobilemarvel|vivo-x-fold-6|china|12/256": [
-1285.0,
+1286.0,
 1
 ],
 "mobilemarvel|vivo-x-fold-6|china|12/512": [
@@ -3244,7 +3276,7 @@
 0
 ],
 "mobilemarvel|vivo-x300-ultra|china|12/256": [
-1176.0,
+1177.0,
 1
 ],
 "mobilemarvel|vivo-x300-ultra|china|16/1024": [
@@ -3620,7 +3652,7 @@
 1
 ],
 "tradingshenzhen|iqoo-15|china|16/256": [
-677.0,
+777.0,
 1
 ],
 "tradingshenzhen|iqoo-15|china|16/512": [
@@ -3808,7 +3840,7 @@
 1
 ],
 "tradingshenzhen|redmi-k100-pro-max|china|16/1024": [
-877.0,
+1007.0,
 1
 ],
 "tradingshenzhen|redmi-k100-pro-max|china|16/256": [

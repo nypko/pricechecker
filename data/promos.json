@@ -14,7 +14,7 @@
    "Enjoy 4.5% discount by using local bank transfer payment. New!!! United Arab Emirates, New Zealand",
    "24% off"
   ],
-  "checked": "2026-11-29T22:20:58+00:00",
+  "checked": "2026-12-01T07:44:48+00:00",
   "errors": []
  },
  "mobilemarvel": {
@@ -30,7 +30,7 @@
    "4% Black Friday sale at checkout - Auto Applied",
    "Bank Transfer 4.75% Off"
   ],
-  "checked": "2026-11-29T22:20:58+00:00",
+  "checked": "2026-12-01T07:44:48+00:00",
   "errors": [],
   "promo_active": true,
   "promo_watch": "4% Black Friday sale"
@@ -47,14 +47,12 @@
    "Your voucher is active"
   ],
   "current": [
-   "BLACK FRIDAY DEALS - Best Deals till Cyber Monday 30.11 - Up to 170€ discount -&gt; DEALS",
    "SECOND HAND SALE",
-   "BLACK FRIDAY DEAL",
    "Gift Coupon with your own amount",
    "Sign Up And Get A 10€ Voucher",
    "Your voucher is active"
   ],
-  "checked": "2026-11-29T22:20:58+00:00",
+  "checked": "2026-12-01T07:44:48+00:00",
   "errors": []
  },
  "giztop": {
@@ -75,7 +73,7 @@
    "Black Friday Sale at Giztop for the best Smartphones, Tablets, Laptops, Smart Home, Gaming gadgets at unbeatable prices. Limited quantity, never missed the b...",
    "SIGN UP & GET 5% OFF."
   ],
-  "checked": "2026-11-29T22:20:58+00:00",
+  "checked": "2026-12-01T07:44:48+00:00",
   "errors": [
    "https://www.giztop.com/: Blocked"
   ],
@@ -83,25 +81,28 @@
    "BF2026": true
   }
  },
- "_checked": "2026-11-29T22:20:58+00:00",
+ "_checked": "2026-12-01T07:44:48+00:00",
  "averagedad": {
   "seen": [],
   "current": [],
-  "checked": "2026-11-29T22:20:58+00:00",
+  "checked": "2026-12-01T07:44:48+00:00",
   "errors": []
  },
  "gomibo": {
   "seen": [
+   "Get our Black Friday Deal",
    "Schnapp Dir Deinen Black Friday Deal"
   ],
-  "current": [],
-  "checked": "2026-11-29T22:20:58+00:00",
+  "current": [
+   "Get our Black Friday Deal"
+  ],
+  "checked": "2026-12-01T07:44:48+00:00",
   "errors": []
  },
  "aduk": {
   "seen": [],
   "current": [],
-  "checked": "2026-11-29T22:20:58+00:00",
+  "checked": "2026-12-01T07:44:48+00:00",
   "errors": []
  }
 }

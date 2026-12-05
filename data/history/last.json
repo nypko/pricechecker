@@ -2496,7 +2496,7 @@
 1
 ],
 "gomibo|motorola-razr-70-ultra|global|16/512": [
-1190.0,
+1189.0,
 1
 ],
 "gomibo|motorola-razr-fold|global|16/512": [
@@ -2504,11 +2504,11 @@
 1
 ],
 "gomibo|oneplus-15|global|12/256": [
-1483.0,
+1481.0,
 1
 ],
 "gomibo|oneplus-15|global|16/512": [
-1308.0,
+1313.0,
 1
 ],
 "gomibo|oppo-find-n5|global|16/512": [
@@ -2560,7 +2560,7 @@
 1
 ],
 "gomibo|realme-gt-8-pro|global|16/512": [
-835.0,
+838.0,
 1
 ],
 "gomibo|redmi-k100-pro-max|global|12/256": [
@@ -2624,8 +2624,8 @@
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|12/512": [
-1798.0,
-1
+1644.0,
+0
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|16/1024": [
 1824.0,

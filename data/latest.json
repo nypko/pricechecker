@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T04:45:33Z",
+ "updated": "2026-12-05T15:15:37Z",
  "stores": {
   "wonda": {
-   "checked": "2026-12-05T04:45:33Z",
+   "checked": "2026-12-05T15:15:37Z",
    "ok": true,
    "offers": [
     {
@@ -3204,7 +3204,7 @@
    ]
   },
   "mobilemarvel": {
-   "checked": "2026-12-05T04:45:33Z",
+   "checked": "2026-12-05T15:15:37Z",
    "ok": true,
    "offers": [
     {
@@ -3236,9 +3236,9 @@
      "url": "https://www.themobilemarvel.com/products/huawei-mate-x8-chinese-version?variant=50538696245507",
      "prices": {
       "USD": 2734.0,
-      "EUR": 2524.95,
+      "EUR": 2525.95,
       "GBP": 2105.0,
-      "AUD": 4154.0
+      "AUD": 4153.0
      }
     },
     {
@@ -3474,7 +3474,7 @@
      "url": "https://www.themobilemarvel.com/products/iphone-duo?variant=49969306927363",
      "prices": {
       "USD": 2999.0,
-      "EUR": 2768.95,
+      "EUR": 2769.95,
       "GBP": 2309.0,
       "AUD": 4555.0
      }
@@ -3493,7 +3493,7 @@
       "USD": 3381.0,
       "EUR": 3122.95,
       "GBP": 2603.0,
-      "AUD": 5137.0
+      "AUD": 5136.0
      }
     },
     {
@@ -3508,7 +3508,7 @@
      "url": "https://www.themobilemarvel.com/products/iphone-duo?variant=49969306992899",
      "prices": {
       "USD": 3764.0,
-      "EUR": 3475.95,
+      "EUR": 3476.95,
       "GBP": 2898.0,
       "AUD": 5718.0
      }
@@ -3542,7 +3542,7 @@
      "url": "https://www.themobilemarvel.com/products/oppo-find-x10-global-version?variant=49777480073475",
      "prices": {
       "USD": 1238.0,
-      "EUR": 1142.95,
+      "EUR": 1143.95,
       "GBP": 953.0,
       "AUD": 1880.0
      }
@@ -3561,7 +3561,7 @@
       "USD": 1340.0,
       "EUR": 1237.95,
       "GBP": 1032.0,
-      "AUD": 2036.0
+      "AUD": 2035.0
      }
     },
     {
@@ -3797,7 +3797,7 @@
      "url": "https://www.themobilemarvel.com/products/huawei-mate-90-rs-ultimate-design?variant=49758451990787",
      "prices": {
       "USD": 2705.0,
-      "EUR": 2497.95,
+      "EUR": 2498.95,
       "GBP": 2083.0,
       "AUD": 4109.0
      }
@@ -3814,7 +3814,7 @@
      "url": "https://www.themobilemarvel.com/products/huawei-mate-90-rs-ultimate-design?variant=49758573068547",
      "prices": {
       "USD": 3292.0,
-      "EUR": 3039.95,
+      "EUR": 3040.95,
       "GBP": 2535.0,
       "AUD": 5001.0
      }
@@ -4341,7 +4341,7 @@
      "url": "https://www.themobilemarvel.com/products/vivo-x500-pro-max-chinese-version?variant=49668990533891",
      "prices": {
       "USD": 1295.0,
-      "EUR": 1195.95,
+      "EUR": 1196.95,
       "GBP": 997.0,
       "AUD": 1968.0
      }
@@ -4358,7 +4358,7 @@
      "url": "https://www.themobilemarvel.com/products/vivo-x500-pro-max-chinese-version?variant=49668659446019",
      "prices": {
       "USD": 1463.0,
-      "EUR": 1350.95,
+      "EUR": 1351.95,
       "GBP": 1127.0,
       "AUD": 2223.0
      }
@@ -4377,7 +4377,7 @@
       "USD": 1538.0,
       "EUR": 1420.95,
       "GBP": 1184.0,
-      "AUD": 2337.0
+      "AUD": 2336.0
      }
     },
     {
@@ -4428,7 +4428,7 @@
       "USD": 1876.0,
       "EUR": 1732.95,
       "GBP": 1444.0,
-      "AUD": 2850.0
+      "AUD": 2849.0
      }
     },
     {
@@ -4477,7 +4477,7 @@
      "url": "https://www.themobilemarvel.com/products/xiaomi-18-fold?variant=49580093473027",
      "prices": {
       "USD": 2449.0,
-      "EUR": 2260.95,
+      "EUR": 2261.95,
       "GBP": 1885.0,
       "AUD": 3719.0
      }
@@ -4528,7 +4528,7 @@
      "url": "https://www.themobilemarvel.com/products/huawei-mate-xt-2?variant=49557257715971",
      "prices": {
       "USD": 4599.0,
-      "EUR": 4246.95,
+      "EUR": 4247.95,
       "GBP": 3541.0,
       "AUD": 6986.0
      }
@@ -4547,7 +4547,7 @@
       "USD": 5712.0,
       "EUR": 5274.95,
       "GBP": 4397.0,
-      "AUD": 8677.0
+      "AUD": 8676.0
      }
     },
     {
@@ -4630,7 +4630,7 @@
      "url": "https://www.themobilemarvel.com/products/huawei-pura-x-view?variant=49501944905987",
      "prices": {
       "USD": 1326.0,
-      "EUR": 1223.95,
+      "EUR": 1224.95,
       "GBP": 1021.0,
       "AUD": 2014.0
      }
@@ -4717,7 +4717,7 @@
       "USD": 1876.0,
       "EUR": 1732.95,
       "GBP": 1444.0,
-      "AUD": 2850.0
+      "AUD": 2849.0
      }
     },
     {
@@ -4749,7 +4749,7 @@
      "url": "https://www.themobilemarvel.com/products/samsung-z-flip-8-global-snapdragon-version?variant=49310601150723",
      "prices": {
       "USD": 1326.0,
-      "EUR": 1223.95,
+      "EUR": 1224.95,
       "GBP": 1021.0,
       "AUD": 2014.0
      }
@@ -4870,7 +4870,7 @@
       "USD": 1501.0,
       "EUR": 1385.95,
       "GBP": 1156.0,
-      "AUD": 2280.0
+      "AUD": 2279.0
      }
     },
     {
@@ -4938,7 +4938,7 @@
       "USD": 1701.0,
       "EUR": 1570.95,
       "GBP": 1310.0,
-      "AUD": 2584.0
+      "AUD": 2583.0
      }
     },
     {
@@ -5142,7 +5142,7 @@
       "USD": 1876.0,
       "EUR": 1732.95,
       "GBP": 1444.0,
-      "AUD": 2850.0
+      "AUD": 2849.0
      }
     },
     {
@@ -5208,7 +5208,7 @@
      "url": "https://www.themobilemarvel.com/products/oppo-find-x9-ultra-china-version?variant=47947597676803",
      "prices": {
       "USD": 1382.0,
-      "EUR": 1275.95,
+      "EUR": 1276.95,
       "GBP": 1064.0,
       "AUD": 2099.0
      }
@@ -5227,7 +5227,7 @@
       "USD": 1538.0,
       "EUR": 1420.95,
       "GBP": 1184.0,
-      "AUD": 2337.0
+      "AUD": 2336.0
      }
     },
     {
@@ -5244,7 +5244,7 @@
       "USD": 1663.0,
       "EUR": 1535.95,
       "GBP": 1281.0,
-      "AUD": 2527.0
+      "AUD": 2526.0
      }
     },
     {
@@ -5346,7 +5346,7 @@
       "USD": 1501.0,
       "EUR": 1385.95,
       "GBP": 1156.0,
-      "AUD": 2280.0
+      "AUD": 2279.0
      }
     },
     {
@@ -5363,7 +5363,7 @@
       "USD": 1726.0,
       "EUR": 1593.95,
       "GBP": 1329.0,
-      "AUD": 2622.0
+      "AUD": 2621.0
      }
     },
     {
@@ -5582,7 +5582,7 @@
      "url": "https://www.themobilemarvel.com/products/huawei-x7-global-version?variant=47645847847171",
      "prices": {
       "USD": 2126.0,
-      "EUR": 1962.95,
+      "EUR": 1963.95,
       "GBP": 1637.0,
       "AUD": 3229.0
      }
@@ -5669,7 +5669,7 @@
       "USD": 1423.0,
       "EUR": 1313.95,
       "GBP": 1096.0,
-      "AUD": 2162.0
+      "AUD": 2161.0
      }
     },
     {
@@ -5888,7 +5888,7 @@
      "url": "https://www.themobilemarvel.com/products/vivo-x300-pro-global-version?variant=47387423244547",
      "prices": {
       "USD": 1238.0,
-      "EUR": 1142.95,
+      "EUR": 1143.95,
       "GBP": 953.0,
       "AUD": 1880.0
      }
@@ -5939,7 +5939,7 @@
      "url": "https://www.themobilemarvel.com/products/redmi-k90-pro-max-chinese-version?variant=47364373348611",
      "prices": {
       "USD": 797.0,
-      "EUR": 735.95,
+      "EUR": 736.95,
       "GBP": 614.0,
       "AUD": 1211.0
      }
@@ -6024,7 +6024,7 @@
      "url": "https://www.themobilemarvel.com/products/honor-magic-8-pro-chinese-version?variant=47350847275267",
      "prices": {
       "USD": 1056.0,
-      "EUR": 974.95,
+      "EUR": 975.95,
       "GBP": 813.0,
       "AUD": 1604.0
      }
@@ -6179,7 +6179,7 @@
       "USD": 968.0,
       "EUR": 893.95,
       "GBP": 745.0,
-      "AUD": 1470.0
+      "AUD": 1469.0
      }
     },
     {
@@ -6281,7 +6281,7 @@
       "USD": 989.0,
       "EUR": 913.95,
       "GBP": 762.0,
-      "AUD": 1503.0
+      "AUD": 1502.0
      }
     },
     {
@@ -6638,7 +6638,7 @@
       "USD": 1340.0,
       "EUR": 1237.95,
       "GBP": 1032.0,
-      "AUD": 2036.0
+      "AUD": 2035.0
      }
     },
     {
@@ -6695,7 +6695,7 @@
    ]
   },
   "averagedad": {
-   "checked": "2026-12-05T04:45:33Z",
+   "checked": "2026-12-05T15:15:37Z",
    "ok": true,
    "offers": [
     {
@@ -6712,7 +6712,7 @@
       "USD": 2516.0,
       "EUR": 2323.95,
       "GBP": 1899.0,
-      "AUD": 3823.0
+      "AUD": 3822.0
      }
     },
     {
@@ -6746,7 +6746,7 @@
       "USD": 3046.0,
       "EUR": 2813.95,
       "GBP": 2299.0,
-      "AUD": 4628.0
+      "AUD": 4627.0
      }
     },
     {
@@ -6761,7 +6761,7 @@
      "url": "https://averagedadofficial.com/products/huawei-mate-x8?variant=55696621306194",
      "prices": {
       "USD": 3378.0,
-      "EUR": 3118.95,
+      "EUR": 3119.95,
       "GBP": 2549.0,
       "AUD": 5131.0
      }
@@ -6778,7 +6778,7 @@
      "url": "https://averagedadofficial.com/products/redmagic-12-pro-global?variant=55492601086290",
      "prices": {
       "USD": 1298.0,
-      "EUR": 1197.95,
+      "EUR": 1198.95,
       "GBP": 979.0,
       "AUD": 1971.0
      }
@@ -6829,7 +6829,7 @@
      "url": "https://averagedadofficial.com/products/xiaomi-18-pro-global?variant=55397901599058",
      "prices": {
       "USD": 1298.0,
-      "EUR": 1197.95,
+      "EUR": 1198.95,
       "GBP": 979.0,
       "AUD": 1971.0
      }
@@ -6950,7 +6950,7 @@
       "USD": 3046.0,
       "EUR": 2813.95,
       "GBP": 2299.0,
-      "AUD": 4628.0
+      "AUD": 4627.0
      }
     },
     {
@@ -6965,7 +6965,7 @@
      "url": "https://averagedadofficial.com/products/apple-iphone-duo?variant=55193192825170",
      "prices": {
       "USD": 3709.0,
-      "EUR": 3424.95,
+      "EUR": 3425.95,
       "GBP": 2799.0,
       "AUD": 5634.0
      }
@@ -7067,7 +7067,7 @@
      "url": "https://averagedadofficial.com/products/oppo-find-x10-pro-max-global?variant=55042303656274",
      "prices": {
       "USD": 1695.0,
-      "EUR": 1564.95,
+      "EUR": 1565.95,
       "GBP": 1279.0,
       "AUD": 2575.0
      }
@@ -7086,7 +7086,7 @@
       "USD": 1788.0,
       "EUR": 1650.95,
       "GBP": 1349.0,
-      "AUD": 2716.0
+      "AUD": 2715.0
      }
     },
     {
@@ -7103,7 +7103,7 @@
       "USD": 2516.0,
       "EUR": 2323.95,
       "GBP": 1899.0,
-      "AUD": 3823.0
+      "AUD": 3822.0
      }
     },
     {
@@ -7118,7 +7118,7 @@
      "url": "https://averagedadofficial.com/products/huawei-mate-90-rs-ultimate?variant=54947899474258",
      "prices": {
       "USD": 2980.0,
-      "EUR": 2751.95,
+      "EUR": 2752.95,
       "GBP": 2249.0,
       "AUD": 4527.0
      }
@@ -7137,7 +7137,7 @@
       "USD": 3576.0,
       "EUR": 3302.95,
       "GBP": 2699.0,
-      "AUD": 5433.0
+      "AUD": 5432.0
      }
     },
     {
@@ -7256,7 +7256,7 @@
       "USD": 1364.0,
       "EUR": 1259.95,
       "GBP": 1029.0,
-      "AUD": 2072.0
+      "AUD": 2071.0
      }
     },
     {
@@ -7526,7 +7526,7 @@
      "url": "https://averagedadofficial.com/products/vivo-x500?variant=54803536544082",
      "prices": {
       "USD": 1019.0,
-      "EUR": 940.95,
+      "EUR": 941.95,
       "GBP": 769.0,
       "AUD": 1548.0
      }
@@ -7596,7 +7596,7 @@
       "USD": 1364.0,
       "EUR": 1259.95,
       "GBP": 1029.0,
-      "AUD": 2072.0
+      "AUD": 2071.0
      }
     },
     {
@@ -7628,7 +7628,7 @@
      "url": "https://averagedadofficial.com/products/vivo-x500-pro?variant=54803398197586",
      "prices": {
       "USD": 1523.0,
-      "EUR": 1405.95,
+      "EUR": 1406.95,
       "GBP": 1149.0,
       "AUD": 2313.0
      }
@@ -7679,7 +7679,7 @@
      "url": "https://averagedadofficial.com/products/oppo-x10-pro-max?variant=54812699787602",
      "prices": {
       "USD": 1245.0,
-      "EUR": 1148.95,
+      "EUR": 1149.95,
       "GBP": 939.0,
       "AUD": 1890.0
      }
@@ -7817,7 +7817,7 @@
       "USD": 4305.0,
       "EUR": 3975.95,
       "GBP": 3249.0,
-      "AUD": 6540.0
+      "AUD": 6539.0
      }
     },
     {
@@ -7849,7 +7849,7 @@
      "url": "https://averagedadofficial.com/products/huawei-mate-xt2?variant=54670117765458",
      "prices": {
       "USD": 5166.0,
-      "EUR": 4770.95,
+      "EUR": 4771.95,
       "GBP": 3899.0,
       "AUD": 7848.0
      }
@@ -7866,7 +7866,7 @@
      "url": "https://averagedadofficial.com/products/huawei-mate-xt2?variant=54885923914066",
      "prices": {
       "USD": 6955.0,
-      "EUR": 6422.95,
+      "EUR": 6423.95,
       "GBP": 5249.0,
       "AUD": 10565.0
      }
@@ -8155,7 +8155,7 @@
      "url": "https://averagedadofficial.com/products/samsung-z-fold-8?variant=54117658067282",
      "prices": {
       "USD": 2145.0,
-      "EUR": 1980.95,
+      "EUR": 1981.95,
       "GBP": 1619.0,
       "AUD": 3259.0
      }
@@ -8359,7 +8359,7 @@
      "url": "https://averagedadofficial.com/products/sony-xperia-1-viii?variant=53441393164626",
      "prices": {
       "USD": 1695.0,
-      "EUR": 1564.95,
+      "EUR": 1565.95,
       "GBP": 1279.0,
       "AUD": 2575.0
      }
@@ -8480,7 +8480,7 @@
       "USD": 1576.0,
       "EUR": 1454.95,
       "GBP": 1189.0,
-      "AUD": 2394.0
+      "AUD": 2393.0
      }
     },
     {
@@ -8529,7 +8529,7 @@
      "url": "https://averagedadofficial.com/products/huawei-pura-x-max?variant=53264627695954",
      "prices": {
       "USD": 1920.0,
-      "EUR": 1772.95,
+      "EUR": 1773.95,
       "GBP": 1449.0,
       "AUD": 2917.0
      }
@@ -8582,7 +8582,7 @@
       "USD": 1258.0,
       "EUR": 1161.95,
       "GBP": 949.0,
-      "AUD": 1911.0
+      "AUD": 1910.0
      }
     },
     {
@@ -8648,7 +8648,7 @@
      "url": "https://averagedadofficial.com/products/vivo-x300-ultra-global?variant=53214657610066",
      "prices": {
       "USD": 1695.0,
-      "EUR": 1564.95,
+      "EUR": 1565.95,
       "GBP": 1279.0,
       "AUD": 2575.0
      }
@@ -8767,7 +8767,7 @@
      "url": "https://averagedadofficial.com/products/oppo-find-n6?variant=52980838760786",
      "prices": {
       "USD": 1920.0,
-      "EUR": 1772.95,
+      "EUR": 1773.95,
       "GBP": 1449.0,
       "AUD": 2917.0
      }
@@ -8954,7 +8954,7 @@
      "url": "https://averagedadofficial.com/products/huawei-mate-x7-global?variant=52510134665554",
      "prices": {
       "USD": 2251.0,
-      "EUR": 2078.95,
+      "EUR": 2079.95,
       "GBP": 1699.0,
       "AUD": 3420.0
      }
@@ -9039,7 +9039,7 @@
      "url": "https://averagedadofficial.com/products/xiaomi-17-ultra?variant=52363468767570",
      "prices": {
       "USD": 1298.0,
-      "EUR": 1197.95,
+      "EUR": 1198.95,
       "GBP": 979.0,
       "AUD": 1971.0
      }
@@ -9058,7 +9058,7 @@
       "USD": 2516.0,
       "EUR": 2323.95,
       "GBP": 1899.0,
-      "AUD": 3823.0
+      "AUD": 3822.0
      }
     },
     {
@@ -9073,7 +9073,7 @@
      "url": "https://averagedadofficial.com/products/huawei-mate-x7?variant=52298157162834",
      "prices": {
       "USD": 2649.0,
-      "EUR": 2445.95,
+      "EUR": 2446.95,
       "GBP": 1999.0,
       "AUD": 4024.0
      }
@@ -9109,7 +9109,7 @@
       "USD": 3046.0,
       "EUR": 2813.95,
       "GBP": 2299.0,
-      "AUD": 4628.0
+      "AUD": 4627.0
      }
     },
     {
@@ -9143,7 +9143,7 @@
       "USD": 1258.0,
       "EUR": 1161.95,
       "GBP": 949.0,
-      "AUD": 1911.0
+      "AUD": 1910.0
      }
     },
     {
@@ -9158,7 +9158,7 @@
      "url": "https://averagedadofficial.com/products/oneplus-15?variant=51893549007186",
      "prices": {
       "USD": 794.0,
-      "EUR": 732.95,
+      "EUR": 733.95,
       "GBP": 599.0,
       "AUD": 1206.0
      }
@@ -9192,7 +9192,7 @@
      "url": "https://averagedadofficial.com/products/oneplus-15?variant=51893549072722",
      "prices": {
       "USD": 1019.0,
-      "EUR": 940.95,
+      "EUR": 941.95,
       "GBP": 769.0,
       "AUD": 1548.0
      }
@@ -9209,7 +9209,7 @@
      "url": "https://averagedadofficial.com/products/honor-magic-8-pro?variant=51869939302738",
      "prices": {
       "USD": 1019.0,
-      "EUR": 940.95,
+      "EUR": 941.95,
       "GBP": 769.0,
       "AUD": 1548.0
      }
@@ -9311,7 +9311,7 @@
      "url": "https://averagedadofficial.com/products/huawei-pura-80-ultra?variant=50980718674258",
      "prices": {
       "USD": 1523.0,
-      "EUR": 1405.95,
+      "EUR": 1406.95,
       "GBP": 1149.0,
       "AUD": 2313.0
      }
@@ -9336,7 +9336,7 @@
    ]
   },
   "aduk": {
-   "checked": "2026-12-05T04:45:33Z",
+   "checked": "2026-12-05T15:15:37Z",
    "ok": true,
    "offers": [
     {
@@ -11722,7 +11722,7 @@
    ]
   },
   "tradingshenzhen": {
-   "checked": "2026-12-05T04:45:33Z",
+   "checked": "2026-12-05T15:15:37Z",
    "ok": true,
    "offers": [
     {
@@ -13688,12 +13688,12 @@
    ]
   },
   "tradingshenzhen_eu": {
-   "checked": "2026-12-05T04:45:33Z",
+   "checked": "2026-12-05T15:15:37Z",
    "ok": true,
    "offers": []
   },
   "gomibo": {
-   "checked": "2026-12-05T04:45:33Z",
+   "checked": "2026-12-05T15:15:37Z",
    "ok": true,
    "offers": [
     {
@@ -13800,12 +13800,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "Realme GT 8 Pro 16GB/512GB Blau",
-     "price": 835.0,
+     "price": 838.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/realme-gt-8-pro/512gb-blau",
      "prices": {
-      "EUR": 835.0
+      "EUR": 838.0
      }
     },
     {
@@ -13814,12 +13814,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "OnePlus 15 256GB Schwarz",
-     "price": 1483.0,
+     "price": 1481.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oneplus-15/256gb-schwarz",
      "prices": {
-      "EUR": 1483.0
+      "EUR": 1481.0
      }
     },
     {
@@ -13828,12 +13828,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "OnePlus 15 512GB Beige",
-     "price": 1308.0,
+     "price": 1313.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oneplus-15/512gb-beige",
      "prices": {
-      "EUR": 1308.0
+      "EUR": 1313.0
      }
     },
     {
@@ -14192,12 +14192,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "Motorola Razr 70 Ultra 512GB Lila",
-     "price": 1190.0,
+     "price": 1189.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/motorola-razr-70-ultra/512gb-lila",
      "prices": {
-      "EUR": 1190.0
+      "EUR": 1189.0
      }
     },
     {
@@ -14345,13 +14345,13 @@
      "model_id": "samsung-galaxy-z-fold-8-ultra",
      "edition": "global",
      "storage": "12/512",
-     "title": "Samsung Galaxy Z Fold 8 Ultra 512GB Wei\u00df",
-     "price": 1798.0,
+     "title": "Samsung Galaxy Z Fold 8 Ultra 512GB Schwarz",
+     "price": 1644.0,
      "currency": "EUR",
-     "available": true,
-     "url": "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/512gb-weiss",
+     "available": false,
+     "url": "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/512gb-schwarz",
      "prices": {
-      "EUR": 1798.0
+      "EUR": 1644.0
      }
     },
     {
@@ -18963,7 +18963,7 @@
     }
    ],
    "error": "Blocked: 403 from www.giztop.com - the site refuses or rate-limits automated access; use its affiliate feed/API",
-   "last_attempt": "2026-12-05T04:45:33Z"
+   "last_attempt": "2026-12-05T15:15:37Z"
   }
  }
 }

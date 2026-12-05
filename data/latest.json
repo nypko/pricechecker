@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T15:15:37Z",
+ "updated": "2026-12-05T23:03:00Z",
  "stores": {
   "wonda": {
-   "checked": "2026-12-05T15:15:37Z",
+   "checked": "2026-12-05T23:03:00Z",
    "ok": true,
    "offers": [
     {
@@ -3204,7 +3204,7 @@
    ]
   },
   "mobilemarvel": {
-   "checked": "2026-12-05T15:15:37Z",
+   "checked": "2026-12-05T23:03:00Z",
    "ok": true,
    "offers": [
     {
@@ -6695,7 +6695,7 @@
    ]
   },
   "averagedad": {
-   "checked": "2026-12-05T15:15:37Z",
+   "checked": "2026-12-05T23:03:00Z",
    "ok": true,
    "offers": [
     {
@@ -9336,7 +9336,7 @@
    ]
   },
   "aduk": {
-   "checked": "2026-12-05T15:15:37Z",
+   "checked": "2026-12-05T23:03:00Z",
    "ok": true,
    "offers": [
     {
@@ -11722,7 +11722,7 @@
    ]
   },
   "tradingshenzhen": {
-   "checked": "2026-12-05T15:15:37Z",
+   "checked": "2026-12-05T23:03:00Z",
    "ok": true,
    "offers": [
     {
@@ -13688,12 +13688,12 @@
    ]
   },
   "tradingshenzhen_eu": {
-   "checked": "2026-12-05T15:15:37Z",
+   "checked": "2026-12-05T23:03:00Z",
    "ok": true,
    "offers": []
   },
   "gomibo": {
-   "checked": "2026-12-05T15:15:37Z",
+   "checked": "2026-12-05T23:03:00Z",
    "ok": true,
    "offers": [
     {
@@ -18963,7 +18963,7 @@
     }
    ],
    "error": "Blocked: 403 from www.giztop.com - the site refuses or rate-limits automated access; use its affiliate feed/API",
-   "last_attempt": "2026-12-05T15:15:37Z"
+   "last_attempt": "2026-12-05T23:03:00Z"
   }
  }
 }

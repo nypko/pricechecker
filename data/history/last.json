@@ -2408,7 +2408,7 @@
 1
 ],
 "gomibo|apple-iphone-18-pro-max|global|12/512": [
-1742.0,
+1744.0,
 1
 ],
 "gomibo|apple-iphone-18-pro|global|12/1024": [
@@ -2429,7 +2429,7 @@
 ],
 "gomibo|apple-iphone-duo|global|12/1024": [
 2848.0,
-1
+0
 ],
 "gomibo|apple-iphone-duo|global|12/2048": [
 3528.0,
@@ -2452,7 +2452,7 @@
 0
 ],
 "gomibo|google-pixel-11-pro-xl|global|12/256": [
-1150.0,
+1073.0,
 1
 ],
 "gomibo|google-pixel-11-pro-xl|global|16/512": [
@@ -2492,11 +2492,11 @@
 1
 ],
 "gomibo|honor-magic-v6|global|16/512": [
-1510.0,
+1514.0,
 1
 ],
 "gomibo|motorola-razr-70-ultra|global|16/512": [
-1189.0,
+1200.0,
 1
 ],
 "gomibo|motorola-razr-fold|global|16/512": [
@@ -2504,15 +2504,15 @@
 1
 ],
 "gomibo|oneplus-15|global|12/256": [
-1481.0,
+1479.0,
 1
 ],
 "gomibo|oneplus-15|global|16/512": [
-1313.0,
+1311.0,
 1
 ],
 "gomibo|oppo-find-n5|global|16/512": [
-1184.0,
+1192.0,
 1
 ],
 "gomibo|oppo-find-n6|global|16/512": [
@@ -2544,7 +2544,7 @@
 1
 ],
 "gomibo|oppo-find-x9-ultra|global|16/1024": [
-1752.0,
+1746.0,
 1
 ],
 "gomibo|oppo-find-x9s|global|12/512": [
@@ -2560,7 +2560,7 @@
 1
 ],
 "gomibo|realme-gt-8-pro|global|16/512": [
-838.0,
+840.0,
 1
 ],
 "gomibo|redmi-k100-pro-max|global|12/256": [
@@ -2616,7 +2616,7 @@
 1
 ],
 "gomibo|samsung-galaxy-z-flip-8|global|12/512": [
-975.0,
+982.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|12/256": [
@@ -2624,8 +2624,8 @@
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|12/512": [
-1644.0,
-0
+1677.0,
+1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|16/1024": [
 1824.0,
@@ -2692,7 +2692,7 @@
 1
 ],
 "gomibo|xiaomi-17-ultra|global|16/512": [
-1116.0,
+1104.0,
 1
 ],
 "gomibo|xiaomi-17t-pro|global|12/1024": [

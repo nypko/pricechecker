@@ -6,7 +6,7 @@
   },
   "apple-iphone-18-pro-max": {
    "left": "",
-   "ref": 1544.95
+   "ref": 1550.95
   },
   "apple-iphone-duo": {
    "left": "",
@@ -18,7 +18,7 @@
   },
   "google-pixel-10-pro-xl": {
    "left": "",
-   "ref": 898.95
+   "ref": 904.95
   },
   "google-pixel-11": {
    "left": "",
@@ -30,7 +30,7 @@
   },
   "google-pixel-11-pro-xl": {
    "left": "",
-   "ref": 1145.95
+   "ref": 1074.95
   },
   "honor-magic-8": {
    "left": "shipping and import tax",
@@ -70,11 +70,11 @@
   },
   "huawei-mate-80": {
    "left": "import tax",
-   "ref": 842.65
+   "ref": 853.8
   },
   "huawei-mate-80-pro": {
    "left": "import tax",
-   "ref": 1000.59
+   "ref": 1015.45
   },
   "huawei-mate-80-pro-max": {
    "left": "",
@@ -217,18 +217,6 @@
    "ref": 707.0
   },
   "posted": [
-   {
-    "at": "2026-11-24T02:54:54Z",
-    "eur": 973.95,
-    "slug": "google-pixel-11-pro",
-    "was": 1060.95
-   },
-   {
-    "at": "2026-11-24T02:54:54Z",
-    "eur": 1175.95,
-    "slug": "motorola-razr-70-ultra",
-    "was": 1277.95
-   },
    {
     "at": "2026-11-25T09:29:02Z",
     "eur": 670.95,
@@ -444,11 +432,17 @@
     "eur": 834.95,
     "slug": "samsung-galaxy-z-flip-8",
     "was": 868.95
+   },
+   {
+    "at": "2026-12-08T17:37:31Z",
+    "eur": 1074.95,
+    "slug": "google-pixel-11-pro-xl",
+    "was": 1145.95
    }
   ],
   "realme-gt-8-pro": {
    "left": "",
-   "ref": 703.95
+   "ref": 709.95
   },
   "redmagic-12-pro-plus": {
    "left": "",
@@ -476,11 +470,11 @@
   },
   "samsung-galaxy-s26-ultra": {
    "left": "",
-   "ref": 1078.95
+   "ref": 1079.95
   },
   "samsung-galaxy-z-flip-8": {
    "left": "",
-   "ref": 834.95
+   "ref": 840.95
   },
   "samsung-galaxy-z-fold-8": {
    "left": "",
@@ -556,11 +550,11 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 502.95
+   "ref": 504.95
   },
   "xiaomi-17t-pro": {
    "left": "",
-   "ref": 698.95
+   "ref": 704.95
   },
   "xiaomi-18-fold": {
    "left": "",
@@ -579,5 +573,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-07T16:22:24Z"
+ "updated": "2026-12-08T17:37:32Z"
 }

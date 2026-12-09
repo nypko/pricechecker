@@ -42,15 +42,15 @@
    "GBP": 0.7687,
    "AUD": 1.59
   },
-  "fetched": "2026-12-08T17:22:11+00:00"
+  "fetched": "2026-12-09T17:39:02+00:00"
  },
  "https://averagedadofficial.com": {
   "currency": "GBP",
   "rates": {
    "GBP": 1.0,
-   "USD": 1.3274076,
-   "EUR": 1.2229494,
-   "AUD": 2.0039634
+   "USD": 1.33059,
+   "EUR": 1.22349,
+   "AUD": 2.0155506
   },
   "checked": [
    "GBP",
@@ -59,7 +59,7 @@
    "GBP",
    "AUD"
   ],
-  "fetched": "2026-12-02T04:56:47+00:00"
+  "fetched": "2026-12-09T17:18:35+00:00"
  },
  "https://adukofficial.com": {
   "currency": "GBP",

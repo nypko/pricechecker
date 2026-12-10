@@ -1,7 +1,7 @@
 {
 "https://www.gomibo.de/google-pixel-10-pro-eu/128gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 10 Pro 128GB Schwarz",
 "price": 689.0,
@@ -12,7 +12,7 @@
 },
 "https://www.gomibo.de/google-pixel-10-pro-xl-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 10 Pro XL 256GB Schwarz",
 "price": 903.0,
@@ -23,10 +23,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-eu/512gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 512GB Gr\u00fcn",
-"price": 920.0,
+"price": 916.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -34,10 +34,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-eu/256gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 256GB Gr\u00fcn",
-"price": 741.0,
+"price": 737.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -45,10 +45,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-eu/256gb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 256GB Hellblau",
-"price": 746.0,
+"price": 742.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -56,21 +56,21 @@
 },
 "https://www.gomibo.de/google-pixel-11-eu/256gb-rosa": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 256GB Rosa",
-"price": 760.0,
+"price": 756.0,
 "currency": "EUR",
-"available": false,
+"available": true,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/google-pixel-11-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 256GB Schwarz",
-"price": 751.0,
+"price": 748.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -78,10 +78,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-eu/512gb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 512GB Hellblau",
-"price": 896.0,
+"price": 892.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -89,10 +89,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-eu/512gb-rosa": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 512GB Rosa",
-"price": 920.0,
+"price": 916.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -100,10 +100,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 512GB Schwarz",
-"price": 896.0,
+"price": 892.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -111,10 +111,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-eu/256gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro 256GB Gr\u00fcn",
-"price": 915.0,
+"price": 910.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -122,10 +122,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro 512GB Schwarz ",
-"price": 1064.0,
+"price": 1061.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 16384
@@ -133,10 +133,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-eu/256gb-hellgrun": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro 256GB Hellgr\u00fcn",
-"price": 937.0,
+"price": 933.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -144,10 +144,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-eu/256gb-rosa": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro 256GB Rosa",
-"price": 914.0,
+"price": 910.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -155,10 +155,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro 256GB Schwarz",
-"price": 912.0,
+"price": 908.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -166,10 +166,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-xl-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro XL 256GB Schwarz",
-"price": 1150.0,
+"price": 1074.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -177,10 +177,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-xl-eu/256gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro XL 256GB Gr\u00fcn",
-"price": 1198.0,
+"price": 1193.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -188,21 +188,21 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-xl-eu/256gb-hellgrun": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro XL 256GB Hellgr\u00fcn",
-"price": 1073.0,
+"price": 1076.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/google-pixel-11-pro-xl-eu/512gb-hellgrun": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro XL 512GB Hellgr\u00fcn",
-"price": 1455.0,
+"price": 1450.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 16384
@@ -210,10 +210,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-xl-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro XL 512GB Schwarz",
-"price": 1455.0,
+"price": 1450.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 16384
@@ -221,7 +221,7 @@
 },
 "https://www.gomibo.de/oppo-find-n5/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find N5 512GB Schwarz",
 "price": 1192.0,
@@ -232,7 +232,7 @@
 },
 "https://www.gomibo.de/oppo-find-n5/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find N5 512GB Wei\u00df",
 "price": 1142.0,
@@ -243,7 +243,7 @@
 },
 "https://www.gomibo.de/honor-magic-v5/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V5 16GB/512GB Schwarz",
 "price": 1149.0,
@@ -254,7 +254,7 @@
 },
 "https://www.gomibo.de/honor-magic-v5/512gb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V5 16GB/512GB Gold",
 "price": 1158.0,
@@ -265,7 +265,7 @@
 },
 "https://www.gomibo.de/vivo-x300-pro/512gb-braun": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X300 Pro 16GB/512GB Braun",
 "price": 1046.0,
@@ -276,10 +276,10 @@
 },
 "https://www.gomibo.de/oppo-find-x9-pro/512gb-grau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X9 Pro 16GB/512GB Grau",
-"price": 1152.0,
+"price": 1208.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -287,7 +287,7 @@
 },
 "https://www.gomibo.de/oppo-find-x9-pro/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X9 Pro 16GB/512GB Wei\u00df",
 "price": 1162.0,
@@ -296,20 +296,9 @@
 "ram_mb": 16384
 }
 },
-"https://www.gomibo.de/realme-gt-8-pro/256gb-weiss": {
-"lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
-"info": {
-"name": "Realme GT 8 Pro 12GB/256GB Wei\u00df",
-"price": 708.0,
-"currency": "EUR",
-"available": true,
-"ram_mb": 12288
-}
-},
 "https://www.gomibo.de/realme-gt-8-pro/256gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Realme GT 8 Pro 12GB/256GB Blau",
 "price": 713.0,
@@ -320,10 +309,10 @@
 },
 "https://www.gomibo.de/realme-gt-8-pro/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Realme GT 8 Pro 16GB/512GB Blau",
-"price": 860.0,
+"price": 863.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -331,10 +320,10 @@
 },
 "https://www.gomibo.de/oneplus-15/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OnePlus 15 256GB Schwarz",
-"price": 1475.0,
+"price": 1471.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -342,10 +331,10 @@
 },
 "https://www.gomibo.de/oneplus-15/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OnePlus 15 512GB Schwarz",
-"price": 1321.0,
+"price": 1326.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -353,10 +342,10 @@
 },
 "https://www.gomibo.de/oneplus-15/512gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OnePlus 15 512GB Lila",
-"price": 1402.0,
+"price": 1414.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -364,10 +353,10 @@
 },
 "https://www.gomibo.de/oneplus-15/512gb-beige": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OnePlus 15 512GB Beige",
-"price": 1313.0,
+"price": 1316.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -375,7 +364,7 @@
 },
 "https://www.gomibo.de/honor-magic8-pro/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic8 Pro 512GB Schwarz",
 "price": 992.0,
@@ -386,7 +375,7 @@
 },
 "https://www.gomibo.de/honor-magic8-pro/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic8 Pro 512GB Blau",
 "price": 921.0,
@@ -397,29 +386,18 @@
 },
 "https://www.gomibo.de/honor-magic8-pro/512gb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic8 Pro 512GB Gold",
-"price": 967.0,
+"price": 977.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
 }
 },
-"https://www.gomibo.de/honor-magic8-pro/1tb-gold": {
-"lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
-"info": {
-"name": "Honor Magic8 Pro 1TB Gold",
-"price": 1051.0,
-"currency": "EUR",
-"available": false,
-"ram_mb": 16384
-}
-},
 "https://www.gomibo.de/samsung-galaxy-s26-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 256GB Schwarz",
 "price": 730.0,
@@ -430,7 +408,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/256gb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 256GB Hellblau",
 "price": 719.0,
@@ -441,7 +419,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/256gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 256GB Lila",
 "price": 729.0,
@@ -452,7 +430,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 512GB Hellblau",
 "price": 891.0,
@@ -463,7 +441,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 512GB Lila",
 "price": 899.0,
@@ -474,7 +452,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 512GB Wei\u00df",
 "price": 897.0,
@@ -485,7 +463,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 512GB Schwarz",
 "price": 879.0,
@@ -496,7 +474,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 256GB Wei\u00df",
 "price": 729.0,
@@ -507,7 +485,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/256gb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 256GB Gold",
 "price": 856.0,
@@ -518,10 +496,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/256gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 256GB Silber",
-"price": 766.0,
+"price": 767.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -529,7 +507,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 512GB Gold",
 "price": 899.0,
@@ -540,7 +518,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 512GB Silber",
 "price": 863.0,
@@ -551,18 +529,18 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/128gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 128GB Schwarz",
 "price": 710.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/samsung-galaxy-s26-eu/128gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 128GB Lila",
 "price": 679.0,
@@ -573,7 +551,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 256GB Schwarz",
 "price": 1108.0,
@@ -584,18 +562,18 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 1TB Hellblau",
-"price": 1558.0,
+"price": 1549.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 16384
 }
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 1TB Lila",
 "price": 1594.0,
@@ -606,21 +584,21 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 1TB Wei\u00df",
-"price": 1577.0,
+"price": 1568.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 16384
 }
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 1TB Schwarz",
-"price": 1552.0,
+"price": 1551.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 16384
@@ -628,7 +606,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/256gb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 256GB Hellblau",
 "price": 1111.0,
@@ -639,7 +617,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/256gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 256GB Lila",
 "price": 1103.0,
@@ -650,7 +628,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 256GB Wei\u00df",
 "price": 1109.0,
@@ -661,7 +639,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/512gb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 512GB Hellblau",
 "price": 1260.0,
@@ -672,7 +650,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/512gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 512GB Lila",
 "price": 1258.0,
@@ -683,7 +661,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 512GB Wei\u00df",
 "price": 1244.0,
@@ -694,10 +672,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 512GB Schwarz",
-"price": 1230.0,
+"price": 1237.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -705,7 +683,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/256gb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 256GB Gold",
 "price": 1116.0,
@@ -716,7 +694,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/256gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 256GB Silber",
 "price": 1078.0,
@@ -727,7 +705,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/512gb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 512GB Gold",
 "price": 1307.0,
@@ -738,10 +716,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/512gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 512GB Silber",
-"price": 1241.0,
+"price": 1232.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -749,7 +727,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 1TB Silber",
 "price": 1510.0,
@@ -760,7 +738,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26 Ultra 1TB Gold",
 "price": 1499.0,
@@ -771,7 +749,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 256GB Schwarz",
 "price": 968.0,
@@ -782,7 +760,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/256gb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 256GB Hellblau",
 "price": 938.0,
@@ -793,10 +771,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/256gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 256GB Lila",
-"price": 949.0,
+"price": 945.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -804,7 +782,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 256GB Wei\u00df",
 "price": 956.0,
@@ -815,7 +793,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/512gb-hellblau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 512GB Hellblau",
 "price": 1099.0,
@@ -826,7 +804,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/512gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 512GB Lila",
 "price": 1063.0,
@@ -837,7 +815,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 512GB Schwarz",
 "price": 1069.0,
@@ -848,10 +826,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 512GB Wei\u00df",
-"price": 1038.0,
+"price": 1029.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -859,7 +837,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/256gb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 256GB Gold",
 "price": 951.0,
@@ -870,21 +848,21 @@
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/256gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 256GB Silber",
-"price": 945.0,
+"price": 963.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/512gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy S26+ 512GB Silber",
-"price": 1023.0,
+"price": 1073.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -892,10 +870,10 @@
 },
 "https://www.gomibo.de/xiaomi-17/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17 512GB Schwarz",
-"price": 859.0,
+"price": 879.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -903,7 +881,7 @@
 },
 "https://www.gomibo.de/xiaomi-17/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17 256GB Schwarz",
 "price": 899.0,
@@ -914,10 +892,10 @@
 },
 "https://www.gomibo.de/xiaomi-17/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17 512GB Blau",
-"price": 899.0,
+"price": 949.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -925,7 +903,7 @@
 },
 "https://www.gomibo.de/xiaomi-17-ultra/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17 Ultra 512GB Schwarz",
 "price": 1126.0,
@@ -936,7 +914,7 @@
 },
 "https://www.gomibo.de/xiaomi-17-ultra/512gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17 Ultra 512GB Gr\u00fcn",
 "price": 1102.0,
@@ -947,10 +925,10 @@
 },
 "https://www.gomibo.de/xiaomi-17-ultra/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17 Ultra 512GB Wei\u00df",
-"price": 1108.0,
+"price": 1111.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -958,7 +936,7 @@
 },
 "https://www.gomibo.de/xiaomi-17-ultra/1tb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17 Ultra 1TB Wei\u00df",
 "price": 1291.0,
@@ -969,10 +947,10 @@
 },
 "https://www.gomibo.de/xiaomi-17-ultra/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17 Ultra 1TB Schwarz",
-"price": 1289.0,
+"price": 1283.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 16384
@@ -980,7 +958,7 @@
 },
 "https://www.gomibo.de/oppo-find-n6/512gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find N6 512GB Silber",
 "price": 1706.0,
@@ -991,7 +969,7 @@
 },
 "https://www.gomibo.de/oppo-find-n6/512gb-orange": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find N6 512GB Orange",
 "price": 1842.0,
@@ -1002,7 +980,7 @@
 },
 "https://www.gomibo.de/motorola-razr-fold/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Motorola Razr Fold 512GB Schwarz",
 "price": 1299.0,
@@ -1013,7 +991,7 @@
 },
 "https://www.gomibo.de/motorola-razr-fold/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Motorola Razr Fold 512GB Wei\u00df",
 "price": 1339.0,
@@ -1024,7 +1002,7 @@
 },
 "https://www.gomibo.de/oppo-find-x9-ultra/512gb-orange": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X9 Ultra 512GB Orange",
 "price": 1494.0,
@@ -1035,7 +1013,7 @@
 },
 "https://www.gomibo.de/oppo-find-x9-ultra/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X9 Ultra 512GB Schwarz",
 "price": 1474.0,
@@ -1046,7 +1024,7 @@
 },
 "https://www.gomibo.de/oppo-find-x9-ultra/1tb-orange": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X9 Ultra 1TB Orange",
 "price": 1752.0,
@@ -1057,7 +1035,7 @@
 },
 "https://www.gomibo.de/oppo-find-x9-ultra/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X9 Ultra 1TB Schwarz",
 "price": 1746.0,
@@ -1068,10 +1046,10 @@
 },
 "https://www.gomibo.de/vivo-x300-ultra/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X300 Ultra 1TB Schwarz",
-"price": 1704.0,
+"price": 1705.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -1079,10 +1057,10 @@
 },
 "https://www.gomibo.de/vivo-x300-ultra/512gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X300 Ultra 512GB Gr\u00fcn",
-"price": 1502.0,
+"price": 1501.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -1090,7 +1068,7 @@
 },
 "https://www.gomibo.de/vivo-x300-ultra/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X300 Ultra 512GB Schwarz",
 "price": 1509.0,
@@ -1101,7 +1079,7 @@
 },
 "https://www.gomibo.de/vivo-x300-ultra/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X300 Ultra 512GB Wei\u00df",
 "price": 1517.0,
@@ -1112,18 +1090,18 @@
 },
 "https://www.gomibo.de/xiaomi-17t-pro-de/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17T Pro 512GB Blau",
 "price": 696.0,
 "currency": "EUR",
-"available": false,
+"available": true,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/xiaomi-17t-pro-de/512gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17T Pro 512GB Lila",
 "price": 717.0,
@@ -1134,7 +1112,7 @@
 },
 "https://www.gomibo.de/xiaomi-17t-pro-de/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17T Pro 512GB Schwarz",
 "price": 703.0,
@@ -1145,7 +1123,7 @@
 },
 "https://www.gomibo.de/xiaomi-17t-pro-de/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17T Pro 1TB Schwarz",
 "price": 841.0,
@@ -1156,10 +1134,10 @@
 },
 "https://www.gomibo.de/xiaomi-17t-de/256gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17T 256GB Blau",
-"price": 529.0,
+"price": 536.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1167,7 +1145,7 @@
 },
 "https://www.gomibo.de/xiaomi-17t-de/256gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17T 256GB Lila",
 "price": 503.0,
@@ -1178,18 +1156,18 @@
 },
 "https://www.gomibo.de/xiaomi-17t-de/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 17T 256GB Schwarz",
-"price": 532.0,
+"price": 536.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/honor-magic-v6/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V6 512GB Schwarz",
 "price": 1514.0,
@@ -1200,7 +1178,7 @@
 },
 "https://www.gomibo.de/honor-magic-v6/512gb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V6 512GB Gold",
 "price": 1514.0,
@@ -1211,7 +1189,7 @@
 },
 "https://www.gomibo.de/honor-magic-v6/512gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V6 512GB Rot",
 "price": 1514.0,
@@ -1222,7 +1200,7 @@
 },
 "https://www.gomibo.de/honor-magic-v6/1tb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V6 1TB Rot",
 "price": 1625.0,
@@ -1233,7 +1211,7 @@
 },
 "https://www.gomibo.de/honor-magic-v6/1tb-gold": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V6 1TB Gold",
 "price": 1674.0,
@@ -1244,7 +1222,7 @@
 },
 "https://www.gomibo.de/honor-magic-v6/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V6 512GB Wei\u00df",
 "price": 1519.0,
@@ -1255,7 +1233,7 @@
 },
 "https://www.gomibo.de/sony-xperia-1-viii/256gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Sony Xperia 1 VIII 256GB Rot",
 "price": 1563.0,
@@ -1266,7 +1244,7 @@
 },
 "https://www.gomibo.de/sony-xperia-1-viii/256gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Sony Xperia 1 VIII 256GB Silber",
 "price": 1560.0,
@@ -1277,7 +1255,7 @@
 },
 "https://www.gomibo.de/sony-xperia-1-viii/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Sony Xperia 1 VIII 256GB Schwarz",
 "price": 1566.0,
@@ -1288,10 +1266,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/256gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 256GB Lila",
-"price": 1421.0,
+"price": 1413.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1299,10 +1277,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 256GB Wei\u00df",
-"price": 1348.0,
+"price": 1349.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1310,7 +1288,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/512gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 512GB Lila",
 "price": 1549.0,
@@ -1321,7 +1299,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 512GB Wei\u00df",
 "price": 1513.0,
@@ -1332,10 +1310,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 512GB Schwarz",
-"price": 1520.0,
+"price": 1519.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1343,7 +1321,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 256GB Schwarz",
 "price": 1414.0,
@@ -1354,18 +1332,18 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 1TB Schwarz",
-"price": 1746.0,
+"price": 1741.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 16384
 }
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/1tb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 1TB Gr\u00fcn",
 "price": 1843.0,
@@ -1376,7 +1354,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/1tb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 1TB Lila",
 "price": 1728.0,
@@ -1387,10 +1365,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/1tb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 1TB Wei\u00df",
-"price": 1718.0,
+"price": 1712.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 16384
@@ -1398,7 +1376,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/256gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 256GB Gr\u00fcn",
 "price": 1422.0,
@@ -1409,29 +1387,29 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/512gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 512GB Gr\u00fcn",
-"price": 1525.0,
-"currency": "EUR",
-"available": false,
-"ram_mb": 12288
-}
-},
-"https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/256gb-schwarz": {
-"lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
-"info": {
-"name": "Samsung Galaxy Z Fold 8 Ultra 256GB Schwarz",
-"price": 1504.0,
+"price": 1531.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
 }
 },
+"https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/256gb-schwarz": {
+"lastmod": "",
+"fetched": "2026-12-10T07:36:16+00:00",
+"info": {
+"name": "Samsung Galaxy Z Fold 8 Ultra 256GB Schwarz",
+"price": 1509.0,
+"currency": "EUR",
+"available": false,
+"ram_mb": 12288
+}
+},
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/512gb-dunkelviolett": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 512GB Dunkelviolett",
 "price": 1659.0,
@@ -1442,10 +1420,10 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/256gb-dunkelviolett": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 256GB Dunkelviolett",
-"price": 1453.0,
+"price": 1442.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1453,7 +1431,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 256GB Wei\u00df",
 "price": 1449.0,
@@ -1464,21 +1442,21 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 512GB Wei\u00df",
-"price": 1798.0,
+"price": 1810.0,
 "currency": "EUR",
-"available": false,
+"available": true,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 512GB Schwarz",
-"price": 1637.0,
+"price": 1641.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1486,7 +1464,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 1TB Schwarz",
 "price": 1887.0,
@@ -1497,7 +1475,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/1tb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 1TB Wei\u00df",
 "price": 1875.0,
@@ -1508,7 +1486,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/1tb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 1TB Dunkelviolett",
 "price": 1899.0,
@@ -1519,7 +1497,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/1tb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 1TB Gr\u00fcn",
 "price": 1869.0,
@@ -1530,29 +1508,29 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/256gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 256GB Gr\u00fcn",
-"price": 1548.0,
+"price": 1542.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/512gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Fold 8 Ultra 512GB Gr\u00fcn",
 "price": 1677.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/vivo-x-fold6/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X Fold6 12GB/512GB Schwarz",
 "price": 1952.0,
@@ -1563,10 +1541,10 @@
 },
 "https://www.gomibo.de/vivo-x-fold6/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X Fold6 12GB/512GB Blau",
-"price": 1923.0,
+"price": 1915.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1574,10 +1552,10 @@
 },
 "https://www.gomibo.de/motorola-razr-70-ultra/512gb-lila": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Motorola Razr 70 Ultra 512GB Lila",
-"price": 1197.0,
+"price": 1194.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -1585,18 +1563,18 @@
 },
 "https://www.gomibo.de/oppo-find-x10/256gb-grau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X10 12GB/256GB Grau",
 "price": 1113.0,
 "currency": "EUR",
-"available": false,
+"available": true,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/oppo-find-x10/512gb-grau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X10 12GB/512GB Grau",
 "price": 1390.0,
@@ -1607,10 +1585,10 @@
 },
 "https://www.gomibo.de/oppo-find-x10/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X10 12GB/512GB Blau",
-"price": 1390.0,
+"price": 1344.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1618,7 +1596,7 @@
 },
 "https://www.gomibo.de/oppo-find-x10/256gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X10 12GB/256GB Blau",
 "price": 1143.0,
@@ -1629,7 +1607,7 @@
 },
 "https://www.gomibo.de/apple-iphone-duo-eu/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone Duo 256GB Wei\u00df",
 "price": 2300.0,
@@ -1640,10 +1618,10 @@
 },
 "https://www.gomibo.de/apple-iphone-duo-eu/2tb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone Duo 2TB Blau",
-"price": 3708.0,
+"price": 3799.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -1651,10 +1629,10 @@
 },
 "https://www.gomibo.de/apple-iphone-duo-eu/2tb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone Duo 2TB Wei\u00df",
-"price": 3708.0,
+"price": 3799.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -1662,10 +1640,10 @@
 },
 "https://www.gomibo.de/apple-iphone-duo-eu/1tb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone Duo 1TB Blau",
-"price": 3008.0,
+"price": 3049.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -1673,10 +1651,10 @@
 },
 "https://www.gomibo.de/apple-iphone-duo-eu/1tb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone Duo 1TB Wei\u00df",
-"price": 3008.0,
+"price": 3049.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -1684,7 +1662,7 @@
 },
 "https://www.gomibo.de/apple-iphone-duo-eu/256gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone Duo 256GB Blau",
 "price": 2300.0,
@@ -1695,10 +1673,10 @@
 },
 "https://www.gomibo.de/apple-iphone-duo-eu/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone Duo 512GB Blau",
-"price": 2548.0,
+"price": 2549.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -1706,7 +1684,7 @@
 },
 "https://www.gomibo.de/apple-iphone-duo-eu/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone Duo 512GB Wei\u00df",
 "price": 2549.0,
@@ -1717,7 +1695,7 @@
 },
 "https://www.gomibo.de/vivo-x500-pro/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 Pro 12GB/256GB Schwarz",
 "price": 1319.0,
@@ -1728,7 +1706,7 @@
 },
 "https://www.gomibo.de/vivo-x500-pro-max/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 Pro Max 12GB/512GB Schwarz",
 "price": 1611.0,
@@ -1739,10 +1717,10 @@
 },
 "https://www.gomibo.de/honor-magic-v5/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V5 16GB/512GB Wei\u00df",
-"price": 1149.0,
+"price": 1142.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -1750,10 +1728,10 @@
 },
 "https://www.gomibo.de/vivo-x500-pro-max/256gb-grau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 Pro Max 12GB/256GB Grau",
-"price": 1496.0,
+"price": 1479.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1761,7 +1739,7 @@
 },
 "https://www.gomibo.de/vivo-x500-pro-max/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 Pro Max 12GB/256GB Schwarz",
 "price": 1450.0,
@@ -1772,7 +1750,7 @@
 },
 "https://www.gomibo.de/vivo-x500-pro/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 Pro 12GB/256GB Wei\u00df",
 "price": 1319.0,
@@ -1783,7 +1761,7 @@
 },
 "https://www.gomibo.de/vivo-x500-pro-max/512gb-grau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 Pro Max 12GB/512GB Grau",
 "price": 1654.0,
@@ -1794,10 +1772,10 @@
 },
 "https://www.gomibo.de/vivo-x500-pro-max/512gb-orange": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 Pro Max 12GB/512GB Orange",
-"price": 1654.0,
+"price": 1606.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1805,10 +1783,10 @@
 },
 "https://www.gomibo.de/vivo-x500/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 12GB/512GB Schwarz",
-"price": 1273.0,
+"price": 1249.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1816,10 +1794,10 @@
 },
 "https://www.gomibo.de/vivo-x500/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 12GB/512GB Wei\u00df",
-"price": 1299.0,
+"price": 1249.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -1827,7 +1805,7 @@
 },
 "https://www.gomibo.de/honor-magic-v6/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Honor Magic V6 1TB Schwarz",
 "price": 1673.0,
@@ -1838,7 +1816,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-de/256gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro 256GB Blau",
 "price": 1399.0,
@@ -1849,29 +1827,29 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-de/512gb-bla": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro 512GB Blau",
 "price": 1599.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/xiaomi-18-pro-de/256gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro 256GB Rot",
 "price": 1399.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/xiaomi-18-pro-de/512gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro 512GB Rot",
 "price": 1599.0,
@@ -1882,7 +1860,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-de/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro 256GB Wei\u00df",
 "price": 1399.0,
@@ -1893,7 +1871,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-de/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro 512GB Wei\u00df",
 "price": 1599.0,
@@ -1904,7 +1882,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-de/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro 256GB Schwarz",
 "price": 1399.0,
@@ -1915,7 +1893,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-de/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro 512GB Schwarz",
 "price": 1599.0,
@@ -1926,7 +1904,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-max-de/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro Max 256GB Schwarz",
 "price": 1599.0,
@@ -1937,7 +1915,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-max-de/256gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro Max 256GB Blau",
 "price": 1599.0,
@@ -1948,7 +1926,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-max-de/256gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro Max 256GB Rot",
 "price": 1599.0,
@@ -1959,7 +1937,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-max-de/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro Max 256GB Wei\u00df",
 "price": 1599.0,
@@ -1970,7 +1948,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-max-de/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro Max 512GB Schwarz",
 "price": 1799.0,
@@ -1981,7 +1959,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-max-de/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro Max 512GB Blau",
 "price": 1799.0,
@@ -1992,7 +1970,7 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-max-de/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro Max 512GB Wei\u00df",
 "price": 1799.0,
@@ -2003,18 +1981,18 @@
 },
 "https://www.gomibo.de/xiaomi-18-pro-max-de/512gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi 18 Pro Max 512GB Rot",
 "price": 1799.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/vivo-x500/512gb-grau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "vivo X500 12GB/512GB Grau",
 "price": 1290.0,
@@ -2025,7 +2003,7 @@
 },
 "https://www.gomibo.de/xiaomi-leica-leitzphone/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Xiaomi Leica Leitzphone 1TB Schwarz",
 "price": 1658.0,
@@ -2036,7 +2014,7 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/256gb-rosa": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Flip 8 256GB Rosa",
 "price": 899.0,
@@ -2047,21 +2025,21 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/256gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Flip 8 256GB Wei\u00df",
 "price": 839.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Flip 8 512GB Wei\u00df",
-"price": 982.0,
+"price": 975.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2069,18 +2047,18 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Flip 8 256GB Schwarz",
-"price": 868.0,
+"price": 871.0,
 "currency": "EUR",
-"available": false,
+"available": true,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/512gb-rosa": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Flip 8 512GB Rosa",
 "price": 1030.0,
@@ -2091,18 +2069,18 @@
 },
 "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Flip 8 512GB Schwarz",
-"price": 1015.0,
+"price": 1024.0,
 "currency": "EUR",
-"available": false,
+"available": true,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/512gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Samsung Galaxy Z Flip 8 512GB Gr\u00fcn",
 "price": 1005.0,
@@ -2113,10 +2091,10 @@
 },
 "https://www.gomibo.de/poco-f9-pro/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Pro 256GB Schwarz",
-"price": 668.0,
+"price": 669.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -2124,10 +2102,10 @@
 },
 "https://www.gomibo.de/poco-f9-pro/256gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Pro 256GB Gr\u00fcn",
-"price": 639.0,
+"price": 616.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2135,10 +2113,10 @@
 },
 "https://www.gomibo.de/poco-f9-pro/512gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Pro 512GB Gr\u00fcn",
-"price": 721.0,
+"price": 716.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -2146,7 +2124,7 @@
 },
 "https://www.gomibo.de/poco-f9-pro/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Pro 512GB Wei\u00df",
 "price": 723.0,
@@ -2157,10 +2135,10 @@
 },
 "https://www.gomibo.de/poco-f9-pro/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Pro 512GB Schwarz",
-"price": 726.0,
+"price": 719.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2168,7 +2146,7 @@
 },
 "https://www.gomibo.de/poco-f9-ultra/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Ultra 256GB Schwarz",
 "price": 771.0,
@@ -2179,7 +2157,7 @@
 },
 "https://www.gomibo.de/poco-f9-ultra/512gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Ultra 512GB Rot",
 "price": 988.0,
@@ -2190,7 +2168,7 @@
 },
 "https://www.gomibo.de/poco-f9-ultra/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Ultra 512GB Schwarz",
 "price": 988.0,
@@ -2201,7 +2179,7 @@
 },
 "https://www.gomibo.de/poco-f9-ultra/256gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "POCO F9 Ultra 256GB Rot",
 "price": 770.0,
@@ -2212,7 +2190,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/256gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 256GB Blau",
 "price": 1588.0,
@@ -2223,7 +2201,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/256gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 256GB Silber",
 "price": 1549.0,
@@ -2234,18 +2212,18 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/1tb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 1TB Blau",
 "price": 2258.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/1tb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 1TB Silber",
 "price": 2308.0,
@@ -2256,7 +2234,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/256gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 256GB Rot",
 "price": 1579.0,
@@ -2267,7 +2245,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 256GB Schwarz",
 "price": 1549.0,
@@ -2278,10 +2256,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 512GB Blau",
-"price": 1744.0,
+"price": 1742.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2289,21 +2267,21 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/512gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 512GB Rot",
-"price": 1869.0,
+"price": 1878.0,
 "currency": "EUR",
-"available": true,
+"available": false,
 "ram_mb": 12288
 }
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/512gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 512GB Silber",
-"price": 1869.0,
+"price": 1870.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2311,7 +2289,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 512GB Schwarz",
 "price": 1788.0,
@@ -2322,7 +2300,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/1tb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 1TB Rot",
 "price": 2278.0,
@@ -2333,10 +2311,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 1TB Schwarz",
-"price": 2297.0,
+"price": 2383.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -2344,10 +2322,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/2tb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 2TB Blau",
-"price": 2949.0,
+"price": 2798.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2355,7 +2333,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/2tb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 2TB Rot",
 "price": 2885.0,
@@ -2366,10 +2344,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/2tb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 2TB Silber",
-"price": 2885.0,
+"price": 2772.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2377,7 +2355,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-max-eu/2tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro Max 2TB Schwarz",
 "price": 2877.0,
@@ -2388,7 +2366,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/256gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 256GB Schwarz",
 "price": 1411.0,
@@ -2399,7 +2377,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/256gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 256GB Rot",
 "price": 1416.0,
@@ -2410,10 +2388,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/512gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 512GB Blau",
-"price": 1611.0,
+"price": 1603.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2421,7 +2399,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/512gb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 512GB Rot",
 "price": 1680.0,
@@ -2432,10 +2410,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/512gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 512GB Silber",
-"price": 1708.0,
+"price": 1709.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -2443,10 +2421,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/512gb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 512GB Schwarz",
-"price": 1607.0,
+"price": 1605.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2454,7 +2432,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/256gb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 256GB Blau",
 "price": 1446.0,
@@ -2465,10 +2443,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/256gb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 256GB Silber",
-"price": 1420.0,
+"price": 1418.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2476,10 +2454,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/1tb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 1TB Silber",
-"price": 2108.0,
+"price": 2131.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 12288
@@ -2487,7 +2465,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/1tb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 1TB Blau",
 "price": 2061.0,
@@ -2498,7 +2476,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/1tb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 1TB Rot",
 "price": 2079.0,
@@ -2509,7 +2487,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/1tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 1TB Schwarz",
 "price": 2086.0,
@@ -2520,10 +2498,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/2tb-silber": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 2TB Silber",
-"price": 2572.0,
+"price": 2562.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2531,7 +2509,7 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/2tb-blau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 2TB Blau",
 "price": 2725.0,
@@ -2542,10 +2520,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/2tb-rot": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 2TB Rot",
-"price": 2741.0,
+"price": 2609.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2553,10 +2531,10 @@
 },
 "https://www.gomibo.de/apple-iphone-18-pro-eu/2tb-schwarz": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Apple iPhone 18 Pro 2TB Schwarz",
-"price": 2749.0,
+"price": 2673.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2564,7 +2542,7 @@
 },
 "https://www.gomibo.de/oppo-find-x10-pro-max-16gb/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X10 Pro Max 16GB/512GB Wei\u00df",
 "price": 1523.0,
@@ -2575,7 +2553,7 @@
 },
 "https://www.gomibo.de/oppo-find-x10-pro-max-16gb/512gb-grau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X10 Pro Max 16GB/512GB Grau",
 "price": 1527.0,
@@ -2586,10 +2564,10 @@
 },
 "https://www.gomibo.de/oppo-find-x10-pro-max-12gb/512gb-grau": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X10 Pro Max 12GB/512GB Grau",
-"price": 1547.0,
+"price": 1500.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2597,10 +2575,10 @@
 },
 "https://www.gomibo.de/oppo-find-x10-pro-max-12gb/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "OPPO Find X10 Pro Max 12GB/512GB Wei\u00df",
-"price": 1547.0,
+"price": 1546.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288
@@ -2608,10 +2586,10 @@
 },
 "https://www.gomibo.de/motorola-razr-70-ultra/512gb-braun": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Motorola Razr 70 Ultra 512GB Braun",
-"price": 1289.0,
+"price": 1286.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
@@ -2619,10 +2597,10 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-eu/512gb-gruen": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro 512GB Gr\u00fcn ",
-"price": 1089.0,
+"price": 1084.0,
 "currency": "EUR",
 "available": false,
 "ram_mb": 16384
@@ -2630,10 +2608,21 @@
 },
 "https://www.gomibo.de/google-pixel-11-pro-xl-eu/256gb-rosa": {
 "lastmod": "",
-"fetched": "2026-12-08T05:43:50+00:00",
+"fetched": "2026-12-10T07:36:16+00:00",
 "info": {
 "name": "Google Pixel 11 Pro XL 256GB Rosa",
-"price": 1080.0,
+"price": 1076.0,
+"currency": "EUR",
+"available": false,
+"ram_mb": 12288
+}
+},
+"https://www.gomibo.de/xiaomi-17t-de/512gb-schwarz": {
+"lastmod": "",
+"fetched": "2026-12-10T07:36:16+00:00",
+"info": {
+"name": "Xiaomi 17T 512GB Schwarz ",
+"price": 585.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 12288

@@ -102,7 +102,7 @@ which an affiliate site is. Cloudflare Pages allows commercial use on the free p
 3. GitHub repo → Settings → Secrets and variables → Actions → New repository secret:
    `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (and later `TSZ_FEED_URL`).
    Optional repository *variable* `CF_PAGES_PROJECT` if the name `pricechecker` is taken on pages.dev.
-4. Actions → "Hourly price check" → Run workflow. The first run creates the Pages project; the site is at
+4. Actions → "Hourly price check" → Run workflow. Create the Pages project once, before the first run (`npm ci --prefix tools/deploy --ignore-scripts`, then `tools/deploy/node_modules/.bin/wrangler pages project create pricechecker --production-branch=main`); the site is at
    `https://<project>.pages.dev`. A custom domain can be added in Cloudflare → Workers & Pages → the project → Custom domains.
 
 ## Buyer reports (delivery time and import tax, from real orders)

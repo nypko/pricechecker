@@ -1,12 +1,13 @@
 """Polite HTTP: honest user agent, robots.txt check, per-host delay, retries."""
-import json
 import re
 import time
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse, urlsplit
 
 import requests
+
+from . import jsoncache
 
 USER_AGENT = "PriceCheckerBot/0.1 (hourly price comparison; affiliate partner)"
 _session = requests.Session()
@@ -17,6 +18,8 @@ MIN_DELAY_SEC = 3.0
 MAX_BYTES = 20 * 1024 * 1024   # no product page, sitemap or feed is near this: a bigger body is an error, not data
 HOST_DELAY: dict[str, float] = {}   # stricter per-host spacing, e.g. Shopify allows ~1 request/min per IP
 HOST_GROUP: dict[str, str] = {}     # hosts that share one rate limit (all Shopify shops) are spaced as one
+DEADLINE: float | None = None        # time.monotonic() after which no request may start (set by run.py for the stores)
+MAX_REDIRECTS = 5
 ROBOTS_CACHE = Path("data/robots_cache.json")
 ROBOTS_TTL = timedelta(hours=24)
 
@@ -25,23 +28,52 @@ class Blocked(Exception):
     """robots.txt disallows the URL, or the site refuses automated access (401/403/429)."""
 
 
+class OutOfTime(Blocked):
+    """The run's time for reading stores is up. A Blocked, so a reader stops the store instead of skipping the page."""
+
+
+_URL = re.compile(r"([a-z][a-z0-9+.-]*)://([^/\s'\"<>]+)[^\s'\"<>)]*", re.IGNORECASE)
+_PATH = re.compile(r"(\burl[:=] ?)/[^\s'\"<>)]*")   # urllib3: "Max retries exceeded with url: /path?token=..."
+
+
+def redact(text: str) -> str:
+    """Exception text for the public Actions log: every URL keeps only its scheme and host (scheme://host/[redacted]),
+    so a secret path or query (a feed token, the Telegram bot's) never shows."""
+    return _PATH.sub(r"\1/[redacted]", _URL.sub(r"\1://\2/[redacted]", text))
+
+
+def log_safe(text) -> str:
+    """Text from a store page for the public log: one line of at most 300 characters without control characters, so it
+    can't start a line of its own (GitHub runs `::command::` lines) or restyle a terminal."""
+    return re.sub(r"[\x00-\x1f\x7f-\x9f\u2028\u2029]+", " ", str(text))[:300]
+
+
+def same_site(url: str | None, site: str) -> bool:
+    """Is `url` an https address on the host of `site` (with or without "www.") or a subdomain of it?"""
+    try:
+        u, home = urlsplit(url or ""), urlsplit(site)
+        host, own = ((x.hostname or "").lower().removeprefix("www.") for x in (u, home))
+    except ValueError:
+        return False
+    return u.scheme == "https" and bool(own) and (host == own or host.endswith("." + own))
+
+
 def _robots_text(host: str) -> str:
     """robots.txt, cached on disk for a day: on rate-limited stores every saved request counts."""
-    cache = json.loads(ROBOTS_CACHE.read_text()) if ROBOTS_CACHE.exists() else {}
-    hit = cache.get(host)
+    hit = jsoncache.read(ROBOTS_CACHE).get(host)
     if hit and datetime.now(UTC) - datetime.fromisoformat(hit["fetched"]) < ROBOTS_TTL:
         return hit["text"]
     try:
         _wait(urlparse(host).netloc)
-        r = _session.get(host + "/robots.txt", timeout=20)
+        r = follow(_session, host + "/robots.txt", timeout=20)
         text = r.text if r.ok else ""
         if r.status_code == 429:
             return ""   # rate limited: don't cache, try again next run
-    except requests.RequestException:
+    except OutOfTime:
+        raise
+    except (requests.RequestException, Blocked):
         return ""
-    cache[host] = {"text": text, "fetched": datetime.now(UTC).isoformat(timespec="seconds")}
-    ROBOTS_CACHE.parent.mkdir(exist_ok=True)
-    ROBOTS_CACHE.write_text(json.dumps(cache, indent=1))
+    jsoncache.put(ROBOTS_CACHE, host, {"text": text, "fetched": datetime.now(UTC).isoformat(timespec="seconds")})
     return text
 
 
@@ -93,9 +125,27 @@ def allowed(url: str) -> bool:
 def _wait(host: str) -> None:
     key = HOST_GROUP.get(host, host)
     wait = HOST_DELAY.get(host, MIN_DELAY_SEC) - (time.monotonic() - _last_hit.get(key, 0))
+    if DEADLINE is not None and time.monotonic() + max(wait, 0) > DEADLINE:
+        raise OutOfTime(f"{host}: the time for reading stores was up before every page was read")
     if wait > 0:
         time.sleep(wait)
     _last_hit[key] = time.monotonic()
+
+
+def follow(session: requests.Session, url: str, **kw) -> requests.Response:
+    """session.get, with redirects followed only within the site asked: a store page must not send the bot (and what it
+    then reads as that store's prices) to another host, plain http or an address inside GitHub's network."""
+    at = url
+    for _ in range(MAX_REDIRECTS + 1):
+        r = session.get(at, allow_redirects=False, **kw)
+        if not r.is_redirect:
+            return r
+        target = urljoin(at, r.headers["Location"])
+        r.close()
+        if not same_site(target, url):
+            raise Blocked(f"{urlparse(url).netloc} redirects to another site ({log_safe(urlparse(target).netloc)}): not followed")
+        at, kw = target, {k: v for k, v in kw.items() if k != "params"}   # the target names its own query
+    raise requests.TooManyRedirects(f"{urlparse(url).netloc}: more than {MAX_REDIRECTS} redirects")
 
 
 class TooLarge(requests.RequestException):
@@ -103,9 +153,9 @@ class TooLarge(requests.RequestException):
 
 
 def capped_get(url: str, max_bytes: int = MAX_BYTES, timeout: float = 30, **kw) -> requests.Response:
-    """_session.get, streamed and stopped past max_bytes (a hostile or broken server can't stall or fill memory with
+    """A GET (see follow), streamed and stopped past max_bytes (a hostile or broken server can't stall or fill memory with
     an endless body; the timeout, 30 s by default, is per read, not total). Returns the response with its body read, as usual."""
-    r = _session.get(url, timeout=timeout, stream=True, **kw)
+    r = follow(_session, url, timeout=timeout, stream=True, **kw)
     try:
         if int(r.headers.get("Content-Length") or 0) > max_bytes:
             raise TooLarge(f"{urlparse(url).netloc}: body of {r.headers['Content-Length']} bytes is over the {max_bytes}-byte limit")

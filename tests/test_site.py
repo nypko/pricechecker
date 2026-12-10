@@ -303,6 +303,8 @@ def test_failure_text_hides_url_paths_and_queries():
 
 
 class _FakeResponse:
+    is_redirect = False
+
     def __init__(self, chunks, length=None):
         self.chunks, self.headers, self.closed, self.status_code = chunks, ({"Content-Length": str(length)} if length else {}), False, 200
 

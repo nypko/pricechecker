@@ -9,3 +9,4 @@ venv/
 .spec_report.md
 data/*.tmp
 data/history/*.tmp
+node_modules/

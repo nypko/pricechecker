@@ -87,4 +87,33 @@ r = await onRequestGet({ request: get("Bearer k", 1700000000600), env: { REPORTS
 doc = await r.json();
 assert.equal(doc.reports.length, 20);
 assert.equal(doc.truncated, false);
+// another site's page can't post a report through a visitor's browser (it would hide a flood behind many addresses)
+for (const headers of [{ origin: "https://evil.example" }, { origin: "null" }, { "sec-fetch-site": "cross-site" },
+                       { "sec-fetch-site": "same-site", origin: "https://other.doorprice.app" }]) {
+  const e = { REPORTS: kv() };
+  const res = await onRequestPost({ request: form(good, headers), env: e });
+  assert.equal(res.status, 403, JSON.stringify(headers));
+  assert.equal(e.REPORTS.puts.length, 0);
+}
+const own = { REPORTS: kv() };
+r = await onRequestPost({ request: form(good, { origin: "https://doorprice.app", "sec-fetch-site": "same-origin" }), env: own });
+assert.equal(r.status, 303);
+assert.equal(own.REPORTS.puts.length, 1);
+
+// a key of another length or none is refused like a wrong one
+for (const auth of ["Bearer", "Bearer ", "Bearer kk", "bearer k", "Basic k", "k"]) {
+  r = await onRequestGet({ request: get(auth), env: { REPORTS: many, REPORTS_ADMIN_KEY: "k" } });
+  assert.equal(r.status, 404, auth);
+}
+r = await onRequestGet({ request: get("Bearer undefined"), env: { REPORTS: many } });   // no key set up: nobody gets in
+assert.equal(r.status, 404);
+
+// build/_headers doesn't cover Functions, so their answers carry their own headers
+for (const res of [await onRequestGet({ request: get("Bearer k"), env: { REPORTS: many, REPORTS_ADMIN_KEY: "k" } }),
+                   await onRequestGet({ request: get(""), env: {} }),
+                   await onRequestPost({ request: json(good), env: { REPORTS: kv() } }),
+                   await onRequestPost({ request: form(good), env: { REPORTS: kv() } })]) {
+  assert.equal(res.headers.get("cache-control"), "no-store");
+  assert.equal(res.headers.get("x-content-type-options"), "nosniff");
+}
 console.log("report ok");

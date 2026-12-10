@@ -13,7 +13,7 @@ from pathlib import Path
 
 import requests
 
-from .. import http
+from .. import http, jsoncache
 from ..models import Offer
 from ..normalize import edition_of, model_id, storage_of
 from .shopify import cheapest_per_config
@@ -45,13 +45,12 @@ def market_rates(base: str, sample_url: str, base_cur: str = "USD") -> dict:
     """The store's OWN conversion rate per site currency, e.g. {'USD': 1.0, 'EUR': 0.8755, 'GBP': 0.7725}: the same
     currency switch a shopper makes in the header (POST /directory/currency/switch/), in a separate session so the
     main price check stays in USD. Prices on the site then match what the store shows in EUR/GBP. Cached for 20h."""
-    cache = json.loads(RATES_CACHE.read_text()) if RATES_CACHE.exists() else {}
-    hit = cache.get(base)
+    hit = jsoncache.read(RATES_CACHE).get(base)
     if hit and datetime.now(UTC) - datetime.fromisoformat(hit["fetched"]) < timedelta(hours=20):
         return hit["rates"]
     sess = requests.Session()
     sess.headers.update({"User-Agent": http.USER_AGENT, "Accept-Language": "en"})
-    page = sess.get(sample_url, timeout=30).text
+    page = http.follow(sess, sample_url, timeout=30).text
     key = re.search(r'name="form_key"[^>]*value="([^"]+)"', page)
     usd = max(_final_prices(page), default=0)
     rates = {base_cur: 1.0}
@@ -63,13 +62,12 @@ def market_rates(base: str, sample_url: str, base_cur: str = "USD") -> dict:
             sess.post(f"{base}/directory/currency/switch/", data={"currency": cur, "uenc": uenc, "form_key": key.group(1)},
                       timeout=30, allow_redirects=False)
             time.sleep(http.MIN_DELAY_SEC)
-            local = sess.get(sample_url, timeout=30).text
+            local = http.follow(sess, sample_url, timeout=30).text
             if '"currencyFormat":"' in local and max(_final_prices(local), default=0):
                 rate = round(max(_final_prices(local)) / usd, 6)
                 if rate != 1.0:   # a currency the store doesn't offer leaves the page in USD -> site uses ECB instead
                     rates[cur] = rate
-    cache[base] = {"currency": base_cur, "rates": rates, "fetched": datetime.now(UTC).isoformat(timespec="seconds")}
-    RATES_CACHE.write_text(json.dumps(cache, indent=1))
+    jsoncache.put(RATES_CACHE, base, {"currency": base_cur, "rates": rates, "fetched": datetime.now(UTC).isoformat(timespec="seconds")})
     return rates
 
 
@@ -106,12 +104,12 @@ def sitemap_pages(store: str, cfg: dict, prefixes: set[str]) -> dict[str, str]:
         return saved["urls"]
     try:
         top = http.get(cfg["sitemap_url"]).text
-        subs = [html.unescape(u) for u in re.findall(r"<sitemap>\s*<loc>([^<]+)</loc>", top)]
+        subs = [u for u in map(html.unescape, re.findall(r"<sitemap>\s*<loc>([^<]+)</loc>", top)) if http.same_site(u, cfg["sitemap_url"])]
         entries = [e for u in subs for e in _URL.findall(http.get(u).text)] if subs else _URL.findall(top)
     except Exception as e:  # noqa: BLE001 - a failed sitemap shouldn't drop the store: the last list still works
-        print(f"  [{store}] warning: sitemap not read ({type(e).__name__}: {e}); using the list from {saved.get('fetched', 'no earlier run')}")
+        print(f"  [{store}] warning: sitemap not read ({type(e).__name__}: {http.log_safe(e)}); using the list from {saved.get('fetched', 'no earlier run')}")
         return saved.get("urls", {})
-    urls = candidates(entries, prefixes)
+    urls = {u: d for u, d in candidates(entries, prefixes).items() if http.same_site(u, cfg["sitemap_url"])}   # its own pages only
     f.write_text(json.dumps({"fetched": datetime.now(UTC).isoformat(timespec="seconds"), "key": key, "urls": urls},
                             indent=0, sort_keys=True))
     return urls
@@ -161,7 +159,7 @@ def fetch(store: str, cfg: dict, catalog: list[dict]) -> list[Offer]:
     untracked = []
     for path in cfg.get("categories", ["/phones.html"]):
         for url, name, low in listing(base, path):
-            if url in todo or (exclude and exclude.search(name)):
+            if url in todo or not http.same_site(url, base) or (exclude and exclude.search(name)):
                 continue
             if phone(name)[0]:
                 todo[url] = (name, low, None)
@@ -190,7 +188,7 @@ def fetch(store: str, cfg: dict, catalog: list[dict]) -> list[Offer]:
             except http.Blocked:
                 raise
             except Exception as e:  # noqa: BLE001 - one broken page shouldn't drop the whole store
-                print(f"  [{store}] warning: {url}: {type(e).__name__}: {e}")
+                print(f"  [{store}] warning: {http.log_safe(url)}: {type(e).__name__}: {http.log_safe(e)}")
                 if not hit or "name" not in hit:
                     continue
             else:

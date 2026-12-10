@@ -2,11 +2,14 @@
 // Needs the REPORTS_ADMIN_KEY secret as a Bearer token; everyone else gets 404.
 // At most MAX_ROWS reports per call (oldest first, with truncated: true when more are waiting), so a flood of reports
 // can't push one call past the KV operation limit.
+import { HEADERS, sameSecret } from "../_shared/http.js";
+
 const MAX_ROWS = 500;
 
 export async function onRequestGet({ request, env }) {
   const auth = request.headers.get("authorization") || "";
-  if (!env.REPORTS || !env.REPORTS_ADMIN_KEY || auth !== `Bearer ${env.REPORTS_ADMIN_KEY}`) return new Response("Not found", { status: 404 });
+  if (!env.REPORTS || !env.REPORTS_ADMIN_KEY || !(await sameSecret(auth, `Bearer ${env.REPORTS_ADMIN_KEY}`)))
+    return new Response("Not found", { status: 404, headers: HEADERS });
   const since = Number(new URL(request.url).searchParams.get("since") || 0);
   const reports = [];
   let cursor, truncated = false;
@@ -21,5 +24,5 @@ export async function onRequestGet({ request, env }) {
     }
     cursor = page.list_complete || truncated ? undefined : page.cursor;
   } while (cursor);
-  return Response.json({ reports, truncated });
+  return Response.json({ reports, truncated }, { headers: HEADERS });
 }

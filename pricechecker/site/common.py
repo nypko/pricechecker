@@ -1,6 +1,7 @@
 """Constants and small formatting helpers shared by the site modules: display currencies, edition labels, money in every
 site currency, RAM/storage and spec text."""
 import hashlib
+import json
 import re
 from pathlib import Path
 
@@ -15,6 +16,12 @@ EDITION_LABEL = {"global": "Global", "china": "China"}
 STORE_COLORS = ["#2a78d6", "#e3742c", "#1fa37a", "#b0479c", "#c9a227", "#6d4c41", "#d64545", "#3fa7b5"]
 SYMBOL = {"USD": "$", "EUR": "€", "GBP": "£", "CAD": "C$", "AUD": "A$"}
 _GOOGLE: dict = {}
+
+
+def script_json(data) -> str:
+    """JSON for a <script> tag: compact, and every "<" written as \\u003c, so no text in it (a "</script>", a "<!--") can
+    end or change the tag. Reads back the same."""
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
 
 def _google() -> dict:

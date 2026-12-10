@@ -75,6 +75,8 @@ def test_run_skips_unchanged_and_goes_on_after_an_error(tmp_path, monkeypatch):
 
 
 class _Resp:
+    is_redirect = False
+
     def __init__(self, body=b"", ctype="image/png", status=200):
         self.headers = {"Content-Type": ctype, "Content-Length": str(len(body))}
         self.status_code = status

@@ -5,7 +5,7 @@ paying by card, in EUR - the number in each phone page's title) has really dropp
 Reads build/deals.json (written by site.build) and keeps what the channel last saw in data/telegram.json:
   ref   - the price a drop is measured from: the price at the last post, raised whenever the price goes up since
   left  - what that price leaves out ("", "import tax", ...); when it changes the totals aren't comparable, so ref resets
-A drop is posted when it is at least MIN_PCT and MIN_EUR below ref. At most MAX_POSTS messages per run; more drops go out
+A drop is posted when it is at least MIN_PCT and MIN_EUR below ref, and not more than MAX_PCT. At most MAX_POSTS messages per run; more drops go out
 as one digest. The first run only records prices (no flood of "drops"). Needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID
 (@channelname or its numeric id); without them it does nothing. Never fails the job: errors are only logged."""
 import json
@@ -18,9 +18,12 @@ from pathlib import Path
 import requests
 import yaml
 
+from .http import log_safe, redact
+
 DEALS = Path("build/deals.json")
 STATE = Path("data/telegram.json")
 MIN_PCT, MIN_EUR, MAX_POSTS = 0.03, 20, 5
+MAX_PCT = 0.5   # a phone at half price overnight is a store's mistake (or worse): never announced by itself
 
 
 def spec(storage: str) -> str:
@@ -64,6 +67,8 @@ def changes(deals: list[dict], state: dict, now: datetime | None = None) -> tupl
         ref = s["ref"]
         if s["left"] != d["left"]:          # what the total covers changed (e.g. shipping became known): start over
             nxt[d["slug"]] = {"ref": d["eur"], "left": d["left"]}
+        elif ref - d["eur"] > ref * MAX_PCT:
+            nxt[d["slug"]] = dict(s)
         elif ref - d["eur"] >= max(MIN_EUR, ref * MIN_PCT):
             drops.append({**d, "was": ref})
             nxt[d["slug"]] = {"ref": d["eur"], "left": d["left"]}
@@ -152,7 +157,7 @@ def check(token: str, chat: str, post: bool) -> int:
             return 1
         print("bot is an administrator and may post")
     except Exception as e:  # noqa: BLE001
-        print(f"FAILED {e}")
+        print(f"FAILED {log_safe(redact(str(e)))}")
         if "chat not found" in str(e):   # show the channels the bot has seen, so a private one can be used by its id
             try:
                 seen = {}
@@ -168,7 +173,7 @@ def check(token: str, chat: str, post: bool) -> int:
                     print("the bot hasn't seen any channel yet: add it to the channel as an administrator, post any message "
                           "in the channel, then run this check again")
             except Exception as e2:  # noqa: BLE001
-                print(f"could not list channels: {e2}")
+                print(f"could not list channels: {log_safe(redact(str(e2)))}")
         return 1
     if post:
         send(token, chat, "✅ DoorPrice price-drop bot is connected. Price drops and new phones will appear here.", None)
@@ -203,7 +208,7 @@ def welcome(token: str, chat: str, base: str) -> int:
         print("pinned")
         return 0
     except Exception as e:  # noqa: BLE001
-        print(f"FAILED {e}")
+        print(f"FAILED {log_safe(redact(str(e)))}")
         return 1
 
 
@@ -244,7 +249,7 @@ def main(argv=None) -> int:
             send(token, chat, text, url)
             sent += 1
         except Exception as e:  # noqa: BLE001 - keep going; the phones in a failed message keep their old state, so it goes out next run
-            print(f"  [telegram] send failed: {e}")
+            print(f"  [telegram] send failed: {log_safe(redact(str(e)))}")   # requests' errors quote the address, token included
             if "posted" in nxt:   # a drop that didn't go out isn't posted
                 nxt["posted"] = [p for p in nxt["posted"] if p["slug"] not in slugs or p in old.get("posted", [])]
             for slug in slugs:

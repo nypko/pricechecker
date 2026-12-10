@@ -1,11 +1,10 @@
 """Shopify stores (e.g. Wonda Mobile, The Mobile Marvel): the public /products.json feed lists every product,
 variant and price."""
-import json
 import re
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
-from .. import http
+from .. import http, jsoncache
 from ..models import Offer
 from ..normalize import edition_of, model_id, storage_of
 
@@ -28,8 +27,7 @@ def market_rates(base: str, page: str = "/policies/terms-of-service") -> tuple[s
     a shopper's browser gets it (?currency=XXX). e.g. ('USD', {'USD': 1.0, 'EUR': 0.903254, 'GBP': 0.762941}).
     Cached for 7 days: shown prices come from the per-currency feeds; these rates only say which currencies the
     shop sells in (and convert a variant missing from a feed). Every saved request helps with the rate limit."""
-    cache = json.loads(RATES_CACHE.read_text()) if RATES_CACHE.exists() else {}
-    hit = cache.get(base)
+    hit = jsoncache.read(RATES_CACHE).get(base)
     if hit and set(SITE_CURRENCIES) <= set(hit.get("checked", hit["rates"])) and \
             datetime.now(UTC) - datetime.fromisoformat(hit["fetched"]) < timedelta(days=7):
         return hit["currency"], hit["rates"]
@@ -41,9 +39,8 @@ def market_rates(base: str, page: str = "/policies/terms-of-service") -> tuple[s
         m = _ACTIVE.search(http.get(f"{base}{page}", params={"currency": cur}).text)
         if m and m.group(1) == cur:  # the shop really offers this currency (otherwise the site converts via ECB)
             rates[cur] = float(m.group(2))
-    cache[base] = {"currency": shop_cur, "rates": rates, "checked": [shop_cur] + SITE_CURRENCIES,
-                   "fetched": datetime.now(UTC).isoformat(timespec="seconds")}
-    RATES_CACHE.write_text(json.dumps(cache, indent=1))
+    jsoncache.put(RATES_CACHE, base, {"currency": shop_cur, "rates": rates, "checked": [shop_cur] + SITE_CURRENCIES,
+                                      "fetched": datetime.now(UTC).isoformat(timespec="seconds")})
     return shop_cur, rates
 
 

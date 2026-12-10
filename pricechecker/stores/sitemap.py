@@ -65,6 +65,8 @@ def fetch(store: str, cfg: dict, catalog: list[dict]) -> list[Offer]:
     entries = _URL.findall(http.get(cfg["sitemap_url"]).text)
     offers, seen = [], set()
     for url, lastmod in entries:
+        if not http.same_site(url, cfg["sitemap_url"]):   # a sitemap may only name its own site's pages
+            continue
         if (only_url and not only_url.search(url)) or (skip_url and skip_url.search(url)) or guess(url) not in tracked:
             continue
         seen.add(url)
@@ -78,7 +80,7 @@ def fetch(store: str, cfg: dict, catalog: list[dict]) -> list[Offer]:
             except http.Blocked:
                 raise
             except Exception as e:  # noqa: BLE001 - one broken page shouldn't drop the whole store
-                print(f"  [{store}] warning: {url}: {type(e).__name__}: {e}")
+                print(f"  [{store}] warning: {http.log_safe(url)}: {type(e).__name__}: {http.log_safe(e)}")
                 continue
             hit = cache[url] = {"lastmod": lastmod, "fetched": now.isoformat(timespec="seconds"), "info": info}
         info = hit["info"]

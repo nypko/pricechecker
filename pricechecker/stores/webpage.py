@@ -64,5 +64,5 @@ def fetch(store: str, cfg: dict, catalog: list[dict]) -> list[Offer]:
     if errors and not offers:
         raise RuntimeError("; ".join(errors))
     for e in errors:
-        print(f"  [{store}] warning: {e}")
+        print(f"  [{store}] warning: {http.log_safe(e)}")
     return offers

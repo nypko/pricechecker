@@ -39,10 +39,12 @@ jobs:
         run: |
           DOORPRICE_ENV=testing python -m pricechecker.run --build-only --offline
           cp -r newsite-preview build/mock
+      - name: Install the deploy tool
+        run: npm ci --prefix tools/deploy --ignore-scripts --no-audit --no-fund   # wrangler and its dependencies, locked by hash; no token in this step
       - name: Deploy as the "newsite" branch
-        uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0
-        with:
-          wranglerVersion: "3.90.0"   # the action's own default, pinned
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy build --project-name=${{ vars.CF_PAGES_PROJECT || 'pricechecker' }} --branch=newsite --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+          CF_PAGES_PROJECT: ${{ vars.CF_PAGES_PROJECT || 'pricechecker' }}
+        run: tools/deploy/node_modules/.bin/wrangler pages deploy build --project-name="$CF_PAGES_PROJECT" --branch=newsite --commit-dirty=true

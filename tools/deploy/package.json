@@ -1,0 +1,8 @@
+{
+  "name": "doorprice-deploy",
+  "private": true,
+  "description": "The Cloudflare Pages deploy tool, locked with every dependency (package-lock.json): it runs next to the Cloudflare token.",
+  "dependencies": {
+    "wrangler": "4.171.0"
+  }
+}

@@ -1,6 +1,5 @@
 """What search engines and feed readers get: robots.txt, sitemap.xml, Atom feeds of price changes, schema.org Product
 data, and the cheapest delivered price used in page titles. Files come back as {relative path: text}; build() writes them."""
-import json
 import re
 from datetime import datetime
 from xml.sax.saxutils import escape
@@ -9,7 +8,7 @@ from markupsafe import Markup
 from markupsafe import escape as html_escape
 
 from .. import pricing
-from .common import spec
+from .common import script_json, spec
 
 
 def _feeds(site_cfg: dict, phones: list[dict], rows: list[dict], stores_cfg: dict, updated_at: datetime | None,
@@ -140,7 +139,7 @@ TITLE_MAX, DESCRIPTION_MAX = 70, 160
 
 def ld_json(data) -> Markup:
     """schema.org data for a <script type="application/ld+json">, compact (no spaces) and safe inside the tag."""
-    return Markup(json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+    return Markup(script_json(data))
 
 
 def fit(text: str, limit: int, *optional: str) -> str:
@@ -174,7 +173,7 @@ def _product_ld(model: dict, in_stock: list[dict], site_cfg: dict) -> str:
     if site_cfg.get("domain_live") and base:
         ld["url"] = f"{base}/phones/{model['id']}"
         ld["image"] = f'{base}/cards/{model["id"]}.png'   # the phone's share card (name, versions, delivered price)
-    return json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return script_json(ld)
 
 
 def _title_price(offers: list[dict], tax_cfg: dict, with_offer: bool = False) -> tuple | None:

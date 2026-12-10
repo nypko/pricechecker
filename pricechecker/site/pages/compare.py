@@ -1,11 +1,11 @@
 """/compare (spec §5.5): the page carries only the phone list (id, name, brand, versions, data file) and each phone's key
 specs; static/js/compare.js fetches the chosen phones' v1 data files and prices them with the visitor's settings. The
 choice lives in the URL hash (#a,b,c@16-512) so a comparison can be shared. Without JavaScript: the prompt and links."""
-import json
 import re
 
 from jinja2 import Environment
 
+from ..common import script_json
 from ..context import SiteData
 from .specs import _cell
 
@@ -47,4 +47,4 @@ def render(env: Environment, data: SiteData, ctx: dict, phones: list[dict]) -> d
     doc = {"rows": [{"id": i, "label": label} for i, label, _, _ in ROWS], "phones": lst}
     return {"compare.html": env.get_template("compare.html").render(
         root="", path="compare", phones=lst, tax_rel=(ctx.get("tax_file") or "").lstrip("/"),
-        cmp_json=json.dumps(doc, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"), **ctx)}
+        cmp_json=script_json(doc), **ctx)}

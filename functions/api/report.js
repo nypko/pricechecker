@@ -2,6 +2,7 @@
 // Stored in Cloudflare KV (binding REPORTS) for review; nothing is published until a person approves it
 // (pricechecker/buyer_reports.py). No names, emails or IP addresses are kept.
 import { STORES, COUNTRIES } from "../_shared/report-allowlist.js";
+import { HEADERS, fromThisSite } from "../_shared/http.js";
 
 const CURRENCIES = ["EUR", "GBP", "USD", "CAD", "AUD"];
 const COURIERS = ["Global Priority", "EU warehouse", "DHL", "UPS", "FedEx", "Royal Mail", "USPS", "Other", ""];
@@ -10,6 +11,7 @@ const MAX_FIELD = 100;                 // longer than any value the form can sen
 const KEEP_SECONDS = 90 * 86400;   // KV drops a report after 90 days: the weekly job has long since collected it
 
 export async function onRequestPost({ request, env }) {
+  if (!fromThisSite(request)) return new Response("Forbidden", { status: 403, headers: HEADERS });
   const html = !(request.headers.get("content-type") || "").includes("application/json");
   const bad = (status, msg) => reply(html, request, status, msg);
   if (Number(request.headers.get("content-length") || 0) > MAX_BODY) return bad(413, "That report is too long.");
@@ -53,7 +55,7 @@ export async function onRequestPost({ request, env }) {
 }
 
 function reply(html, request, status, msg) {
-  if (!html) return Response.json({ ok: status === 200, error: status === 200 ? undefined : msg }, { status });
+  if (!html) return Response.json({ ok: status === 200, error: status === 200 ? undefined : msg }, { status, headers: HEADERS });
   // without JavaScript the form posts normally: go back to the page it came from on this site (never another site)
   const here = new URL(request.url);
   let path = "/";
@@ -63,5 +65,5 @@ function reply(html, request, status, msg) {
   } catch (e) { /* none, relative or malformed: the home page */ }
   const back = new URL(path, here);
   back.hash = status === 200 ? "report-thanks" : "report-error";
-  return Response.redirect(back.toString(), 303);
+  return new Response(null, { status: 303, headers: { ...HEADERS, location: back.toString() } });
 }

@@ -86,6 +86,7 @@ def assemble(data: SiteData) -> list[dict]:
         for store, st in live_stores.items():
             # an EU-warehouse section (part_of) shares its store's promotions, coupons and their watch state
             shop = stores_cfg[store]["part_of"] if stores_cfg[store].get("part_of") in stores_cfg else store
+            notice = terms.notice(stores_cfg[store], updated_at.date()) if updated_at else None
             for o in st["offers"]:
                 if normalize._CHINA_UNIT.search(o.get("title") or ""):   # saved before the rule existed: same verdict now
                     o = {**o, "edition": "china"}
@@ -101,6 +102,7 @@ def assemble(data: SiteData) -> list[dict]:
                                    "coupons": promos.coupons(shop, stores_cfg[shop]),
                                    "duties": {r: terms.duties_included(stores_cfg[store], r) for r in terms.REGIONS},
                                    "days": {r: terms.delivery(stores_cfg[store], r) for r in terms.REGIONS},
+                                   "days_note": (notice or {}).get("short"),
                                    "buyers": buyers.get(store),
                                    "grom": 1 if normalize.GLOBAL_ROM.search(o.get("title") or "") else 0,   # China unit, global software
                                    "gplay": stores_cfg[store].get("google_play") or stores_cfg.get(stores_cfg[store].get("part_of"), {}).get("google_play")

@@ -183,7 +183,9 @@ def _fixture_cases(doc, tmp_path):
         (tmp_path / f"{name}.json").write_text(json.dumps(d))
     base = {**doc, "offers": [{**o, "storage": "base"} for o in oppo["offers"] if o["storage"] == "12/256"]}
     (tmp_path / "oppo-base.json").write_text(json.dumps(base))
-    gone = []
+    noted = [{**o, "days_note": "likely after <Christmas>"} for o in doc["offers"]]   # a store's dated delivery notice, hostile text
+    (tmp_path / "noted.json").write_text(json.dumps({**doc, "offers": noted}))
+    gone = [(tmp_path / "noted.json", noted, view.DEFAULT, "china", "12/256")]
     for name, (offs, st) in _gone_docs(doc).items():
         (tmp_path / f"{name}.json").write_text(json.dumps({**doc, "offers": offs}))
         gone.append((tmp_path / f"{name}.json", offs, st, "global", "16/1024"))
@@ -205,6 +207,18 @@ def test_blocks_parity_fixture(fixture_doc, tax_file, tax, tmp_path):
         py = render_py(rows, s, labels, e, st, fixture_doc["meta"], fixture_doc["now"])
         js = render_js(f, tax_file, s, labels, e, st, fixture_doc["meta"], fixture_doc["now"])
         assert_same(py, js, f"{f.name} {tuple(s)} {e} {st}")
+
+
+def test_delivery_note_follows_the_days(fixture_doc, tax):
+    """A store's dated notice reads right after its delivery time, in the verdict and in its list row; a row that shows no
+    delivery time (sold out, doesn't deliver) and a store that states none don't show it."""
+    labels = ed_labels(fixture_doc["meta"]["brand"])
+    rows = view.rows([{**o, "days_note": "likely after Christmas"} for o in fixture_doc["offers"]], tax, view.DEFAULT)
+    best = view.best_of(rows, "china", "12/256")
+    assert "arrives in 5–9 days, likely after Christmas" in text(macro("verdict", best, rows, view.DEFAULT, labels, fixture_doc["now"]))
+    for r in rows:
+        shown = text(macro("store_row", r, view.DEFAULT, labels, fixture_doc["now"]))
+        assert ("days, likely after Christmas · " in shown) == (r["state"] == "ok" and bool(r["days"])), shown
 
 
 # the price box's network line (carriers.box_line, one per tone) and the markup both sides must write for it

@@ -104,7 +104,7 @@
 <div class="what"><span class="vpill {{ 'cn' if row.edition == 'china' else 'gl' }}">{{ labels[row.edition] }} version</span><span class="mpill">{{ mem_text(row.storage) }}</span></div>
 <p class="q">{{ "Cheapest delivered" if row.settled else "Lowest total we can work out" }}</p>
 <div class="total num">{{ _total(row, s) }}</div>
-<p class="who">at <b>{{ row.store }}</b> · {{ ("arrives in " ~ days_text(row.days)) if row.days else "delivery time not stated" }}</p>
+<p class="who">at <b>{{ row.store }}</b> · {{ ("arrives in " ~ delivery_text(row)) if row.days else "delivery time not stated" }}</p>
 <p class="why"><b>{{ w[0] }}</b> {{ w[1] }}</p>
 <ul class="badges">
 {%- if row.promoAmt > 0.005 %}<li class="sale">{{ pct(row.promoPct) }}% {{ (row.promoLabel or "sale")|lower }} applied</li>{% endif -%}
@@ -199,7 +199,7 @@
 {%- elif st == "soldout" %}Sold out
 {%- elif st == "stale" %}{% set n = days_ago(row.checked, now) %}{{ ("price from " ~ n ~ (" day ago" if n == 1 else " days ago")) if n is not none else "price from an earlier check" }}
 {%- elif st == "nopay" %}Doesn't take {{ PAY_BY[s.pay] }}
-{%- else %}{{ days_text(row.days) }} · {{ caveat(row, s) }}{% if row.trust and row.trust.reviews %} · ★ {{ fixed(row.trust.reviews.score, 1) }}{% endif %}
+{%- else %}{{ delivery_text(row) }} · {{ caveat(row, s) }}{% if row.trust and row.trust.reviews %} · ★ {{ fixed(row.trust.reviews.score, 1) }}{% endif %}
 {%- endif -%}
 </span>
 {%- if st in ("ok", "nopay", "stale") %}{{ _go(row, "g") }}{% endif -%}

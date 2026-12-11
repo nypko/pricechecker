@@ -126,6 +126,11 @@ def days(d: list | None) -> str:
     return f"{d[0]} days" if d[0] == d[1] else f"{d[0]}–{d[1]} days"
 
 
+def delivery(r: dict) -> str:
+    """A row's delivery time, with the store's dated notice: '12–19 days, likely after Christmas'."""
+    return days(r["days"]) + (f", {r['daysNote']}" if r["days"] and r["daysNote"] else "")
+
+
 def cap(t: str) -> str:
     return t[:1].upper() + t[1:]
 
@@ -185,7 +190,7 @@ def stores_n(rows: list[dict]) -> int:
 def register(env) -> None:
     """Make the helpers and the view functions the blocks call available to every template."""
     env.globals.update(money=money, fixed=fixed, pct=pct, group=group, mem_parts=mem_parts, mem_label=mem_label, mem_text=mem_text, mem_short=mem_short,
-                       mem_tiny=mem_tiny, stamp=stamp, short_day=short_day, days_ago=days_ago, month_of=month, days_text=days, cap=cap,
+                       mem_tiny=mem_tiny, stamp=stamp, short_day=short_day, days_ago=days_ago, month_of=month, delivery_text=delivery, cap=cap,
                        caveat=caveat, why=why, mem_union=mem_union, nearest_memory=view.nearest_memory, stores_n=stores_n, ledger_rows=ledger_rows,
                        best_of=view.best_of, gap_of=view.gap, PLACE=PLACE, PAY_BY=PAY_BY,
                        carrier_verdict=carriers.verdict, country_for=carriers.country_for, COUNTRY_NAMES=carriers.COUNTRY_NAMES)

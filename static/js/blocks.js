@@ -69,6 +69,8 @@ export function month(iso) {
 }
 /** [5, 9] -> '5–9 days'. */
 export const daysText = (d) => (!d || !d.length ? "delivery time not stated" : d[0] === d[1] ? `${d[0]} days` : `${d[0]}–${d[1]} days`);
+/** A row's delivery time, with the store's dated notice: '12–19 days, likely after Christmas'. */
+const deliveryText = (r) => daysText(r.days) + (r.days && r.daysNote ? `, ${r.daysNote}` : "");
 const cap = (t) => t.slice(0, 1).toUpperCase() + t.slice(1);
 
 /** What a store row's total leaves out or includes, in words. */
@@ -162,7 +164,7 @@ export function verdict(row, pick, s, labels, now = null) {
   const t = row.trust || {}, rv = t.reviews, w = why(row, pick, s);
   return open + `<div class="what"><span class="vpill ${edCls(row.edition)}">${esc(labels[row.edition])} version</span><span class="mpill">${memText(row.storage)}</span></div>` +
     `<p class="q">${row.settled ? "Cheapest delivered" : "Lowest total we can work out"}</p><div class="total num">${total(row, s)}</div>` +
-    `<p class="who">at <b>${esc(row.store)}</b> · ${row.days ? "arrives in " + daysText(row.days) : "delivery time not stated"}</p>` +
+    `<p class="who">at <b>${esc(row.store)}</b> · ${row.days ? "arrives in " + esc(deliveryText(row)) : "delivery time not stated"}</p>` +
     `<p class="why"><b>${esc(w[0])}</b> ${esc(w[1])}</p><ul class="badges">` +
     (row.promoAmt > 0.005 ? `<li class="sale">${pct(row.promoPct)}% ${esc((row.promoLabel || "sale").toLowerCase())} applied</li>` : "") +
     (rv ? `<li>★ ${fixed(rv.score, 1)} on ${esc(rv.source)} (${group(rv.count)})</li>` : "") +
@@ -230,7 +232,7 @@ export function storeRow(row, s, labels, now = null) {
   else if (st === "soldout") c = "Sold out";
   else if (st === "stale") { const n = daysAgo(row.checked, now); c = n !== null ? `price from ${n}${n === 1 ? " day ago" : " days ago"}` : "price from an earlier check"; }
   else if (st === "nopay") c = "Doesn't take " + esc(PAY_BY[s.pay]);
-  else c = esc(daysText(row.days) + " · " + caveat(row, s)) + (row.trust && row.trust.reviews ? " · ★ " + fixed(row.trust.reviews.score, 1) : "");
+  else c = esc(deliveryText(row) + " · " + caveat(row, s)) + (row.trust && row.trust.reviews ? " · ★ " + fixed(row.trust.reviews.score, 1) : "");
   return `<li${st !== "ok" ? ` class="${st}"` : ""} data-block="store_row" data-state="${st}"><span class="s">${esc(row.store)}` +
     (row.promoAmt > 0.005 && st !== "nodelivery" ? `<span class="promo">${pct(row.promoPct)}% sale</span>` : "") + "</span>" +
     (st !== "nodelivery" ? `<span class="t num">${st === "soldout" ? money(row.total, s.cur) : total(row, s)}</span>` : "") +

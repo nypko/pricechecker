@@ -6,7 +6,7 @@
 import difflib
 import json
 import re
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 from . import fx, http
@@ -71,6 +71,16 @@ def delivery(cfg: dict, region: str) -> list | None:
     """Delivery time in working days from the store's shipping terms, [min, max] (min may be None: "up to 8"), or None."""
     d = ((cfg.get("terms") or {}).get("shipping", {}).get(region) or {}).get("days")
     return list(d) if d else None
+
+
+def notice(cfg: dict, day: date) -> dict | None:
+    """A dated delivery notice the store published, e.g. its Christmas cut-off: {"short", "text"} from its `from` day to
+    its `until` day, both included, else None, so it leaves the site by itself."""
+    n = (cfg.get("terms") or {}).get("notice")
+    if not n:
+        return None
+    first, last = (d if isinstance(d, date) else date.fromisoformat(d) for d in (n["from"], n["until"]))
+    return {"short": n["short"], "text": n["text"]} if first <= day <= last else None
 
 
 def duties_included(cfg: dict, region: str) -> bool | None:

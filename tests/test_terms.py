@@ -1,4 +1,4 @@
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 import yaml
@@ -109,3 +109,20 @@ def test_store_that_does_not_deliver():
     assert terms.shipping(cfg, "US", offer, RATES) is False      # the page leaves the offer out for the US
     assert terms.shipping(cfg, "EU", offer, RATES)["eur"] == 0
     assert terms.shipping(cfg, "AU", offer, RATES) is None       # not listed: still shown, as "shipping not listed"
+
+
+def test_notice_shows_only_between_its_dates():
+    """A dated delivery notice (Christmas cut-off): from its first day to its last, then it goes by itself."""
+    cfg = {"terms": {"notice": {"short": "likely after Christmas", "text": "Long form.", "from": date(2026, 12, 9), "until": date(2026, 12, 24)}}}
+    on = {"short": "likely after Christmas", "text": "Long form."}
+    assert [terms.notice(cfg, date(2026, 12, d)) for d in (8, 9, 24, 25)] == [None, on, on, None]
+    assert terms.notice({}, date(2026, 12, 9)) is None
+    cfg["terms"]["notice"].update({"from": "2026-12-09", "until": "2026-12-24"})   # quoted dates in the YAML work too
+    assert terms.notice(cfg, date(2026, 12, 24)) == on and terms.notice(cfg, date(2026, 12, 25)) is None
+
+
+def test_trading_shenzhen_christmas_notice_is_not_on_its_eu_warehouse():
+    day = date(2026, 12, 11)
+    assert terms.notice(STORES["tradingshenzhen"], day)["short"] == "likely after Christmas"
+    assert terms.notice(STORES["tradingshenzhen_eu"], day) is None
+    assert terms.notice(STORES["tradingshenzhen"], date(2026, 12, 25)) is None

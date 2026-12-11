@@ -1,5 +1,6 @@
 """/stores and one page per store with published terms: stores/<name>.html."""
 import json
+from datetime import date
 from pathlib import Path
 
 from jinja2 import Environment
@@ -133,9 +134,9 @@ def _cheapest_for(phones: list[dict], labels: set[str], tax_cfg: dict) -> list[d
 
 
 def _store_pages(phones: list[dict], stores_cfg: dict, rates: dict, buyers: dict, tax_cfg: dict | None = None,
-                 promo_state: dict | None = None, term_snaps: dict | None = None) -> list[dict]:
+                 promo_state: dict | None = None, term_snaps: dict | None = None, day: date | None = None) -> list[dict]:
     """One page per store with published terms (an EU warehouse is shown on its store's page): trust, terms per Ship-to
-    region, payment fees, and every phone it lists with its lowest price against the cheapest store's."""
+    region, its dated delivery notice if one runs on `day`, payment fees, and every phone it lists with its lowest price against the cheapest store's."""
     pages = []
     for name, cfg in stores_cfg.items():
         if not _has_page(cfg):
@@ -163,7 +164,7 @@ def _store_pages(phones: list[dict], stores_cfg: dict, rates: dict, buyers: dict
                       "promos": _promos(name, cfg, promo_state or {}), "sources": _sources(cfg, term_snaps or {}),
                       "cheapest_for": _cheapest_for(phones, labels, tax_cfg) if tax_cfg else [],
                       "trust": cfg.get("trust") or {}, "google_play": cfg.get("google_play"),
-                      "ship": ship, "extra": extra,
+                      "ship": ship, "extra": extra, "notice": (terms.notice(cfg, day) or {}).get("text") if day else None,
                       "pay": [{"method": {"card": "Card", "paypal": "PayPal", "bank": "Bank transfer"}[m], "pct": terms.payment_pct(cfg, m),
                                "text": _pay_text(terms.payment_pct(cfg, m)),
                                "note": terms.notes(cfg)["pay"][m]} for m in terms.METHODS],
@@ -180,7 +181,8 @@ def _saved(path: Path) -> dict:
 
 
 def render(env: Environment, data: SiteData, ctx: dict, phones: list[dict]) -> dict[str, str]:
-    store_pages = _store_pages(phones, data.stores_cfg, data.rates, data.buyers, data.tax_cfg, _saved(promos.STATE), _saved(terms.PAGES))
+    store_pages = _store_pages(phones, data.stores_cfg, data.rates, data.buyers, data.tax_cfg, _saved(promos.STATE), _saved(terms.PAGES),
+                               data.updated_at.date() if data.updated_at else None)
     counts = delivery_counts(data.stores_cfg, [sp["name"] for sp in store_pages])
     out = {"stores.html": env.get_template("stores.html").render(root="", path="stores", store_pages=store_pages, chips=CHIPS, counts=counts, **ctx)}
     for sp in store_pages:

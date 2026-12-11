@@ -18,7 +18,7 @@ function row(o, c, s, st, taxName) {
   const days = (o.days || {})[s.region];
   return {
     store: o.store_label ?? null, edition: o.edition ?? null, storage: o.storage ?? null, link: o.link ?? null,
-    days: days && days.length ? [...days] : null, trust: o.trust ?? null,
+    days: days && days.length ? [...days] : null, daysNote: o.days_note ?? null, trust: o.trust ?? null,
     promoLabel: (o.promo || {}).label ?? null,
     list: c.list, promoAmt: c.promoAmt, promoPct: c.promoPct, base: c.base, adj: c.adj,
     adjAmt: c.adjAmt, ship: c.ship, shipMin: c.shipMin, taxEst: c.taxEst, taxAdded: c.taxAdded,

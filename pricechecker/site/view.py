@@ -24,7 +24,7 @@ def _row(o: dict, c: pricing.Cost, s: Settings, state: str, tax_name: str) -> di
     days = (o.get("days") or {}).get(s.region)
     return {
         "store": o.get("store_label"), "edition": o.get("edition"), "storage": o.get("storage"), "link": o.get("link"),
-        "days": list(days) if days else None, "trust": o.get("trust"),
+        "days": list(days) if days else None, "daysNote": o.get("days_note"), "trust": o.get("trust"),
         "promoLabel": (o.get("promo") or {}).get("label"),
         "list": c.list, "promoAmt": c.promo_amt, "promoPct": c.promo_pct, "base": c.base, "adj": c.adj,
         "adjAmt": c.adj_amt, "ship": c.ship, "shipMin": c.ship_min, "taxEst": c.tax_est, "taxAdded": c.tax_added,

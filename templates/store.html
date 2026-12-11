@@ -26,6 +26,8 @@
   {%- if sp.google_play %}<p>{{ sp.label }}: {{ sp.google_play[0]|lower }}{{ sp.google_play[1:] }} on China-version phones.</p>{% endif %}
 
   <h2>Shipping and import tax</h2>
+  {%- if sp.notice %}
+  <p class="alert">{{ sp.notice }}</p>{% endif %}
   <div class="tbl"><table>
     <thead><tr><th scope="col">Ship to</th><th scope="col">Shipping</th><th scope="col">Delivery</th><th scope="col">Import tax</th></tr></thead>
     <tbody>{{ shiprows(sp.ship) }}</tbody>

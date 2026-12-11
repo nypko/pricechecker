@@ -14,7 +14,7 @@
    "Enjoy 4.5% discount by using local bank transfer payment. New!!! United Arab Emirates, New Zealand",
    "24% off"
   ],
-  "checked": "2026-12-10T07:48:28+00:00",
+  "checked": "2026-12-11T16:48:39+00:00",
   "errors": []
  },
  "mobilemarvel": {
@@ -31,10 +31,10 @@
    "2% End of year sale at checkout - Auto Applied",
    "Bank Transfer 4.75% Off"
   ],
-  "checked": "2026-12-10T07:48:28+00:00",
+  "checked": "2026-12-11T16:48:39+00:00",
   "errors": [],
-  "promo_active": false,
-  "promo_watch": "4% Black Friday sale"
+  "promo_active": true,
+  "promo_watch": "2% End of year sale"
  },
  "tradingshenzhen": {
   "seen": [
@@ -49,11 +49,10 @@
   ],
   "current": [
    "SECOND HAND SALE",
-   "Gift Coupon with your own amount",
    "Sign Up And Get A 10€ Voucher",
    "Your voucher is active"
   ],
-  "checked": "2026-12-10T07:48:28+00:00",
+  "checked": "2026-12-11T16:48:39+00:00",
   "errors": []
  },
  "giztop": {
@@ -79,17 +78,17 @@
    "NEW YEAR SALE at Giztop for the best Smartphones, Tablets, Laptops, Smart Home, Gaming gadgets at unbeatable prices. Limited quantity, never missed the big d...",
    "SIGN UP & GET 5% OFF."
   ],
-  "checked": "2026-12-10T07:48:28+00:00",
+  "checked": "2026-12-11T16:48:39+00:00",
   "errors": [],
   "coupons": {
-   "BF2026": false
+   "HP2027": true
   }
  },
- "_checked": "2026-12-10T07:48:28+00:00",
+ "_checked": "2026-12-11T16:48:39+00:00",
  "averagedad": {
   "seen": [],
   "current": [],
-  "checked": "2026-12-10T07:48:28+00:00",
+  "checked": "2026-12-11T16:48:39+00:00",
   "errors": []
  },
  "gomibo": {
@@ -99,13 +98,13 @@
    "Schnapp Dir Deinen Black Friday Deal"
   ],
   "current": [],
-  "checked": "2026-12-10T07:48:28+00:00",
+  "checked": "2026-12-11T16:48:39+00:00",
   "errors": []
  },
  "aduk": {
   "seen": [],
   "current": [],
-  "checked": "2026-12-10T07:48:28+00:00",
+  "checked": "2026-12-11T16:48:39+00:00",
   "errors": []
  }
 }

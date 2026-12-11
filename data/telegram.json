@@ -84,6 +84,10 @@
    "left": "import tax",
    "ref": 928.12
   },
+  "huawei-mate-90-air": {
+   "left": "import tax",
+   "ref": 1015.13
+  },
   "huawei-mate-90-pro": {
    "left": "import tax",
    "ref": 1154.81
@@ -163,6 +167,10 @@
   "motorola-razr-fold": {
    "left": "",
    "ref": 1337.95
+  },
+  "motorola-signature-27": {
+   "left": "",
+   "ref": 1653.95
   },
   "oneplus-15": {
    "left": "",
@@ -418,6 +426,10 @@
    "left": "",
    "ref": 704.95
   },
+  "xiaomi-18": {
+   "left": "shipping and import tax",
+   "ref": 820.07
+  },
   "xiaomi-18-fold": {
    "left": "",
    "ref": 1607.0
@@ -435,5 +447,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-11T00:29:12Z"
+ "updated": "2026-12-11T00:46:43Z"
 }

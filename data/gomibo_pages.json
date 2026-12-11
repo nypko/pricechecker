@@ -2627,5 +2627,16 @@
 "available": true,
 "ram_mb": 12288
 }
+},
+"https://www.gomibo.de/motorola-signature-27/512gb-schwarz": {
+"lastmod": "",
+"fetched": "2026-12-11T00:31:10+00:00",
+"info": {
+"name": "Motorola Signature 27 512GB Schwarz",
+"price": 1652.0,
+"currency": "EUR",
+"available": true,
+"ram_mb": 12288
+}
 }
 }

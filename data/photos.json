@@ -167,6 +167,14 @@
   "src_sha256": "5b2cbba4586517602b001b90fa04195d17a0916a39f3ae6199cf8186986f444a",
   "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/260929/haco/phones/mate90.jpg"
  },
+ "huawei-mate-90-air": {
+  "files": {
+   "m": "800623d17e",
+   "s": "80f2c2ffbb"
+  },
+  "src_sha256": "7589f00a38c9f8250a10b426b18e6deebb33313d26cc18fed5b2457db223e851",
+  "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/261124/normal/phones/mate90-air.jpg"
+ },
  "huawei-mate-90-pro": {
   "files": {
    "m": "4d62222cae",
@@ -662,6 +670,14 @@
   },
   "src_sha256": "cf71b93c4c362cad8244d41db2609ca1e6f184a49f95c708683265aa82640e9d",
   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1780662073.41318215.png"
+ },
+ "xiaomi-18": {
+  "files": {
+   "m": "49e738bf93",
+   "s": "91d9f35d93"
+  },
+  "src_sha256": "8034630f450743ddc19c368b66f0751c81e957e5ade46d2bc79d294fb560655c",
+  "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1796799892.71248640.png"
  },
  "xiaomi-18-fold": {
   "files": {

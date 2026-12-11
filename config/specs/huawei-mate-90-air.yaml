@@ -1,0 +1,12 @@
+# Key specs shown on the phone page. Copied from Huawei's China spec page (see sources below), checked 2026-12-11.
+# A field the page does not give is left out rather than guessed. Battery is the typical (advertised) capacity
+# (rated 6,380 mAh); no wireless charging. Huawei's China page lists no network bands, so the China version has none here.
+id: huawei-mate-90-air
+sources:
+  china: {url: https://consumer.huawei.com/cn/phones/mate90-air/specs/, checked: 2026-12-11, lang: Chinese}
+key:
+  chip: "Kirin 9020"
+  screen: 7
+  battery: "6,500 mAh"
+  charging: "66 W"
+photo: {url: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/261124/normal/phones/mate90-air.jpg", page: "https://consumer.huawei.com/cn/phones/", checked: 2026-12-11}

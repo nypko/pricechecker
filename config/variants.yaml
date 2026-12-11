@@ -54,3 +54,7 @@ samsung-galaxy-z-flip-8:   # added 2026-11-25: UK/EU model SM-F776B (12 GB RAM; 
   global: {made: [12/256, 12/512], source: "https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-flip8-graphite-256gb-sm-f776bzkgeub/"}
 oppo-find-x10-e:   # added 2026-11-25
   china: {made: [12/256, 16/512], source: "https://www.oppo.com/cn/smartphones/series-find-x/find-x10-e/specs/"}
+xiaomi-18:   # added 2026-12-11
+  china: {made: [12/256, 12/512, 16/512, 16/1024], source: "https://www.mi.com/shop/buy/detail?product_id=25971"}
+huawei-mate-90-air:   # added 2026-12-11
+  china: {made: [12/256, 12/512], source: "https://consumer.huawei.com/cn/phones/mate90-air/specs/"}

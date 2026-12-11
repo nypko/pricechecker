@@ -36,6 +36,9 @@ phones:
   - {id: huawei-mate-90, edition: china, name: "Huawei Mate 90", announced: 2026-09-29}
   - {id: huawei-mate-90-pro, edition: china, name: "Huawei Mate 90 Pro", announced: 2026-09-29}
   - {id: huawei-mate-90-pro-max, edition: china, name: "Huawei Mate 90 Pro Max", announced: 2026-09-29}
+  # added 2026-12-11: the slim Mate 90, launched with the Mate X8 on 24 Nov 2026 (Beebom, gagadget), China only so far.
+  # Average Dad lists it (EU and UK store).
+  - {id: huawei-mate-90-air, edition: china, name: "Huawei Mate 90 Air", announced: 2026-11-24}
   - {id: huawei-pura-80-ultra, edition: global, name: "Huawei Pura 80 Ultra", announced: 2025-06-11}
   - {id: huawei-pura-90-pro, edition: china, name: "Huawei Pura 90 Pro", announced: 2026-04-20}
   - {id: huawei-pura-90-pro-max, edition: china, name: "Huawei Pura 90 Pro Max", announced: 2026-04-20}
@@ -102,6 +105,9 @@ phones:
   - {id: xiaomi-18-fold, edition: china, name: "Xiaomi 18 Fold", announced: 2026-09-07}
   - {id: xiaomi-18-pro, edition: china, name: "Xiaomi 18 Pro", announced: 2026-09-23}
   - {id: xiaomi-18-pro-max, edition: china, name: "Xiaomi 18 Pro Max", announced: 2026-09-23}
+  # added 2026-12-11: the base Xiaomi 18, launched on its own on 10 Dec 2026 (mi.com, Gizbot, Longbridge), China only so far
+  # (model M261DB). Giztop lists it.
+  - {id: xiaomi-18, edition: china, name: "Xiaomi 18", announced: 2026-12-10}
   - {id: xiaomi-17-max, edition: china, name: "Xiaomi 17 Max", announced: 2026-05-28}
   # added 2026-10-21 (announced dates from GSMArena's spec pages, checked that day): base models of tracked lines,
   # foldables and specials, flagship sub-brands (iQOO, Realme, Redmi) and the Xiaomi 17T pair

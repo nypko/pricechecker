@@ -41,7 +41,7 @@
 "For orders shipped, courier companies only cover physical loss or damage of goods during transit* subject to the maximum liability specified in the terms and conditions of their service. Such liability will cease once the goods is delivered to the designated destination. Wonda Mobile is not responsible for the aforementioned liability or any dispute arisen with regards to the delivery of goods. Nevertheless, we will do our utmost to assist you in any event that you need to contact the courier to resolve a matter.",
 "* If you are in receipt of a damaged or tampered parcel, you have to notify us within 12 hours of receipt. After this time, we will deem you to have received the parcel in good working condition and therefore we regret that all claims will not be proceeded thereof."
 ],
-"checked": "2026-12-08T17:27:40+00:00",
+"checked": "2026-12-11T00:18:16+00:00",
 "changed": "2026-12-07T03:57:42+00:00"
 },
 "https://wondamobile.com/policies/shipping-policy": {
@@ -79,7 +79,7 @@
 "* If you are in receipt of a damaged or tampered parcel, you have to notify us within 48 hours of receipt.",
 "After this time, we will deem you to have received the parcel in good working condition and therefore we regret that all claims will not be proceeded thereof."
 ],
-"checked": "2026-12-08T17:27:40+00:00",
+"checked": "2026-12-11T00:18:16+00:00",
 "changed": "2026-12-07T03:57:42+00:00"
 },
 "https://www.themobilemarvel.com/pages/shipping": {
@@ -146,7 +146,7 @@
 "We recognize the trust you place in us when ordering high‑value products. That’s why we partner only with the most reputable carriers, use industry‑best security protocols, and provide comprehensive insurance for every shipment. Our dedicated team is always available to answer your questions and provide support at every step.",
 "If you have any questions or require special handling instructions, please contact us. Your peace of mind is our highest priority."
 ],
-"checked": "2026-12-08T17:27:40+00:00"
+"checked": "2026-12-11T00:18:16+00:00"
 },
 "https://averagedadofficial.com/policies/shipping-policy": {
 "lines": [
@@ -158,7 +158,7 @@
 "While the majority of shipments receive no fees, we do our best to mitigate and remove all customs/VAT fees, this is not always possible in countries such as Greece, Hungary and Ireland. We will work with you on any fees we deem to be high, typically splitting the bill 50/50 or in some cases we cover it all!",
 "Please do not hesitate to ask questions by contacting support, we want you to get your dream phone for the best price possible!"
 ],
-"checked": "2026-12-08T17:27:40+00:00",
+"checked": "2026-12-11T00:18:16+00:00",
 "changed": "2026-11-20T21:09:51+00:00"
 },
 "https://averagedadofficial.com/policies/refund-policy": {
@@ -170,10 +170,11 @@
 "You can arrange the return by contacting support@averagedadofficial.com",
 "USED SALES - Purchases being returned form our used section will have a 25% fee for returning unless there is a defect with the phone."
 ],
-"checked": "2026-12-08T17:27:40+00:00"
+"checked": "2026-12-11T00:18:16+00:00"
 },
 "https://tradingshenzhen.com/en/content/customs-and-duties": {
 "lines": [
+"INFO: Orders placed from Dec 9 will likely not arrive before Christmas (EU warehouse excluded).",
 "4.7 of 5 Excellent",
 "Customs and import VAT when ordering from China",
 "Customs and import VAT when ordering from China",
@@ -208,11 +209,12 @@
 "Redeem the code at checkout while the timer is running.",
 "No thanks, I will pay the full price"
 ],
-"checked": "2026-12-08T17:27:40+00:00",
-"changed": "2026-12-04T15:30:52+00:00"
+"checked": "2026-12-11T00:18:16+00:00",
+"changed": "2026-12-11T00:18:16+00:00"
 },
 "https://tradingshenzhen.com/en/content/payment-regulations": {
 "lines": [
+"INFO: Orders placed from Dec 9 will likely not arrive before Christmas (EU warehouse excluded).",
 "4.7 of 5 Excellent",
 "You can choose between the following payment methods:",
 "Convenient and easy to pay by PayPal / Pay Later (30 days) / Pay Later (monthly)",
@@ -239,11 +241,12 @@
 "Redeem the code at checkout while the timer is running.",
 "No thanks, I will pay the full price"
 ],
-"checked": "2026-12-08T17:27:40+00:00",
-"changed": "2026-12-04T15:30:52+00:00"
+"checked": "2026-12-11T00:18:16+00:00",
+"changed": "2026-12-11T00:18:16+00:00"
 },
 "https://tradingshenzhen.com/en/content/transportation-regulation": {
 "lines": [
+"INFO: Orders placed from Dec 9 will likely not arrive before Christmas (EU warehouse excluded).",
 "4.7 of 5 Excellent",
 "TRANSPORTS DAMAGES AND LOSS",
 "On this page we will explain the shipping methods, the shipping time and all necessary information for a smooth process of your purchase. Please note that the complete delivery time is composed of the processing time (testing and packing) and the actual shipping.",
@@ -275,6 +278,18 @@
 "The total weight of the package is transmitted to the customer with the dispatch mail. We ask each customer to check the total weight on receipt and should it differ strongly, it may be possible that products have been stolen from the package. In this case you should contact us",
 "and, if necessary, arrange a damage to the shipping company.",
 "For added security, we recommend opening the package in the presence of the postman, or a second person. If necessary, you can also make a video of the opening of the package.",
+"The vast majority of parcels reach our customers without any problem. On a long international shipping route, however, loss or transport damage can never be ruled out completely. For this case we offer the shipping insurance. It is optional and costs a small surcharge.",
+"What the shipping insurance gives you",
+"Priority handling: your case is handled first.",
+"Fast refund or reshipment: for loss or transport damage you get your money back or a replacement device. You do not wait for the result of the carrier's investigation.",
+"We do the work: we take care of the claim and of the dealings with the carrier. You report the damage to us, we handle the rest.",
+"Less stress: you do not have to deal with the carrier yourself, and you get your device or your money back sooner.",
+"How to add the shipping insurance",
+"You select the shipping insurance with a checkbox in the cart or in the shipping method step. It is never preselected. The price depends on the goods value and is shown right next to the checkbox. The shipping insurance is available from a certain goods value.",
+"What to do in case of damage",
+"Please contact us as soon as possible via our contact form",
+", at the latest within 7 days. State your order number. For a damaged parcel, photos of the parcel and the goods help us.",
+"Even without the shipping insurance we do not leave you alone. For a lost parcel the process from the section \"Transports damages and loss\" then applies: we first submit an investigation request to the carrier. If it is unsuccessful, you receive a refund or a replacement delivery. This can take some time.",
 "TradingShenzhen supplies the goods EXW (Free Ex Works) in Shenzhen, China. The shipping service provider is liable for any damage to the product after delivery to the shipping service provider. In case of a damaged package, please contact us",
 "and the shipping service provider.",
 "Sign Up And Get A 10€ Voucher",
@@ -287,8 +302,8 @@
 "Redeem the code at checkout while the timer is running.",
 "No thanks, I will pay the full price"
 ],
-"checked": "2026-12-08T17:27:40+00:00",
-"changed": "2026-12-04T15:30:52+00:00"
+"checked": "2026-12-11T00:18:16+00:00",
+"changed": "2026-12-11T00:18:16+00:00"
 },
 "https://www.giztop.com/payment/": {
 "lines": [
@@ -308,7 +323,7 @@
 "Go to Wish List",
 "You have no items in your wish list."
 ],
-"checked": "2026-12-08T17:27:40+00:00"
+"checked": "2026-12-11T00:18:16+00:00"
 },
 "https://www.giztop.com/customs-duty": {
 "lines": [
@@ -338,7 +353,7 @@
 "Go to Wish List",
 "You have no items in your wish list."
 ],
-"checked": "2026-12-08T17:27:40+00:00"
+"checked": "2026-12-11T00:18:16+00:00"
 },
 "https://www.giztop.com/giztop-shipping-options/": {
 "lines": [
@@ -381,7 +396,7 @@
 "Go to Wish List",
 "You have no items in your wish list."
 ],
-"checked": "2026-12-08T17:27:40+00:00"
+"checked": "2026-12-11T00:18:16+00:00"
 },
 "https://www.gomibo.de/kundenservice/versand": {
 "lines": [
@@ -434,7 +449,7 @@
 "Frankreich: Saint-Martin, Saint-Barth&eacute;lemy, Guadeloupe, Martinique, Franz&ouml;sisch-Guyana, R&eacute;union, Saint-Pierre und Miquelon, Mayotte, Mayotte C&eacute;dex, Wallis und Futuna, Franz&ouml;sisch-Polynesien und Neukaledonien",
 "Vereinigtes K&ouml;nigreich: Guernsey, Jersey, Isle of Man und Gibraltar"
 ],
-"checked": "2026-12-08T17:27:40+00:00",
+"checked": "2026-12-11T00:18:16+00:00",
 "changed": "2026-11-17T21:36:37+00:00"
 },
 "https://www.gomibo.de/kundenservice/bestellen/bezahlen": {
@@ -466,7 +481,7 @@
 "Wann erhalte ich meine R&uuml;ckerstattung?",
 "Wenn Deine Bestellung storniert oder zur&uuml;ckgesendet wird, erstatten wir den Betrag innerhalb von 5 Werktagen nach Eingang der Ware. Die R&uuml;ckzahlung erfolgt &uuml;ber die urspr&uuml;nglich gew&auml;hlte Zahlungsmethode."
 ],
-"checked": "2026-12-08T17:27:40+00:00",
+"checked": "2026-12-11T00:18:16+00:00",
 "changed": "2026-11-17T21:36:37+00:00"
 },
 "https://www.gomibo.de/kundenservice/aftersales/umtauschen-stornieren": {
@@ -547,7 +562,7 @@
 "&ndash; Unterschrift der Verbraucherin / des Verbrauchers (nur bei Mitteilung auf Papier):",
 "(*) Unzutreffendes bitte streichen oder Zutreffendes eintragen."
 ],
-"checked": "2026-12-08T17:27:40+00:00",
+"checked": "2026-12-11T00:18:16+00:00",
 "changed": "2026-11-17T21:36:37+00:00"
 },
 "https://adukofficial.com/pages/shipping-customs": {
@@ -561,7 +576,7 @@
 "While rare, you may receive an invoice from FedEx/DHL with a VAT fee.",
 "These are not covered by the AD Tech Store as we are a UAE registered company and you are importing the phone from China."
 ],
-"checked": "2026-12-08T17:27:40+00:00"
+"checked": "2026-12-11T00:18:16+00:00"
 },
 "https://adukofficial.com/pages/returns": {
 "lines": [
@@ -573,7 +588,7 @@
 "You can arrange the return by contacting support@averagedadofficial.com",
 "USED SALES - Purchases being returned from our used section will have a 10% Administration fee for returning the phone."
 ],
-"checked": "2026-12-08T17:27:40+00:00"
+"checked": "2026-12-11T00:18:16+00:00"
 },
 "https://wondamobile.com/pages/return-and-exchange-eu": {
 "lines": [
@@ -630,7 +645,7 @@
 "*PayPal/Payment Gateway new rules: the merchant transaction fee will be not refunded if the order cancellation.",
 "Please fill out the following form to declare your withdrawal from the contract."
 ],
-"checked": "2026-12-08T17:27:40+00:00",
+"checked": "2026-12-11T00:18:16+00:00",
 "changed": "2026-12-07T03:57:42+00:00"
 }
 }

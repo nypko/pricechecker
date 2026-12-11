@@ -6,7 +6,7 @@
   },
   "apple-iphone-18-pro-max": {
    "left": "",
-   "ref": 1550.95
+   "ref": 1559.95
   },
   "apple-iphone-duo": {
    "left": "",
@@ -158,7 +158,7 @@
   },
   "motorola-razr-70-ultra": {
    "left": "",
-   "ref": 1201.95
+   "ref": 1203.95
   },
   "motorola-razr-fold": {
    "left": "",
@@ -217,144 +217,6 @@
    "ref": 707.0
   },
   "posted": [
-   {
-    "at": "2026-11-25T09:29:02Z",
-    "eur": 670.95,
-    "slug": "samsung-galaxy-s26",
-    "was": 700.95
-   },
-   {
-    "at": "2026-11-25T22:02:46Z",
-    "eur": 1480.45,
-    "slug": "sony-xperia-1-viii",
-    "was": 1563.95
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 3586.21,
-    "slug": "huawei-mate-xt-2-ultimate-design",
-    "was": 3830.31
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 2620.45,
-    "slug": "apple-iphone-duo",
-    "was": 2797.39
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1872.61,
-    "slug": "huawei-mate-x7",
-    "was": 1998.69
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 2128.93,
-    "slug": "huawei-mate-90-rs",
-    "was": 2272.11
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1658.53,
-    "slug": "honor-robot-phone",
-    "was": 1769.37
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1658.53,
-    "slug": "huawei-pura-x-max",
-    "was": 1769.37
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1341.73,
-    "slug": "huawei-pura-80-ultra",
-    "was": 1431.27
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1560.61,
-    "slug": "huawei-mate-90-pro-max",
-    "was": 1664.51
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1143.01,
-    "slug": "redmagic-12-pro-plus",
-    "was": 1218.61
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1123.81,
-    "slug": "huawei-mate-80-pro-max",
-    "was": 1198.03
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1364.77,
-    "slug": "honor-magic-v6",
-    "was": 1454.79
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1047.01,
-    "slug": "oneplus-16",
-    "was": 1115.71
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 896.29,
-    "slug": "huawei-pura-90s-pro",
-    "was": 954.99
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 962.53,
-    "slug": "vivo-x300-fe",
-    "was": 1025.55
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1035.49,
-    "slug": "huawei-pura-90s-pro-max",
-    "was": 1102.97
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1059.49,
-    "slug": "huawei-pura-x-view",
-    "was": 1128.45
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1059.49,
-    "slug": "huawei-pura-90-pro-max",
-    "was": 1128.45
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 872.29,
-    "slug": "xiaomi-mix-flip-2",
-    "was": 928.53
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 888.61,
-    "slug": "honor-magic-8-pro",
-    "was": 945.07
-   },
-   {
-    "at": "2026-11-25T22:30:54Z",
-    "eur": 1423.33,
-    "slug": "sony-xperia-1-viii",
-    "was": 1480.45
-   },
-   {
-    "at": "2026-11-26T13:40:25Z",
-    "eur": 1376.95,
-    "slug": "apple-iphone-18-pro",
-    "was": 1420.95
-   },
    {
     "at": "2026-11-30T04:10:24Z",
     "eur": 2300.95,
@@ -442,7 +304,7 @@
   ],
   "realme-gt-8-pro": {
    "left": "",
-   "ref": 709.95
+   "ref": 711.95
   },
   "redmagic-12-pro-plus": {
    "left": "",
@@ -573,5 +435,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-08T17:37:32Z"
+ "updated": "2026-12-11T00:29:12Z"
 }

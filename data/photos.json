@@ -335,6 +335,14 @@
   "src_sha256": "42608834977a422b53a575fdcaa5896e94e7ebe2111a83bbee25fd28b8e146ff",
   "url": "https://p4-ofp.static.pub/fes/cms/2026/03/01/9ernxl3f9r4mjvo18whx1clw2f7v01532895.png"
  },
+ "motorola-signature-27": {
+  "files": {
+   "m": "5b36795985",
+   "s": "5ceac24299"
+  },
+  "src_sha256": "6cf85cec77340f39ac66e39d3a7e2b1c6b76a2fe45e4079c40245976e5f7810c",
+  "url": "https://p1-ofp.static.pub/fes/cms/2026/11/02/2r39lbf3bbktkyhyabum87zhthrd2f374564.png"
+ },
  "oneplus-15": {
   "files": {
    "m": "b7f5976e81",

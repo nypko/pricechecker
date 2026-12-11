@@ -54,6 +54,9 @@ phones:
   - {id: huawei-mate-x8, edition: china, name: "Huawei Mate X8", announced: 2026-11-24}
   - {id: motorola-razr-70-ultra, edition: china, name: "Motorola Razr 70 Ultra", announced: 2026-04-29}
   - {id: motorola-razr-fold, edition: china, name: "Motorola Razr Fold", announced: 2026-01-07}
+  # added 2026-12-11: unveiled 22 Sep 2026 at Snapdragon Summit (motorola.com press release), on sale since November.
+  # Gomibo sells the EU unit, 12/512 only.
+  - {id: motorola-signature-27, edition: global, name: "Motorola Signature 27", announced: 2026-09-22}
   - {id: oneplus-15, edition: global, name: "OnePlus 15", announced: 2025-10-27}
   - {id: oneplus-16, edition: china, name: "OnePlus 16", announced: 2026-10-12}   # China-only launch; stores' Global-ROM units are picked up as they appear
   - {id: oppo-find-n5, edition: global, name: "Oppo Find N5", announced: 2025-02-20}

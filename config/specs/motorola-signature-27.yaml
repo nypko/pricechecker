@@ -1,0 +1,16 @@
+# Key specs shown on the phone page. Copied from Motorola's UK product page (see sources below), checked 2026-12-11.
+# A field the page does not give is left out rather than guessed. 50 W wireless. The page's spec table is in its embedded
+# data, not its text, so no text copy is kept for the weekly watch.
+id: motorola-signature-27
+sources:
+  global: {url: https://www.motorola.com/gb/en/p/phones/motorola-signature/motorola-signature-27/pmipmka46mm, checked: 2026-12-11, lang: English}
+key:
+  chip: "Snapdragon 8 Elite Extreme Gen 6"
+  screen: 6.78
+  battery: "7,000 mAh"
+  charging: "90 W"
+bands:
+  global:
+    lte: [1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 29, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66, 71]
+    nr: [1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 29, 38, 40, 41, 48, 66, 70, 71, 75, 77, 78, 79, 80, 81, 83, 84, 89, 94]
+photo: {url: "https://p1-ofp.static.pub/fes/cms/2026/11/02/2r39lbf3bbktkyhyabum87zhthrd2f374564.png", page: "https://www.motorola.com/gb/en/p/phones/motorola-signature/motorola-signature-27/pmipmka46mm", checked: 2026-12-11}

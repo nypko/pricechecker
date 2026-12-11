@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1150.95
+   "ref": 1236.89
   },
   "honor-magic-v6": {
    "left": "",
@@ -70,11 +70,11 @@
   },
   "huawei-mate-80": {
    "left": "import tax",
-   "ref": 853.8
+   "ref": 856.76
   },
   "huawei-mate-80-pro": {
    "left": "import tax",
-   "ref": 1015.45
+   "ref": 1018.98
   },
   "huawei-mate-80-pro-max": {
    "left": "",
@@ -82,7 +82,7 @@
   },
   "huawei-mate-90": {
    "left": "import tax",
-   "ref": 928.12
+   "ref": 931.35
   },
   "huawei-mate-90-air": {
    "left": "import tax",
@@ -90,7 +90,7 @@
   },
   "huawei-mate-90-pro": {
    "left": "import tax",
-   "ref": 1154.81
+   "ref": 1158.82
   },
   "huawei-mate-90-pro-max": {
    "left": "",
@@ -118,15 +118,15 @@
   },
   "huawei-pura-90": {
    "left": "import tax",
-   "ref": 768.33
+   "ref": 770.99
   },
   "huawei-pura-90-plus": {
    "left": "import tax",
-   "ref": 1000.59
+   "ref": 1004.06
   },
   "huawei-pura-90-pro": {
    "left": "import tax",
-   "ref": 863.09
+   "ref": 866.09
   },
   "huawei-pura-90-pro-max": {
    "left": "",
@@ -308,6 +308,12 @@
     "eur": 1074.95,
     "slug": "google-pixel-11-pro-xl",
     "was": 1145.95
+   },
+   {
+    "at": "2026-12-11T17:00:09Z",
+    "eur": 728.85,
+    "slug": "xiaomi-18",
+    "was": 820.07
    }
   ],
   "realme-gt-8-pro": {
@@ -336,7 +342,7 @@
   },
   "samsung-galaxy-s26-plus": {
    "left": "",
-   "ref": 939.95
+   "ref": 940.95
   },
   "samsung-galaxy-s26-ultra": {
    "left": "",
@@ -344,7 +350,7 @@
   },
   "samsung-galaxy-z-flip-8": {
    "left": "",
-   "ref": 840.95
+   "ref": 897.95
   },
   "samsung-galaxy-z-fold-8": {
    "left": "",
@@ -352,7 +358,7 @@
   },
   "samsung-galaxy-z-fold-8-ultra": {
    "left": "",
-   "ref": 1455.95
+   "ref": 1474.95
   },
   "sony-xperia-1-viii": {
    "left": "",
@@ -420,7 +426,7 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 504.95
+   "ref": 506.95
   },
   "xiaomi-17t-pro": {
    "left": "",
@@ -428,7 +434,7 @@
   },
   "xiaomi-18": {
    "left": "shipping and import tax",
-   "ref": 820.07
+   "ref": 728.85
   },
   "xiaomi-18-fold": {
    "left": "",
@@ -447,5 +453,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-11T00:46:43Z"
+ "updated": "2026-12-11T17:00:10Z"
 }

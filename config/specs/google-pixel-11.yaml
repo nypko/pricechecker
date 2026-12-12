@@ -2,14 +2,58 @@
 # Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
 # A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
 # source: brand (the brand's own spec page)
+# 2026-12-13: full spec list (groups) added from the same Google page, as saved that day. RAM type, which it doesn't give,
+# is left empty.
 id: google-pixel-11
 sources:
-  global: {url: https://support.google.com/pixelphone/answer/7158570, checked: 2026-11-01}
+  global: {url: https://support.google.com/pixelphone/answer/7158570, checked: 2026-12-13}
 key:
   chip: "Tensor G6"
   screen: 6.3
   battery: "4,985 mAh"
   charging: "30 W"
+groups:
+  display:
+    size: "6.3 in, 20:9"
+    panel: "OLED, Gorilla Glass Victus 2"
+    resolution: "1080 × 2424, 422 ppi"
+    refresh_rate: "60–120 Hz"
+    brightness: "2,000 nits HDR, 3,000 nits peak"
+  performance:
+    chip: "Google Tensor G6, Titan M3 security chip"
+    ram: null
+    storage: "Zoned UFS on the 512 GB model"
+    versions: "12 GB + 256 GB, 12 GB + 512 GB"
+  battery:
+    battery: "4,985 mAh typical (4,840 mAh minimum)"
+    wired: "30 W (55% in about 30 min)"
+    wireless: "25 W Pixelsnap (Qi2.2)"
+  cameras:
+    main: "48 MP, f/1.70, 1/1.56\", macro"
+    telephoto: "10.8 MP, f/3.1, OIS, 5x"
+    ultra_wide: "13 MP, f/2.2, 120°"
+    front: "10.5 MP, f/2.2, autofocus"
+    video: "4K 60 fps, 10-bit HDR"
+  build:
+    size: "152.8 × 72.0 × 8.6 mm"
+    weight: "197 g"
+    colours: "Frost, Pistachio, Hibiscus, Obsidian"
+    water_and_dust: "IP68"
+    frame: "Recycled aluminium"
+  connectivity:
+    wi_fi: "Wi-Fi 6E"
+    bluetooth: "6"
+    nfc: "Yes"
+    sim: "Nano-SIM + eSIM (EU model)"
+    usb: "USB-C 3.2"
+  software:
+    system: "Android 17"
+    updates: "7 years of OS and security updates"
+  other:
+    speakers: "Stereo, 3 microphones"
+    fingerprint: "Yes (Google doesn't say which kind)"
+    face_unlock: "Yes"
+    sensors: "Barometer, gyro, compass, proximity, light"
 bands:
   global:
     lte: [1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75]

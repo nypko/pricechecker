@@ -2,14 +2,59 @@
 # Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
 # A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
 # source: brand (the brand's own spec page)
+# 2026-12-13: full spec list (groups) added from the same Google page, as saved that day. RAM type, which it doesn't give,
+# is left empty.
 id: google-pixel-11-pro-xl
 sources:
-  global: {url: https://support.google.com/pixelphone/answer/7158570, checked: 2026-11-01}
+  global: {url: https://support.google.com/pixelphone/answer/7158570, checked: 2026-12-13}
 key:
   chip: "Tensor G6"
   screen: 6.8
   battery: "5,115 mAh"
   charging: "45 W"
+groups:
+  display:
+    size: "6.8 in, 20:9"
+    panel: "LTPO OLED, Gorilla Glass Victus 2"
+    resolution: "1344 × 2992, 486 ppi"
+    refresh_rate: "1–120 Hz"
+    brightness: "2,400 nits HDR, 3,600 nits peak"
+  performance:
+    chip: "Google Tensor G6, Titan M3 security chip"
+    ram: null
+    storage: "Zoned UFS on the 512 GB and 1 TB models"
+    versions: "12 GB + 256 GB, 16 GB + 512 GB, 16 GB + 1 TB"
+  battery:
+    battery: "5,115 mAh typical (5,000 mAh minimum)"
+    wired: "45 W (75% in about 30 min)"
+    wireless: "25 W Pixelsnap (Qi2.2)"
+  cameras:
+    main: "50 MP, f/1.68, 1/1.3\""
+    telephoto: "48 MP, f/2.8, OIS, 5x"
+    ultra_wide: "48 MP, f/1.7, 123°, macro"
+    front: "42 MP, f/2.2, autofocus"
+    video: "8K 30 fps (Video Boost), 4K 60 fps, 10-bit HDR"
+  build:
+    size: "162.7 × 76.5 × 8.5 mm"
+    weight: "226 g"
+    colours: "Canyon, Olive, Fog, Obsidian"
+    water_and_dust: "IP68"
+    frame: "Recycled aluminium"
+  connectivity:
+    wi_fi: "Wi-Fi 7"
+    bluetooth: "6"
+    nfc: "Yes"
+    sim: "Nano-SIM + eSIM (EU model)"
+    usb: "USB-C 3.2"
+    also: "Ultra-wideband, Thread"
+  software:
+    system: "Android 17"
+    updates: "7 years of OS and security updates"
+  other:
+    speakers: "Stereo, 3 microphones"
+    fingerprint: "Yes (Google doesn't say which kind)"
+    face_unlock: "Yes"
+    sensors: "Barometer, gyro, compass, proximity, light"
 bands:
   global:
     lte: [1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75]

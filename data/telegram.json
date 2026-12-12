@@ -34,7 +34,7 @@
   },
   "honor-magic-8": {
    "left": "shipping and import tax",
-   "ref": 692.36
+   "ref": 701.48
   },
   "honor-magic-8-pro": {
    "left": "",
@@ -170,7 +170,7 @@
   },
   "motorola-signature-27": {
    "left": "",
-   "ref": 1653.95
+   "ref": 1659.95
   },
   "oneplus-15": {
    "left": "",
@@ -178,7 +178,7 @@
   },
   "oneplus-15t": {
    "left": "shipping and import tax",
-   "ref": 637.63
+   "ref": 646.03
   },
   "oneplus-16": {
    "left": "",
@@ -318,7 +318,7 @@
   ],
   "realme-gt-8-pro": {
    "left": "",
-   "ref": 711.95
+   "ref": 714.95
   },
   "redmagic-12-pro-plus": {
    "left": "",
@@ -342,7 +342,7 @@
   },
   "samsung-galaxy-s26-plus": {
    "left": "",
-   "ref": 940.95
+   "ref": 946.95
   },
   "samsung-galaxy-s26-ultra": {
    "left": "",
@@ -350,15 +350,15 @@
   },
   "samsung-galaxy-z-flip-8": {
    "left": "",
-   "ref": 897.95
+   "ref": 903.95
   },
   "samsung-galaxy-z-fold-8": {
    "left": "",
-   "ref": 1373.95
+   "ref": 1379.95
   },
   "samsung-galaxy-z-fold-8-ultra": {
    "left": "",
-   "ref": 1474.95
+   "ref": 1480.95
   },
   "sony-xperia-1-viii": {
    "left": "",
@@ -426,15 +426,15 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 506.95
+   "ref": 514.95
   },
   "xiaomi-17t-pro": {
    "left": "",
-   "ref": 704.95
+   "ref": 706.95
   },
   "xiaomi-18": {
    "left": "shipping and import tax",
-   "ref": 728.85
+   "ref": 738.45
   },
   "xiaomi-18-fold": {
    "left": "",
@@ -453,5 +453,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-11T17:00:10Z"
+ "updated": "2026-12-12T09:22:27Z"
 }

@@ -1,11 +1,16 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
-# fixed 2026-10-20 (GSMArena + launch coverage)
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against
+# Honor's Global spec page (see sources below). The site lists only the Global version, so battery and charging
+# are the Global page's (the China version's differ). Battery is the typical (advertised) capacity (rated 6,920 mAh).
+# Bands: the Global page gives the network types (5G NR, LTE FDD/TDD), not band numbers, so none are given.
+# 2026-12-13: stores sell the China version too; Honor's China spec page (sources) lists no band numbers either.
 id: honor-magic-8-pro
+sources:
+  global: {url: https://www.honor.com/global/phones/honor-magic8-pro/spec/, checked: 2026-12-13}
+  china: {url: https://www.honor.com/cn/phones/honor-magic8-pro/spec/, checked: 2026-12-13, lang: Chinese}
 key:
   chip: "Snapdragon 8 Elite Gen 5"
   screen: 6.71
-  battery: "7,200 mAh (China) / 7,100 mAh (Global) / 6,270 mAh (EU)"
-  charging: "120 W (China) / 100 W (Global)"
+  battery: "7,100 mAh"
+  charging: "100 W"
+bands_unpublished: [global, china]   # the spec page lists no band numbers
 photo: {url: "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro/magic8-pro-list-gold.png", page: "https://www.honor.com/global/phones/honor-magic8-pro/", checked: 2026-11-11}

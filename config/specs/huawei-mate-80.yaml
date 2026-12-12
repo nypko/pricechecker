@@ -1,10 +1,13 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against
+# Huawei's China spec page (see sources below), which agrees. Battery is the typical (advertised) capacity
+# (rated 5,620 mAh). Huawei's China page lists no network bands, so the China version has none here.
 id: huawei-mate-80
+sources:
+  china: {url: https://consumer.huawei.com/cn/phones/mate80/specs/, checked: 2026-12-13, lang: Chinese}
 key:
   chip: "Kirin 9020"
   screen: 6.75
   battery: "5,750 mAh"
   charging: "66 W"
+bands_unpublished: [china]   # the spec page lists no band numbers
 photo: {url: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/251118/vosa/phones/mate80.jpg", page: "https://consumer.huawei.com/cn/phones/", checked: 2026-11-11}

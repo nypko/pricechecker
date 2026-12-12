@@ -1,10 +1,15 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against the
+# China model's (XT2651-4) spec table on Lenovo's China shop (see sources below): motorola.com/cn redirects there, so
+# it is Motorola's own China site. Read in a desktop browser (the table loads with JavaScript). Chip, screen, battery
+# and charging agree (the inner screen is 8.09", rounded to 8.1 before). The page gives the network type (5G)
+# but no band numbers, so the China version has none here.
 id: motorola-razr-fold
+sources:
+  china: {url: https://item.lenovo.com.cn/product/1054546.html, checked: 2026-12-13, lang: Chinese}
 key:
   chip: "Snapdragon 8 Gen 5"
-  screen: "8.1 inside"
+  screen: "8.09 inside"
   battery: "6,000 mAh"
   charging: "80 W"
+bands_unpublished: [china]   # the spec page lists no band numbers
 photo: {url: "https://p4-ofp.static.pub/fes/cms/2026/03/01/9ernxl3f9r4mjvo18whx1clw2f7v01532895.png", page: "https://www.motorola.com/we/en/p/phones/razr/razr-fold/pmipmjj43mx", checked: 2026-11-12}

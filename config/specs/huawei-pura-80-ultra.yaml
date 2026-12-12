@@ -1,9 +1,11 @@
 # Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
 # Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
 # A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
+# 2026-12-13: stores sell the China version too; Huawei's China spec page (sources) lists no band numbers.
 id: huawei-pura-80-ultra
 sources:
   global: {url: https://consumer.huawei.com/en/phones/pura80-ultra/specs/, checked: 2026-11-01}
+  china: {url: https://consumer.huawei.com/cn/phones/pura80-ultra/specs/, checked: 2026-12-13, lang: Chinese}
 key:
   chip: "Kirin 9020"
   screen: 6.8
@@ -13,4 +15,5 @@ bands:
   global:
     lte: [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 66]
     nr: null
+bands_unpublished: [china]   # the spec page lists no band numbers
 photo: {url: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/250611/lh/phones/all-pura80-ultra.png", page: "https://consumer.huawei.com/cn/phones/", checked: 2026-11-11}

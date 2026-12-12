@@ -1,11 +1,15 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against Samsung's
+# China spec page (see sources below), which agrees on screen and battery and lists the China version's bands. It
+# names no chip, only the CPU speeds (4.74 + 3.6 GHz), the same as the S26 Ultra's Snapdragon 8 Elite Gen 5 for
+# Galaxy, so the China version has that chip (the Exynos 2600 is sold in other markets). It gives no charging power:
+# that is from launch coverage. Battery is the typical capacity (rated 3,885 mAh). The global source and bands are the
+# European model's (Samsung UK/Ireland business pages).
 id: samsung-galaxy-s26
 sources:
   global: {url: https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s26-cobalt-violet-256gb-sm-s942bzvgeub/, checked: 2026-11-01}
+  china: {url: https://www.samsung.com.cn/smartphones/galaxy-s26/specs/, checked: 2026-12-13, lang: Chinese}
 key:
-  chip: "Snapdragon 8 Elite Gen 5 or Exynos 2600 (by market)"
+  chip: "Snapdragon 8 Elite Gen 5 for Galaxy"
   screen: 6.3
   battery: "4,300 mAh"
   charging: "25 W"
@@ -13,4 +17,7 @@ bands:
   global:
     lte: [1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 66, 38, 39, 40, 41]
     nr: [1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 66, 38, 40, 41, 77, 78, 75]
+  china:
+    lte: [1, 2, 3, 4, 5, 7, 8, 12, 13, 18, 19, 20, 25, 26, 28, 66, 34, 38, 39, 40, 41]
+    nr: [1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 66, 38, 40, 41, 77, 78, 79]
 photo: {url: "https://images.samsung.com/is/image/samsung/p6pim/us/s2602/gallery/us-galaxy-s26-s942-sm-s942ulbexaa-550995217?$ORIGIN_PNG$", page: "https://www.samsung.com/us/smartphones/galaxy-s26/buy/galaxy-s26-256gb-unlocked-sku-sm-s942ulbexaa/", checked: 2026-11-12}

@@ -1,10 +1,16 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against
+# Honor's China spec page (see sources below), which agrees. Battery is the typical (advertised) capacity
+# (rated 8,600 mAh). Bands: honor.com/cn lists the networks (China Mobile, Telecom, Unicom, Broadnet), not band
+# numbers, so the China version has none here.
+# 2026-12-13: stores sell the Global version too; Honor's Global spec page (sources) lists no band numbers either.
 id: honor-magic-9-pro-max
+sources:
+  china: {url: https://www.honor.com/cn/phones/honor-magic9-pro-max/spec/, checked: 2026-12-13, lang: Chinese}
+  global: {url: https://www.honor.com/global/phones/honor-magic9-pro-max/spec/, checked: 2026-12-13}
 key:
   chip: "Snapdragon 8 Elite Extreme Gen 6"
   screen: 6.8
   battery: "8,800 mAh"
   charging: "100 W"
+bands_unpublished: [china, global]   # the spec page lists no band numbers
 photo: {url: "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic9-pro-max/honor-magic9-pro-max-id-green-back.png", page: "https://www.honor.com/cn/phones/", checked: 2026-11-11}

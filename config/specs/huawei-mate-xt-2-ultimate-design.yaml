@@ -1,11 +1,13 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
-# added 2026-10-21 from GSMArena's spec pages (battery is the China unit's unless noted)
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against
+# Huawei's China spec page (see sources below), which agrees. Battery is the typical (advertised) capacity
+# (rated 5,450 mAh). Huawei's China page lists no network bands, so the China version has none here.
 id: huawei-mate-xt-2-ultimate-design
+sources:
+  china: {url: https://consumer.huawei.com/cn/phones/mate-xt-2-ultimate-design/specs/, checked: 2026-12-13, lang: Chinese}
 key:
   chip: "Kirin 9050 Pro"
   screen: "10.2 unfolded"
   battery: "5,600 mAh"
   charging: "66 W"
+bands_unpublished: [china]   # the spec page lists no band numbers
 photo: {url: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/260907/laputa/phones/mate-xt-2-ultimate-design.png", page: "https://consumer.huawei.com/cn/phones/", checked: 2026-11-12}

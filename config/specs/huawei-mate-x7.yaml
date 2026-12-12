@@ -1,10 +1,12 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
-# added 2026-10-21 from GSMArena's spec pages (battery is the China unit's unless noted)
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against
+# Huawei's China spec page (see sources below), which agrees. Battery is the typical (advertised) capacity
+# (rated 5,470 mAh; 5,395 mAh on the 12 GB model). Huawei's China page lists no network bands, so the China version
+# has none here.
+# 5,600 mAh is the Collector's Edition (16 or 20 GB RAM); the standard 12 GB model has 5,525 mAh.
 id: huawei-mate-x7
 sources:
   global: {url: https://consumer.huawei.com/en/phones/mate-x7/specs/, checked: 2026-11-01}
+  china: {url: https://consumer.huawei.com/cn/phones/mate-x7/specs/, checked: 2026-12-13, lang: Chinese}
 key:
   chip: "Kirin 9030 Pro"
   screen: "8.0 inside"
@@ -14,4 +16,5 @@ bands:
   global:
     lte: [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66]
     nr: null
+bands_unpublished: [china]   # the spec page lists no band numbers
 photo: {url: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/251118/delphi/phones/mate-x7.jpg", page: "https://consumer.huawei.com/cn/phones/", checked: 2026-11-11}

@@ -1,11 +1,14 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
-# fixed 2026-10-20 (GSMArena + launch coverage)
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against
+# Huawei's China spec page (see sources below), which agrees. Battery is the typical (advertised) capacity
+# (rated 5,620 mAh). Huawei's China page lists no network bands, so the China version has none here.
+# Kirin 9030 Pro on the 16 GB RAM model, Kirin 9030 on the 12 GB one (both on the page).
 id: huawei-mate-80-pro
+sources:
+  china: {url: https://consumer.huawei.com/cn/phones/mate80-pro/specs/, checked: 2026-12-13, lang: Chinese}
 key:
   chip: "Kirin 9030 (Kirin 9030 Pro on 16 GB models)"
   screen: 6.75
   battery: "5,750 mAh"
   charging: "100 W"
+bands_unpublished: [china]   # the spec page lists no band numbers
 photo: {url: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/251118/vosa/phones/mate80-pro.png", page: "https://consumer.huawei.com/cn/phones/", checked: 2026-11-11}

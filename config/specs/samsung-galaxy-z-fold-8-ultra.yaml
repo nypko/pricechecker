@@ -1,9 +1,12 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against Samsung's
+# China spec page (see sources below), which agrees on screen and battery and lists the China version's bands. It
+# names no chip (CPU speeds only: 4.74 + 3.6 GHz), so the chip is from launch coverage. It gives no charging power:
+# that is from launch coverage. Battery is the typical capacity (rated 4,854 mAh). The global source and bands are the
+# European model's (Samsung UK/Ireland business pages).
 id: samsung-galaxy-z-fold-8-ultra
 sources:
   global: {url: https://www.samsung.com/uk/business/smartphones/galaxy-z/galaxy-z-fold8-ultra-graphite-256gb-sm-f976bzkbeeb/, checked: 2026-11-01}
+  china: {url: https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/, checked: 2026-12-13, lang: Chinese}
 key:
   chip: "Snapdragon 8 Elite Gen 5 for Galaxy"
   screen: "8.0 inside"
@@ -13,4 +16,7 @@ bands:
   global:
     lte: [1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 66, 38, 39, 40, 41]
     nr: [1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 66, 38, 40, 41, 77, 78, 75]
+  china:
+    lte: [1, 2, 3, 4, 5, 7, 8, 12, 13, 18, 19, 20, 25, 26, 28, 66, 34, 38, 39, 40, 41]
+    nr: [1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 66, 38, 40, 41, 77, 78, 79]
 photo: {url: "https://images.samsung.com/is/image/samsung/p6pim/us/f2607/gallery/us-galaxy-z-fold8-ultra-f976-600251-sm-f976udgaxaa-553838537?$ORIGIN_PNG$", page: "https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/", checked: 2026-11-12}

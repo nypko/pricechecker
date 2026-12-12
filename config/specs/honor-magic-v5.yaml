@@ -1,11 +1,16 @@
-# Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
-# Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
-# A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
-# added 2026-10-21 from GSMArena's spec pages (battery is the China unit's unless noted)
+# Key specs shown on the phone page. First entered 2026-10 from launch coverage; checked 2026-12-13 against
+# Honor's China spec page (see sources below), which agrees. Battery is the typical (advertised) capacity
+# (rated 5,690 mAh; 5,950 mAh on the 16 GB + 1 TB model). Bands: honor.com/cn lists the networks (China Mobile,
+# Telecom, Unicom, Broadnet), not band numbers, so the China version has none here.
+# 2026-12-13: stores sell the Global version too; Honor's Global spec page (sources) lists no band numbers either.
 id: honor-magic-v5
+sources:
+  china: {url: https://www.honor.com/cn/phones/honor-magic-v5/spec/, checked: 2026-12-13, lang: Chinese}
+  global: {url: https://www.honor.com/global/phones/honor-magic-v5/spec/, checked: 2026-12-13}
 key:
   chip: "Snapdragon 8 Elite"
   screen: "7.95 inside"
-  battery: "5,820 mAh"
+  battery: "5,820 mAh (6,100 mAh on 16 GB + 1 TB)"
   charging: "66 W"
+bands_unpublished: [china, global]   # the spec page lists no band numbers
 photo: {url: "https://www.honor.com/content/dam/honor/common/products/smartphone/honor-magic-v5/product/share.jpg", page: "https://www.honor.com/global/phones/honor-magic-v5/", checked: 2026-11-11}

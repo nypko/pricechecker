@@ -23,6 +23,7 @@ groups:
     cpu: "6 cores (2 performance, 4 efficiency)"
     gpu: "7-core, hardware ray tracing"
     ram: null
+    storage: null   # Apple gives the capacities (versions) only, no storage type
     versions: "256 GB, 512 GB, 1 TB, 2 TB"
   battery:
     battery: "Two batteries, capacity not stated; up to 24 h typical use"

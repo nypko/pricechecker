@@ -1,6 +1,7 @@
 # Key specs shown on the phone page. Copied from the brand's own spec page(s) (see sources below), checked 2026-10-26.
 # A field the page does not give is left out rather than guessed. Battery is the typical (advertised) capacity.
 # source: brand (the brand's own spec page)
+# 2026-12-13: RAM (type not given), storage, fingerprint and face unlock added from the same page.
 id: google-pixel-11-pro
 sources:
   global: {url: https://support.google.com/pixelphone/answer/7158570, checked: 2026-10-26}
@@ -18,6 +19,8 @@ groups:
     brightness: "2,400 nits HDR, 3,600 nits peak"
   performance:
     chip: "Google Tensor G6, Titan M3 security chip"
+    ram: null
+    storage: "Zoned UFS on the 512 GB and 1 TB models"
     versions: "12 GB + 256 GB, 16 GB + 512 GB, 16 GB + 1 TB"
   battery:
     battery: "4,850 mAh typical (4,707 mAh minimum)"
@@ -47,6 +50,8 @@ groups:
     updates: "7 years of OS and security updates"
   other:
     speakers: "Stereo, 3 microphones"
+    fingerprint: "Yes (Google doesn't say which kind)"
+    face_unlock: "Yes"
     sensors: "Barometer, gyro, compass, proximity, light"
 bands:
   global:

@@ -48,3 +48,24 @@ def test_fetch_saves_what_the_watch_will_see(tmp_path, monkeypatch):
     monkeypatch.setattr(specpages, "_get", lambda url: LONG)
     (path,) = specpages.fetch("phone-a", "global", tmp_path)
     assert path.read_text() == specpages.page_text(LONG) + "\n"
+
+
+def test_get_reads_utf8_pages_that_name_no_charset(monkeypatch):
+    """honor.com/cn sends text/html with no charset; requests would read it as Latin-1 and garble every Chinese line."""
+    import requests
+    from pricechecker import specpages
+
+    def fake(body: bytes, ctype: str):
+        r = requests.Response()
+        r.status_code, r._content, r.headers["Content-Type"] = 200, body, ctype
+        r.encoding = requests.utils.get_encoding_from_headers(r.headers)   # as requests' adapter sets it
+        return lambda url: r
+
+    page = "<html><body><p>网络制式</p></body></html>".encode()
+    monkeypatch.setattr(specpages.http, "capped_get", fake(page, "text/html"))
+    assert "网络制式" in specpages._get("https://x.test/")
+    gbk = '<html><head><meta charset="gbk"></head><body><p>网络制式</p></body></html>'.encode("gbk")
+    monkeypatch.setattr(specpages.http, "capped_get", fake(gbk, "text/html"))
+    assert "网络制式" in specpages._get("https://x.test/")
+    monkeypatch.setattr(specpages.http, "capped_get", fake("café".encode("latin-1"), "text/html; charset=ISO-8859-1"))
+    assert specpages._get("https://x.test/") == "café"   # a charset the server names still wins

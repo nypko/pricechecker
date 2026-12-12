@@ -191,6 +191,14 @@ def test_china_bullets_follow_the_brand_and_the_band_check(site_build):
     assert "<b>Warranty usually comes from the store.</b>" in means(_phone(site_build, "oneplus-16"))
 
 
+def test_a_version_whose_brand_publishes_no_bands_says_so(site_build):
+    """Huawei's China spec pages list no bands: the page says so instead of "not checked yet" (we did read the page)."""
+    h = _phone(site_build, "huawei-mate-x8")
+    assert "China version on EU networks:</b> Huawei doesn't publish its bands, so we can't check them." in h
+    assert "<b>Some 4G/5G bands may be missing:</b> Huawei doesn't publish this version's band list." in h
+    assert "bands not checked yet" not in h
+
+
 @live
 @live_budgets
 def test_phone_pages_within_budget(site_build):

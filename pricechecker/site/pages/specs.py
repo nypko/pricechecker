@@ -41,6 +41,8 @@ def _cell(v) -> dict:
 def _bands(sheet: dict, e: str) -> dict | None:
     have = (sheet.get("bands") or {}).get(e)
     chk = specs.band_check(sheet, e)
+    if specs.bands_unpublished(sheet, e):
+        return {"unpublished": True}
     if not have or chk is None:
         return None
     why = chk["why"]

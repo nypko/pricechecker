@@ -9,4 +9,5 @@ key:
   screen: "8.2 inside"
   battery: "6,200 mAh"
   charging: "66 W"
+bands_unpublished: [china]   # the China spec page lists no band numbers
 photo: {url: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/261124/skyrim/phones/mate-x8.png", page: "https://consumer.huawei.com/cn/phones/", checked: 2026-11-25}

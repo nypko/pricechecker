@@ -131,3 +131,22 @@ def test_validate_photo_block():
     bad = deepcopy(base)
     bad["photo"]["extra"] = 1
     assert len(specs.validate(bad, "xiaomi")) == 1
+
+
+def test_bands_unpublished_needs_a_read_page_and_no_band_lists():
+    """A version whose spec page we read and found no band list on is marked bands_unpublished: the page says the
+    brand doesn't publish them, not that we haven't checked. Only for a page we read, and never next to real bands."""
+    s = _sheets()["huawei-mate-x8"]
+    assert specs.validate(s) == [] and specs.bands_unpublished(s, "china") and not specs.bands_unpublished(s, "global")
+    assert specs.band_check(s, "china") is None and not specs.bands_unpublished(None, "china")
+    t = deepcopy(s)
+    del t["sources"]["china"]
+    assert any("needs a sources entry" in e for e in specs.validate(t))
+    t = deepcopy(s)
+    t["bands"] = {"china": {"lte": [1, 3], "nr": None}}
+    assert any("also has bands" in e for e in specs.validate(t))
+    t = deepcopy(s)
+    t["bands_unpublished"] = ["eu"]
+    assert any("not china/global" in e for e in specs.validate(t))
+    t["bands_unpublished"] = "china"
+    assert any("list of versions" in e for e in specs.validate(t))

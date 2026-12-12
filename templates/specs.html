@@ -49,6 +49,8 @@
   {%- for e, b in v.bands %}
     {%- if not b %}
     <p class="src"><b>{{ L[e] }} version:</b> not checked yet.</p>
+    {%- elif b.unpublished %}
+    <p class="src"><b>{{ L[e] }} version:</b> {{ p.brand }}'s spec page lists no network bands, so we can't check them.</p>
     {%- else %}
     <table class="sheet-t" style="margin-bottom:10px"><tbody>
       <tr><th scope="row">{{ L[e] }} version, EU check</th><td>

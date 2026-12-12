@@ -76,11 +76,11 @@ def _rows(p: dict, tax_cfg: dict) -> list[dict]:
 def _bands(sheet: dict, e: str) -> dict:
     c = specs.band_check(sheet, e) if sheet else None
     if c is None:
-        return {"e": e, "checked": False}
+        return {"e": e, "checked": False, "unpublished": specs.bands_unpublished(sheet, e)}
     missing = [f"LTE {b}" for b in c["lte"]] + [f"5G n{b}" for b in c["nr"]]
     why = [f"band {b} is {t}" for b, t in c["why"].items()]
     unk = c["unknown"]
-    return {"e": e, "checked": True, "missing": missing, "why": "; ".join(why),
+    return {"e": e, "checked": True, "unpublished": False, "missing": missing, "why": "; ".join(why),
             "known": "5G" if "lte" in unk else "4G" if unk else "",
             "unknown": " and ".join("4G" if k == "lte" else "5G" for k in unk) + " bands not published" if unk else ""}
 

@@ -18,4 +18,5 @@ bands:
   global:
     lte: [1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 66, 34, 38, 39, 40, 41, 42]
     nr: [1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78]
+bands_unpublished: [china]   # the China spec page lists no band numbers
 photo: {url: "https://cdn-shop.redmagic.com/active/6acdc3ecd08d378.png", page: "https://shop.redmagic.com/product/s/3330", checked: 2026-11-13}

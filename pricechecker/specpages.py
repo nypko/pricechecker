@@ -57,9 +57,17 @@ def _lines(text: str) -> list[str]:
     return [ln for ln in text.splitlines() if re.search(r"[^\d\s]", ln)]
 
 
+_META_CHARSET = re.compile(rb"""<meta[^>]+charset\s*=\s*["']?([\w-]+)""", re.I)
+
+
 def _get(url: str) -> str:
     r = http.capped_get(url)   # the scraper's session (same User-Agent), body capped at http.MAX_BYTES
     r.raise_for_status()
+    if "charset" not in r.headers.get("Content-Type", "").lower():
+        # requests reads text/* without a charset as Latin-1, which garbles UTF-8 pages (honor.com/cn): use the page's
+        # own <meta charset>, else UTF-8
+        m = _META_CHARSET.search(r.content[:4096])
+        r.encoding = m.group(1).decode("ascii") if m else "utf-8"
     return r.text
 
 

@@ -9,4 +9,5 @@ key:
   screen: 6.8
   battery: "5,700 mAh"
   charging: "100 W"
+bands_unpublished: [china]   # the China spec page lists no band numbers
 photo: {url: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/261028/phones/pura90-plus.jpg", page: "https://consumer.huawei.com/cn/phones/", checked: 2026-11-25}

@@ -41,7 +41,7 @@
 "For orders shipped, courier companies only cover physical loss or damage of goods during transit* subject to the maximum liability specified in the terms and conditions of their service. Such liability will cease once the goods is delivered to the designated destination. Wonda Mobile is not responsible for the aforementioned liability or any dispute arisen with regards to the delivery of goods. Nevertheless, we will do our utmost to assist you in any event that you need to contact the courier to resolve a matter.",
 "* If you are in receipt of a damaged or tampered parcel, you have to notify us within 12 hours of receipt. After this time, we will deem you to have received the parcel in good working condition and therefore we regret that all claims will not be proceeded thereof."
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-12-07T03:57:42+00:00"
 },
 "https://wondamobile.com/policies/shipping-policy": {
@@ -79,7 +79,7 @@
 "* If you are in receipt of a damaged or tampered parcel, you have to notify us within 48 hours of receipt.",
 "After this time, we will deem you to have received the parcel in good working condition and therefore we regret that all claims will not be proceeded thereof."
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-12-07T03:57:42+00:00"
 },
 "https://www.themobilemarvel.com/pages/shipping": {
@@ -146,7 +146,7 @@
 "We recognize the trust you place in us when ordering high‑value products. That’s why we partner only with the most reputable carriers, use industry‑best security protocols, and provide comprehensive insurance for every shipment. Our dedicated team is always available to answer your questions and provide support at every step.",
 "If you have any questions or require special handling instructions, please contact us. Your peace of mind is our highest priority."
 ],
-"checked": "2026-12-11T00:18:16+00:00"
+"checked": "2026-12-12T09:11:38+00:00"
 },
 "https://averagedadofficial.com/policies/shipping-policy": {
 "lines": [
@@ -158,7 +158,7 @@
 "While the majority of shipments receive no fees, we do our best to mitigate and remove all customs/VAT fees, this is not always possible in countries such as Greece, Hungary and Ireland. We will work with you on any fees we deem to be high, typically splitting the bill 50/50 or in some cases we cover it all!",
 "Please do not hesitate to ask questions by contacting support, we want you to get your dream phone for the best price possible!"
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-11-20T21:09:51+00:00"
 },
 "https://averagedadofficial.com/policies/refund-policy": {
@@ -170,7 +170,7 @@
 "You can arrange the return by contacting support@averagedadofficial.com",
 "USED SALES - Purchases being returned form our used section will have a 25% fee for returning unless there is a defect with the phone."
 ],
-"checked": "2026-12-11T00:18:16+00:00"
+"checked": "2026-12-12T09:11:38+00:00"
 },
 "https://tradingshenzhen.com/en/content/customs-and-duties": {
 "lines": [
@@ -209,7 +209,7 @@
 "Redeem the code at checkout while the timer is running.",
 "No thanks, I will pay the full price"
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-12-11T00:18:16+00:00"
 },
 "https://tradingshenzhen.com/en/content/payment-regulations": {
@@ -241,7 +241,7 @@
 "Redeem the code at checkout while the timer is running.",
 "No thanks, I will pay the full price"
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-12-11T00:18:16+00:00"
 },
 "https://tradingshenzhen.com/en/content/transportation-regulation": {
@@ -252,7 +252,7 @@
 "On this page we will explain the shipping methods, the shipping time and all necessary information for a smooth process of your purchase. Please note that the complete delivery time is composed of the processing time (testing and packing) and the actual shipping.",
 "--- &gt; Our INFOGRAPHY explains the shipping options in a simple way!",
 "Processing time: this extends from the moment of payment until the parcel is handed to the carrier. Since we carefully test and pack every device and replace it at the manufacturer’s site in the event of any defects, this takes 2–5 working days. Individual accessories may also prolong the processing time as this must be ordered separately. Sundays and holidays are work-free days. During this time, your order will not be processed and the processing time will be extended by 1-2 working days. If the product is stocked and already tested, it will go directly to the packaging.",
-"Shipment time: the shipping time depends on the choice of the supplier. Global Priority: 10–14 working days. Mail Parcel: approx. 2–3 weeks. EU warehouse: 2–5 working days.",
+"Shipment time: the shipping time depends on the choice of the supplier. Global Priority: 10–14 working days. Mail Parcel: approx. 2–3 weeks. EU warehouse: 2–5 working days. Hong Kong DHL Express: 5–10 working days.",
 "NOTE! A delivery to pack stations or forwarding partners from different companies, is not possible",
 "Global Priority (No Additional Costs*)",
 "Delivery Time: 10–14 working days. Standard shipping ideal for smartphones, tablets, and laptops. Import costs and customs are covered by TradingShenzhen.",
@@ -263,6 +263,9 @@
 "EU Warehouse (No Additional Costs)",
 "Delivery Time: 2–5 working days. Shipping from EU warehouses without customs or import costs.",
 "Tracking: Online at DHL",
+"Hong Kong DHL Express (No Additional Costs)",
+"Delivery Time: 5–10 working days. Express shipping directly from Hong Kong for Global HK Version smartphones. Import costs and customs are covered by TradingShenzhen.",
+"Tracking: Online at DHL Express",
 "You or a family member should be at home on the day of delivery in order to receive the goods. We do not accept any liability for the signatures of third parties!",
 "In the event that you are not at home on the first delivery, the shipping company may still try to deliver the ordered goods one or two more times.",
 "If the carrier sends the delivered goods back to the seller, since delivery to the customer was not possible, the customer bears the costs for the unsuccessful dispatch. The cost of a re-import to China can be up to 100 €. This does not apply if the customer exercises his right of revocation.",
@@ -302,8 +305,8 @@
 "Redeem the code at checkout while the timer is running.",
 "No thanks, I will pay the full price"
 ],
-"checked": "2026-12-11T00:18:16+00:00",
-"changed": "2026-12-11T00:18:16+00:00"
+"checked": "2026-12-12T09:11:38+00:00",
+"changed": "2026-12-12T09:11:38+00:00"
 },
 "https://www.giztop.com/payment/": {
 "lines": [
@@ -323,7 +326,7 @@
 "Go to Wish List",
 "You have no items in your wish list."
 ],
-"checked": "2026-12-11T00:18:16+00:00"
+"checked": "2026-12-12T09:11:38+00:00"
 },
 "https://www.giztop.com/customs-duty": {
 "lines": [
@@ -353,7 +356,7 @@
 "Go to Wish List",
 "You have no items in your wish list."
 ],
-"checked": "2026-12-11T00:18:16+00:00"
+"checked": "2026-12-12T09:11:38+00:00"
 },
 "https://www.giztop.com/giztop-shipping-options/": {
 "lines": [
@@ -396,7 +399,7 @@
 "Go to Wish List",
 "You have no items in your wish list."
 ],
-"checked": "2026-12-11T00:18:16+00:00"
+"checked": "2026-12-12T09:11:38+00:00"
 },
 "https://www.gomibo.de/kundenservice/versand": {
 "lines": [
@@ -449,7 +452,7 @@
 "Frankreich: Saint-Martin, Saint-Barth&eacute;lemy, Guadeloupe, Martinique, Franz&ouml;sisch-Guyana, R&eacute;union, Saint-Pierre und Miquelon, Mayotte, Mayotte C&eacute;dex, Wallis und Futuna, Franz&ouml;sisch-Polynesien und Neukaledonien",
 "Vereinigtes K&ouml;nigreich: Guernsey, Jersey, Isle of Man und Gibraltar"
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-11-17T21:36:37+00:00"
 },
 "https://www.gomibo.de/kundenservice/bestellen/bezahlen": {
@@ -481,7 +484,7 @@
 "Wann erhalte ich meine R&uuml;ckerstattung?",
 "Wenn Deine Bestellung storniert oder zur&uuml;ckgesendet wird, erstatten wir den Betrag innerhalb von 5 Werktagen nach Eingang der Ware. Die R&uuml;ckzahlung erfolgt &uuml;ber die urspr&uuml;nglich gew&auml;hlte Zahlungsmethode."
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-11-17T21:36:37+00:00"
 },
 "https://www.gomibo.de/kundenservice/aftersales/umtauschen-stornieren": {
@@ -562,7 +565,7 @@
 "&ndash; Unterschrift der Verbraucherin / des Verbrauchers (nur bei Mitteilung auf Papier):",
 "(*) Unzutreffendes bitte streichen oder Zutreffendes eintragen."
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-11-17T21:36:37+00:00"
 },
 "https://adukofficial.com/pages/shipping-customs": {
@@ -576,7 +579,7 @@
 "While rare, you may receive an invoice from FedEx/DHL with a VAT fee.",
 "These are not covered by the AD Tech Store as we are a UAE registered company and you are importing the phone from China."
 ],
-"checked": "2026-12-11T00:18:16+00:00"
+"checked": "2026-12-12T09:11:38+00:00"
 },
 "https://adukofficial.com/pages/returns": {
 "lines": [
@@ -588,7 +591,7 @@
 "You can arrange the return by contacting support@averagedadofficial.com",
 "USED SALES - Purchases being returned from our used section will have a 10% Administration fee for returning the phone."
 ],
-"checked": "2026-12-11T00:18:16+00:00"
+"checked": "2026-12-12T09:11:38+00:00"
 },
 "https://wondamobile.com/pages/return-and-exchange-eu": {
 "lines": [
@@ -645,7 +648,7 @@
 "*PayPal/Payment Gateway new rules: the merchant transaction fee will be not refunded if the order cancellation.",
 "Please fill out the following form to declare your withdrawal from the contract."
 ],
-"checked": "2026-12-11T00:18:16+00:00",
+"checked": "2026-12-12T09:11:38+00:00",
 "changed": "2026-12-07T03:57:42+00:00"
 }
 }

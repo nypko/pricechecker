@@ -245,19 +245,29 @@ def _home(site_build):
 @live
 def test_home_sections(site_build):
     h = _home(site_build)
-    assert "What imported flagship phones really cost, <em>delivered to your door.</em>" in h and 'class="hero intro"' in h
+    assert "Imported flagship phones, <em>priced to your door.</em>" in h and 'class="hero intro"' in h
     assert re.search(r'<input id="hq" name="q" type="search" placeholder="Search" data-wide="Which phone\? e\.g\. “x9 ultra”"', h)
-    assert re.search(r'<a class="teaser" href="drops">\s*<b>↓ \d+ price drops? this week</b>', h)
-    chips = h[h.index('id="chips"'):h.index('id="sorts"')]
-    for label in (">All<", ">Both versions<", ">China<", ">Global<", "Watched (<span"):
+    assert re.search(r'<button type="button" data-f="drop" aria-pressed="false">Dropped this week <span class="n">\d+</span></button>', h)
+    chips = h[h.index('id="chips"'):h.index('class="listhead"')]
+    for label in (">All<", ">Both versions<", ">China<", ">Global<", "Watched <span"):
         assert label in chips, label
-    assert chips.index(">Global<") < chips.index("Watched (<span") < chips.index('data-b="oppo"')
+    assert chips.index(">Global<") < chips.index("Watched <span") < chips.index('data-b="oppo"')
     assert 'data-b="oppo"' in chips and 'data-b="samsung"' in chips
-    sel = h[h.index('id="rom"'):]
+    # the spec search: five fields, each choice with the phones it covers
+    ss = h[h.index('id="specsearch"'):h.index('id="chips"')]
+    for field in ("Processor", "Memory (RAM)", "Storage", "Operating system", "Screen"):
+        assert f"<label>{field}<select" in ss, field
+    sel = ss[ss.index('id="rom"'):]
     sel = sel[:sel.index("</select>")]
-    for o in ("any storage", ">256 GB<", ">512 GB<", ">1 TB<"):
+    for o in ("Any storage", 'value="256" data-l="256 GB">256 GB (', 'value="512" data-l="512 GB">512 GB (', 'value="1024" data-l="1 TB">1 TB ('):
         assert o in sel, o
-    sorts = h[h.index('id="sorts"'):h.index('id="count"')]
+    assert re.search(r'<option value="snapdragon" data-l="Snapdragon">Snapdragon \(\d+\)</option>', ss)
+    assert re.search(r'<option value="ios" data-l="iOS">iOS \(\d+\)</option>', ss) and re.search(r'value="fold" data-l="Foldable">Foldable \(\d+\)<', ss)
+    sorts = h[h.index('id="sort"'):]
+    sorts = sorts[:sorts.index("</select>")]
+    # every phone has what the spec search filters by: all the sheets' chips and screens fall in a group
+    meta = json.loads(html.unescape(re.search(r'id="home-meta">(.*?)</script>', h, re.DOTALL).group(1)))
+    assert all(m["k"]["os"] and m["k"].get("cpu") and m["k"].get("scr") for m in meta), [m["id"] for m in meta if not m["k"].get("cpu")]
     for label in (">Newest<", ">Biggest China saving<", ">Lowest price<", ">Dropped this week<"):
         assert label in sorts, label
     # every phone is linked from the page: the first 20 as full rows, the rest as plain links home.js swaps for the
@@ -364,8 +374,9 @@ def _drops(site_build):
 def test_drops_page_lists_what_the_home_page_counts(site_build):
     h, home = _drops(site_build), _home(site_build)
     n = len(re.findall(r'<li class="drop" ', h))
-    m = re.search(r"<b>↓ (\d+) price drops? this week</b>", home)
-    assert n == (int(m.group(1)) if m else 0)
+    # the home page's "Dropped this week" chip counts the phones the drops page lists (a phone can have several drops)
+    m = re.search(r'data-f="drop" aria-pressed="false">Dropped this week <span class="n">(\d+)</span>', home)
+    assert len(set(re.findall(r'<li class="drop" data-slug="([^"]+)"', h))) == (int(m.group(1)) if m else 0)
     assert '<link rel="canonical"' in h and "feeds/drops.xml" in h and "https://t.me/DoorPriceDeals" in h
     assert h.count('data-block="store_row"') == n   # every row's current total is the store_row block
     entries = (site_build / "feeds/drops.xml").read_text().count("<entry>")
@@ -379,6 +390,45 @@ def test_price_drop_rule_is_on_the_drops_page_not_the_home_page(site_build):
     assert "cheaper by" not in _home(site_build) and rule not in text_of(_home(site_build))
 
 
+def test_home_spec_search_groups_chips_systems_and_screens():
+    from pricechecker.site.pages import home
+    assert home.cpu_families("Snapdragon 8 Elite Gen 5 or Exynos 2600 (by market)") == ["snapdragon", "exynos"]
+    assert home.cpu_families("Exynos 2600 (Europe); Snapdragon 8 Elite Gen 5 for Galaxy (China, North America)") == ["snapdragon", "exynos"]
+    assert [home.cpu_families(c) for c in ("Apple A20 Pro", "Tensor G6", "XRING O3", "Kirin 9030S", "Dimensity 9500s")] == [
+        ["apple"], ["tensor"], ["xring"], ["kirin"], ["dimensity"]]
+    assert home.cpu_families(None) == [] and home.cpu_families("Mystery M1") == []
+    # Huawei: HarmonyOS on its China versions, EMUI (built on Android) on its Global versions
+    assert home.os_of("Apple", ["global", "china"]) == ["ios"] and home.os_of("Huawei", ["china"]) == ["harmony"]
+    assert home.os_of("Huawei", ["global", "china"]) == ["harmony", "android"] and home.os_of("Huawei", ["global"]) == ["android"]
+    assert home.os_of("Honor", ["china"]) == ["android"]
+    assert [home.screen_band(x) for x in (6.3, 6.49, 6.5, 6.8, 6.82, 7, "8.0 inside", "10.2 unfolded", None, "", "big")] == [
+        "s", "s", "m", "m", "l", "l", "fold", "fold", None, None, None]
+
+
+def test_home_spec_search_options_count_the_phones():
+    """The page's spec search lists each choice with the phones it covers; a phone counts once per group it is in, and a
+    memory or storage size needs MIN_PHONES_PER_ROM phones."""
+    from pricechecker.site.pages import home
+    data, phones, env, ctx = _made_up([("wonda", "oppo-find-x9-ultra", "china", "16/512", 1000.0, True),
+                                       ("giztop", "oppo-find-x9-ultra", "global", "16/512", 1300.0, True),
+                                       ("mobilemarvel", "oneplus-16", "china", "16/512", 900.0, True),
+                                       ("wonda", "oneplus-16", "china", "12/256", 800.0, True),
+                                       ("wonda", "huawei-mate-x8", "china", "16/512", 2000.0, True)])
+    v = home.page(data, ctx, phones)
+    meta = v["meta_of"]
+    assert meta["oneplus-16"]["s"]["rams"] == [12, 16] and meta["oneplus-16"]["s"]["roms"] == [256, 512]
+    assert meta["huawei-mate-x8"]["k"] == {"os": ["harmony"], "cpu": ["kirin"], "scr": "fold"}
+    for pid in ("oppo-find-x9-ultra", "oneplus-16"):
+        assert meta[pid]["k"]["cpu"] == home.cpu_families(data.spec_sheets[pid]["key"]["chip"]) and meta[pid]["k"]["os"] == ["android"]
+    opts = v["search"]
+    counted = [m for m in v["meta"] if m["s"]]   # phones with offers here; the rest of the catalog has no rows
+    assert dict((k, n) for k, _, n in opts["ram"]) == {16: 3} and dict((k, n) for k, _, n in opts["rom"]) == {512: 3}
+    assert ("harmony", "HarmonyOS (Huawei, China versions)", sum("harmony" in m["k"]["os"] for m in v["meta"])) in opts["os"]
+    assert sum(n for _, _, n in opts["scr"]) == sum("scr" in m["k"] for m in v["meta"]) and len(counted) == 3
+    h = home.render(env, data, ctx, phones)["index.html"]
+    assert '<option value="16" data-l="16 GB">16 GB (3)</option>' in h and '<option value="12"' not in h
+
+
 def test_home_intro_says_what_doorprice_is():
     from pricechecker.site.pages import home
     data, phones, env, ctx = _made_up([("wonda", "oppo-find-x9-ultra", "china", "12/256", 1000.0, True),
@@ -386,15 +436,15 @@ def test_home_intro_says_what_doorprice_is():
                                        ("mobilemarvel", "oneplus-16", "china", "12/256", 900.0, True)])
     h = home.render(env, data, ctx, phones)["index.html"]
     t = re.sub(r" ([.,])", r"\1", text_of(h))   # text_of puts a space where an inline tag closes: "the EU ."
-    assert "What imported flagship phones really cost, delivered to your door." in t
-    assert ("DoorPrice compares 3 import stores several times a day and adds shipping, payment fees and import tax "
-            "for the EU. We don't sell phones.") in t
+    assert "Imported flagship phones, priced to your door." in t
+    assert re.search(r"3 import stores checked .+, with shipping, payment fees and import tax added for the EU\. "
+                     r"We don't sell phones, and affiliate links never change the order\. How it works", t)
     chips = re.findall(r'<a class="chip" href="stores/(\w+)">([^<]+)<b>★([\d.]+)</b>', h)
     assert [c[1].strip() for c in chips] == ["The Mobile Marvel", "Wonda Mobile", "Giztop"]
     # a labelled group: screen readers ignore an aria-label on a div without a role
     assert '<div class="storechips" role="group" aria-label="Stores compared, with their Trustpilot score">' in h
     assert f'<time datetime="{data.latest["updated"]}" data-ago>' in h
-    assert "Affiliate links never change the order" in t and 'href="about">How it works</a>' in h
+    assert 'href="about">How it works</a>' in h
     assert "China version or Global?" not in t and 'data-for' not in h.split('id="list"')[0]
 
 
@@ -1284,7 +1334,7 @@ def test_more_from_brand_rows_are_home_rows_of_their_own_meta(tmp_path, monkeypa
     assert list(meta) == [two, "oppo-find-x10-e", china]
     r2, rc = _home_row(more, two), _home_row(more, china)
     assert r2.count('<b class="num">') == 2 and "absent" not in r2 and "at Wonda Mobile" in r2 and "at Giztop" in r2
-    assert rc.count('<b class="num">') == 1 and rc.count("absent") == 1 and '<span class="p none absent">No Global version</span>' in rc
+    assert rc.count('<b class="num">') == 1 and '<span class="meta">1 store · China only</span>' in rc and "Global" not in rc
     assert re.search(rf'<img class="ph" src="\.\./static/phones/{two}-s\.webp\?v=[0-9a-f]{{10}}" width="58" height="72" alt=""', r2)
     assert "<img" not in rc and '<span class="sp">' in r2
     # data-more: the meta the server drew each row from, plus the phone's data file (the build's; none here)
@@ -1308,18 +1358,18 @@ def test_home_rows_show_photo_specs_store_and_absent_version(tmp_path, monkeypat
     data, phones, env, ctx = _made_up([("wonda", "oneplus-16", "china", "12/256", 900.0, True), ("giztop", "oneplus-16", "china", "16/512", 1000.0, True)])
     row = _home_row(home.render(env, data, ctx, phones)["index.html"], "oneplus-16")
     assert re.search(r'<img class="ph" src="static/phones/oneplus-16-s\.webp\?v=[0-9a-f]{10}" width="58" height="72" alt="" loading="lazy"', row)
-    assert "at Wonda Mobile" in row and "No Global version" in row and "2 stores compared" in row
+    assert "at Wonda Mobile" in row and '<span class="meta">2 stores · China only</span>' in row and "No Global" not in row
     assert '<span class="sp">' in row
 
 
 def test_home_drop_mark_and_teaser_on_made_up_drops():
-    """One real drop (5% / EUR 50) and one too small (2% / EUR 20): the teaser counts one, only that phone's row is marked."""
+    """One real drop (5% / EUR 50) and one too small (2% / EUR 20): the drop chip counts one, only that phone's row is marked."""
     import json
 
     from pricechecker.site.pages import home
     data, phones, env, ctx, picks = _synthetic(2, 10, 1, (5, 2), (50, 20))
     h = home.render(env, data, ctx, phones)["index.html"]
-    assert re.search(r'<a class="teaser" href="drops">\s*<b>↓ 1 price drop this week</b>', h)
+    assert '<button type="button" data-f="drop" aria-pressed="false">Dropped this week <span class="n">1</span></button>' in h
     meta = json.loads(re.search(r'id="home-meta">(.*?)</script>', h, re.DOTALL).group(1))
     assert [m["id"] for m in meta if m.get("drop")] == [picks[0][0]["id"]]
     assert _home_row(h, picks[0][0]["id"]).endswith('</a><span class="marks"><span class="mark drop">↓ this week</span></span>')
@@ -1333,7 +1383,7 @@ def test_home_in_a_week_without_drops_has_no_teaser_and_no_marks():
     out = home.render(env, data, ctx, phones)
     h = out["index.html"]
     rows = h + "".join(json.loads(t)["html"] for k, t in out.items() if "/home-rows-" in k)
-    assert 'class="teaser"' not in h and 'class="mark drop"' not in rows and "price drops this week" not in h
+    assert 'data-f="drop"' not in h and 'class="mark drop"' not in rows and "price drops this week" not in h
     d = drops.render(env, data, ctx, phones)["drops.html"]
     assert "No drops this week" in d and rows.count('data-block="home_row"') > 50
 

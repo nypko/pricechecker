@@ -162,36 +162,51 @@ h2 { font: 700 1.35rem/1.15 var(--serif); letter-spacing: -.01em; margin: 30px 0
 .sorts button { border: 0; background: none; padding: 6px 0; min-height: 36px; font: 500 .9rem var(--body); color: var(--ink-2); cursor: pointer; border-bottom: 2px solid transparent; }
 .sorts button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); font-weight: 600; }
 .count { font-size: .86rem; color: var(--ink-2); margin: 0 0 8px; }
+/* phone rows (home list, "More from {brand}"): design sample A. On a phone: photo, name, specs, then one cell per version the
+   phone is made in (one wide cell for a one-version phone), then the saving and the store count. From 720px one line per
+   phone: name | China | Global | saving and stores, the China and Global cells always in their own columns. */
 .pairs { list-style: none; margin: 0; padding: 0; background: var(--paper); border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; }
-.pairs a { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 13px 14px; border-top: 1px solid var(--rule); text-decoration: none; color: var(--ink); }
+.pairs a { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 12px 14px; border-top: 1px solid var(--rule); text-decoration: none; color: var(--ink); }
 .pairs li:first-child a { border-top: 0; }
-.pairs a:hover { background: var(--ground); }
-.pairs .nm { font: 600 1.15rem/1.2 var(--serif); }
-.pairs .nm small { font: 500 .78rem var(--body); color: var(--ink-2); margin-left: 6px; }
-.pairs .two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.pairs .p { border-radius: 10px; padding: 7px 10px; font-size: .78rem; line-height: 1.25; }
-.pairs .p b { display: block; font: 600 1.12rem var(--serif); }
-.pairs .p b small { font: 600 .7rem var(--body); color: var(--warn); margin-left: 3px; }
-.pairs .p { background: var(--paper); border: 1px solid var(--rule); font-weight: 600; font-size: .72rem; }
-.pairs .p .lab { text-transform: uppercase; letter-spacing: .04em; }   /* the version label only: "RAM/storage not listed" stays as written */
-.pairs .p.cn { color: var(--cn-ink); } .pairs .p.gl { color: var(--gl-ink); }
-.pairs .p.cn b, .pairs .p.gl b { color: var(--ink); }
-.pairs .p .at { display: block; margin-top: 2px; font: 400 .74rem/1.25 var(--body); color: var(--ink-2); }
-.pairs .p.none { background: transparent; border-style: dashed; color: var(--ink-2); }
-.pairs .p.absent { display: flex; align-items: center; font-size: .78rem; font-weight: 500; }
-.pairs .sp { font-size: .8rem; line-height: 1.3; color: var(--ink-2); margin-top: -3px; }
-/* a row with a photo: a 58 x 72 tile on the left, everything else indented beside it */
-.pairs a:has(> .ph) { position: relative; padding-left: 84px; min-height: 98px; }
-.pair:has(> a > .ph) .marks { padding-left: 84px; }
-.pairs a > .ph { position: absolute; left: 14px; top: 13px; width: 58px; height: 72px; object-fit: contain; border-radius: 8px; }
+.pairs a:hover { background: color-mix(in srgb, var(--ground) 70%, var(--paper)); }
+.pairs a:focus-visible { outline-offset: -2px; border-radius: 0; }
+.pairs .nm { font: 600 1.04rem/1.2 var(--serif); letter-spacing: -.005em; }
+.pairs .nm small { font: 500 .74rem var(--body); color: var(--ink-2); margin-left: 6px; letter-spacing: 0; white-space: nowrap; }
+.pairs .sp { font-size: .78rem; line-height: 1.3; color: var(--ink-2); }
+.pairs .aka { font-size: .78rem; line-height: 1.3; color: var(--ink-2); } .pairs .aka b { color: var(--ink); font-weight: 600; }
+.pairs .two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+.pairs .two.one { grid-template-columns: minmax(0, 1fr); }
+.pairs .p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; min-width: 0; padding: 7px 10px; border-radius: 10px; font-size: .76rem; line-height: 1.35; color: var(--ink-2); }
+.pairs .p.cn { background: var(--cn-soft); } .pairs .p.gl { background: var(--gl-soft); }
+.pairs .p .lab { font: 700 .68rem var(--body); letter-spacing: .07em; text-transform: uppercase; }   /* the version label only: "RAM/storage not listed" stays as written */
+.pairs .p.cn .lab { color: var(--cn-ink); } .pairs .p.gl .lab { color: var(--gl-ink); }
+.pairs .p b { font: 700 1.08rem/1.2 var(--serif); color: var(--ink); letter-spacing: -.01em; }
+.pairs .p small { font: 600 .72rem var(--body); color: var(--warn); }
+.pairs .p .mem::after { content: " ·"; }
+.pairs .p.none { background: color-mix(in srgb, var(--ground) 60%, var(--paper)); }
+.pairs .p.none b { color: var(--ink-2); font-weight: 500; }
+.pairs .ft { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 6px; }
+.pairs .gap { font: 700 .76rem/1.3 var(--body); color: var(--good); background: var(--good-soft); padding: 3px 9px; border-radius: 999px; }
+.pairs .meta { font-size: .78rem; color: var(--ink-2); }
+/* the photo sits in the left gutter; without :has() there is no gutter, so no photo */
+.pairs a:has(> .ph) { position: relative; padding-left: 74px; min-height: 84px; }
+.pair:has(> a > .ph) .marks { padding-left: 74px; }
+.pairs a > .ph { position: absolute; left: 14px; top: 13px; width: 46px; height: 58px; object-fit: contain; border-radius: 6px; }
 :root[data-theme="dark"] .pairs .ph { background: #fff; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pairs .ph { background: #fff; } }
-/* without :has() nothing makes room for the tile, which would sit on the text: no photo there */
 @supports not selector(:has(*)) { .pairs .ph { display: none; } }
-.pairs .p.none b { font: 500 .8rem var(--body); color: var(--ink-2); margin-top: 3px; }
-.pairs .gap { font-size: .84rem; font-weight: 600; color: var(--good); }
-.pairs .gap .drop { color: var(--good); background: var(--good-soft); border-radius: 999px; padding: 1px 8px; margin-left: 6px; font-size: .76rem; }
-.pairs .meta { font-size: .8rem; color: var(--ink-2); }
+@media (min-width: 720px) {
+  .pairs a { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 9.5rem); column-gap: 14px; row-gap: 1px; align-items: center; padding-top: 13px; padding-bottom: 13px; }
+  .pairs a:has(> .ph) { padding-left: 76px; min-height: 0; }
+  .pairs a > .ph { top: 50%; transform: translateY(-50%); }
+  .pairs .nm, .pairs .sp, .pairs .aka { grid-column: 1; }
+  .pairs .two, .pairs .two.one { display: contents; }
+  .pairs .p { grid-row: 1 / span 3; align-self: center; }
+  .pairs .p.cn { grid-column: 2; } .pairs .p.gl { grid-column: 3; }
+  .pairs .ft { grid-column: 4; grid-row: 1 / span 3; flex-direction: column; align-items: flex-end; text-align: right; margin: 0; }
+  .pairs .gap { border-radius: 10px; }
+  .pair:has(> a > .ph) .marks { padding-left: 76px; }
+}
 .showall { width: 100%; min-height: 48px; margin-top: 10px; border-radius: 14px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); font: 600 .95rem var(--body); cursor: pointer; }
 .terms { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); list-style: none; margin: 0; padding: 0; }
 .terms li { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 12px 14px; font-size: .86rem; }
@@ -337,13 +352,7 @@ details.ledger .scroll { overflow-x: auto; border-top: 1px solid var(--rule); }
 .toggle { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; min-height: 40px; }
 .toggle input { width: 18px; height: 18px; accent-color: var(--ink); }
 
-/* home rows: one-version phones get one wide price, not an empty box */
-.pairs .two.one { grid-template-columns: 1fr; }
 .pairs .range { font-size: .8rem; color: var(--ink-2); }
-.teaser { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 12px; background: var(--paper); border: 1px solid var(--rule); border-radius: 16px; padding: 14px 16px; margin: 4px 0 16px; text-decoration: none; color: var(--ink); }
-.teaser b { font: 700 1.05rem var(--serif); }
-.teaser span { font-size: .86rem; color: var(--ink-2); grid-column: 1; }
-.teaser em { font-style: normal; font-weight: 700; grid-row: 1 / span 2; grid-column: 2; }
 
 /* specs: key four on the phone page, a band check per version, and the full sheet on its own page */
 .keyspecs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 0; }
@@ -537,10 +546,6 @@ details.explain summary { cursor: pointer; min-height: 48px; display: flex; alig
 html:not(.no-js) .pairs[data-cap] li:nth-child(n+21) { display: none; }   /* until home.js has run: the first rows only */
 .pairs .lite a { font: 600 1.05rem/1.2 var(--serif); }   /* past the first rows, a plain link until home.js swaps in the full row */
 .home .for { margin: 2px 0 6px; }
-.home .opts { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; margin-bottom: 6px; }
-.home .opts .sorts { margin: 0; }
-.rom { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; color: var(--ink-2); }
-.rom select { min-height: 40px; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); color: var(--ink); font: 500 .9rem var(--body); padding: 0 12px; }
 .no-results { background: var(--paper); border: 1px solid var(--rule); border-radius: 16px; padding: 16px; margin-bottom: 10px; }
 .no-results p { margin: 0 0 10px; }
 .no-results button { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); font: 600 .92rem var(--body); cursor: pointer; }
@@ -554,12 +559,48 @@ html:not(.no-js) .pairs[data-cap] li:nth-child(n+21) { display: none; }   /* unt
 .terms .recheck { color: var(--warn); font-style: normal; font-weight: 600; }
 .terms .good { color: var(--good); }
 .terms-fine { font-size: .84rem; color: var(--ink-2); margin: 12px 0 0; }
-.home .sorts { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-.home .sorts button, .home .sorts span { flex: none; white-space: nowrap; }
-.pair .marks { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 14px 12px; margin-top: -4px; }
+.pair .marks { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 14px 12px; margin-top: -6px; }
 .mark { font: 600 .72rem var(--body); border-radius: 999px; padding: 2px 9px; background: var(--ground); color: var(--ink-2); border: 1px solid var(--rule); }
 .mark.drop { background: var(--good-soft); color: var(--good); border-color: transparent; }
 .mark.watch { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* home top, spec search, filters and sort (templates/index.html, design sample A) */
+.home .hero { padding: 20px 0 2px; }
+.home .hero h1 { font-size: clamp(1.65rem, 6vw, 2.35rem); line-height: 1.06; margin-bottom: 8px; }
+.home .intro .lede { margin: 0 0 10px; font-size: .92rem; line-height: 1.45; max-width: 62ch; }
+.home .intro .lede a { color: var(--ink); font-weight: 600; }
+.specsearch { margin: 12px 0 10px; background: var(--paper); border: 1px solid var(--rule); border-radius: 16px; }
+.specsearch summary { display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 16px; cursor: pointer; list-style: none; font: 700 .95rem var(--body); border-radius: 16px; }
+.specsearch summary::-webkit-details-marker { display: none; }
+.specsearch summary::after { content: ""; flex: none; width: 12px; height: 8px; margin-left: auto; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23545d6c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center; transition: transform .2s cubic-bezier(.2, .8, .2, 1); }
+.specsearch[open] summary::after { transform: rotate(180deg); }
+.specsearch .ss-t { flex: none; }
+.specsearch .ss-on { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 600 .82rem var(--body); color: var(--gl-ink); background: var(--gl-soft); padding: 3px 10px; border-radius: 999px; }
+.ss-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 2px 16px 0; }
+.ss-fields label { display: grid; gap: 4px; min-width: 0; font: 600 .74rem var(--body); color: var(--ink-2); letter-spacing: .02em; }
+.ss-fields label:last-child { grid-column: 1 / -1; }
+.ss-fields select, .sortby select { appearance: none; -webkit-appearance: none; width: 100%; min-height: 44px; padding: 0 32px 0 12px; border: 1px solid var(--rule); border-radius: 12px;
+  background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23545d6c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center; color: var(--ink); font: 500 1rem var(--body); text-overflow: ellipsis; cursor: pointer; }
+.ss-fields select:hover, .sortby select:hover { border-color: var(--ink-2); }
+.ss-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; margin: 0; padding: 10px 16px 14px; font-size: .78rem; color: var(--ink-2); }
+.ss-foot button { border: 0; background: none; padding: 6px 0; min-height: 36px; font: 600 .86rem var(--body); color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.home .chips { margin-bottom: 6px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+.chips button .n { margin-left: 3px; font-variant-numeric: tabular-nums; opacity: .7; }
+.listhead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 8px; }
+.listhead .count { margin: 0; flex: 1 1 0; min-width: 0; line-height: 1.35; }
+.sortby { flex: none; }
+.sortby { display: inline-flex; align-items: center; gap: 8px; font-size: .86rem; color: var(--ink-2); }
+.sortby select { width: auto; min-height: 40px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+@media (max-width: 639px) {
+  .sortby select { font-size: 1rem; max-width: 11.5rem; }   /* 16px: iOS zooms on focus below it */
+  .sortby .sortw { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }   /* still the select's name for screen readers */
+}
+@media (min-width: 720px) {
+  .ss-fields { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .ss-fields label:last-child { grid-column: auto; }
+  .ss-fields select { font-size: .92rem; }
+}
+@media (prefers-reduced-motion: reduce) { .specsearch summary::after { transition: none; } }
 
 /* ---- Drops page (spec §5.4) ---- */
 .dpage .lead, .dpage .tgline { margin: 0 0 10px; color: var(--ink-2); font-size: .92rem; max-width: 62ch; }

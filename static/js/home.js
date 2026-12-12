@@ -1,24 +1,28 @@
 // The home page (spec §5.1, templates/index.html). The server renders every phone's row for the default settings and
-// embeds a summary per phone (versions with a price, lowest total, China saving, storage sizes); this module filters,
-// sorts and searches those, and re-renders the rows with blocks.js from the region's home files when the visitor's
-// settings differ from the defaults or a storage size is picked. No markup of its own beyond blocks.js output.
+// embeds a summary per phone (versions with a price, lowest total, China saving, memory and storage sizes) and what the
+// spec search needs (k: processor families, operating systems, screen band); this module filters, sorts and searches
+// those, and re-renders the rows with blocks.js from the region's home files when the visitor's settings differ from the
+// defaults or a memory or storage size is picked. No markup of its own beyond blocks.js output.
 // The pure helpers are exported for tests/js/home_cases.mjs; everything touching the page is guarded.
 import { rows as viewRows, bestOf, gap } from "./view.js";
 import * as B from "./blocks.js";
 import { load, isDefault, watched } from "./settings.js";
 
 const FIRST = 20;
-const romOf = (st) => { const m = /^\d+\/(\d+)$/.exec(st || ""); return m ? +m[1] : null; };
+const memOf = (st) => { const m = /^(\d+)\/(\d+)$/.exec(st || ""); return m ? [+m[1], +m[2]] : null; };
+const romOf = (st) => (memOf(st) || [])[1] || null, ramOf = (st) => (memOf(st) || [])[0] || null;
 const round2 = (v) => Math.round(v * 100) / 100;
 
-/** Rows sold with the storage size `rom` (GB; 0 or "" for any). */
-export const narrow = (rows, rom) => (rom ? rows.filter((r) => romOf(r.storage) === +rom) : rows);
+/** Rows sold with the storage size `rom` and the memory `ram` (GB; 0 or "" for any). */
+export const narrow = (rows, rom, ram = 0) => (rom || ram
+  ? rows.filter((r) => (!rom || romOf(r.storage) === +rom) && (!ram || ramOf(r.storage) === +ram)) : rows);
 
-/** What the chips, sorts and storage list need from a phone's rows (pricechecker/site/pages/home.py summary(): the same
- *  keys, only those that apply): china / global = 1 when that version has a current price, cheap = lowest current total,
- *  gap = the settled China saving, roms = every storage size the phone is sold with (not narrowed). */
-export function summarize(rows, rom = 0) {
-  const n = narrow(rows, rom), out = {};
+/** What the chips, sorts and the memory and storage lists need from a phone's rows (pricechecker/site/pages/home.py
+ *  summary(): the same keys, only those that apply): china / global = 1 when that version has a current price, cheap =
+ *  lowest current total, gap = the settled China saving, roms / rams = every storage and memory size the phone is sold
+ *  with (not narrowed); none = 1 when a size was asked for and the phone isn't sold in it (say 16 GB with 256 GB). */
+export function summarize(rows, rom = 0, ram = 0) {
+  const n = narrow(rows, rom, ram), out = {};
   if (bestOf(n, "china")) out.china = 1;
   if (bestOf(n, "global")) out.global = 1;
   const ok = n.filter((r) => r.state === "ok");
@@ -27,6 +31,9 @@ export function summarize(rows, rom = 0) {
   if (g) out.gap = round2(g.diff);
   const roms = [...new Set(rows.map((r) => romOf(r.storage)).filter(Boolean))].sort((a, b) => a - b);
   if (roms.length) out.roms = roms;
+  const rams = [...new Set(rows.map((r) => ramOf(r.storage)).filter(Boolean))].sort((a, b) => a - b);
+  if (rams.length) out.rams = rams;
+  if ((rom || ram) && !n.length) out.none = 1;
   return out;
 }
 
@@ -49,19 +56,39 @@ export function matches(p, q) {
   return w.every((x, i) => hay.some((t) => t === x || (i === w.length - 1 && x.length >= 3 && t.startsWith(x))));
 }
 
-/** The ids that stay on the list, in the order given. phones: {id, name, brand, announced, s: summary}.
- *  chip: all | both | china | global | watched; brand: lower case or ""; storage: GB or ""; watched: Set of ids. */
-export function filterRows(phones, { chip = "all", brand = "", storage = "", q = "", watched: w = new Set() } = {}) {
+/** The spec search's fields: does phone p have value v? (k: the server's specs_of; s: the summary) */
+const SPEC = {
+  cpu: (p, v) => ((p.k || {}).cpu || []).includes(v),
+  ram: (p, v) => ((p.s || {}).rams || []).includes(+v),
+  storage: (p, v) => ((p.s || {}).roms || []).includes(+v),
+  os: (p, v) => ((p.k || {}).os || []).includes(v),
+  scr: (p, v) => (p.k || {}).scr === v,
+};
+
+/** The ids that stay on the list, in the order given. phones: {id, name, brand, announced, drop?, s: summary, k: specs}.
+ *  chip: all | both | china | global | drop | watched; brand: lower case or ""; storage, ram: GB or ""; cpu, os, scr:
+ *  a spec search value or ""; watched: Set of ids. */
+export function filterRows(phones, { chip = "all", brand = "", q = "", watched: w = new Set(), ...spec } = {}) {
+  const on = Object.entries(spec).filter(([k, v]) => v && SPEC[k]);
   return phones.filter((p) => {
     const s = p.s || {};
     if (brand && String(p.brand).toLowerCase() !== brand) return false;
     if (chip === "both" && !(s.china && s.global)) return false;
     if (chip === "china" && !s.china) return false;
     if (chip === "global" && !s.global) return false;
+    if (chip === "drop" && !p.drop) return false;
     if (chip === "watched" && !w.has(p.id)) return false;
-    if (storage && !(s.roms || []).includes(+storage)) return false;
+    if (s.none) return false;
+    if (!on.every(([k, v]) => SPEC[k](p, v))) return false;
     return matches(p, q);
   }).map((p) => p.id);
+}
+
+/** How many phones each choice of one spec field would leave, the other filters as they are: {value: phones}. Counted on
+ *  the sizes each phone is sold with, so a memory and a storage size that don't come together still count. */
+export function specCounts(phones, opts, field, values) {
+  const loose = phones.map((p) => (p.s && p.s.none ? { ...p, s: { ...p.s, none: 0 } } : p));
+  return Object.fromEntries(values.map((v) => [v, filterRows(loose, { ...opts, [field]: v }).length]));
 }
 
 /** All ids in the sort's order. new: announced, newest first; save: the biggest settled China saving first, phones
@@ -113,7 +140,10 @@ function wire(root) {
     tpl.content.querySelectorAll("li[data-id]").forEach((li) => dflt.set(li.dataset.id, li));
   }).catch((e) => { restP = null; throw e; }));
   const lite = (ids) => els === dflt && ids.some((id) => dflt.get(id)?.classList.contains("lite"));
-  const S = { chip: "all", brand: "", sort: "new", rom: "", q: "", all: false };
+  const S = { chip: "all", brand: "", sort: "new", rom: "", ram: "", cpu: "", os: "", scr: "", q: "", all: false };
+  const ss = $("specsearch"), fields = [...ss.querySelectorAll("select[data-k]")];
+  const opts = () => ({ chip: S.chip, brand: S.brand, storage: S.rom, ram: S.ram, cpu: S.cpu, os: S.os, scr: S.scr, q: S.q, watched: watched() });
+  const FIELD = { rom: "storage" };   // the select's data-k -> its filterRows option
 
   // ---- the region's home parts (all of them, in parallel) and the tax file; a failed load is forgotten so the next try fetches again ----
   const docs = new Map();
@@ -135,12 +165,32 @@ function wire(root) {
     root.querySelectorAll("#chips button").forEach((b) => {
       b.setAttribute("aria-pressed", String(b.dataset.b ? S.brand === b.dataset.b : S.chip === b.dataset.f && (b.dataset.f !== "all" || !S.brand)));
     });
-    root.querySelectorAll("#sorts button").forEach((b) => b.setAttribute("aria-pressed", String(S.sort === b.dataset.s)));
+    $("sort").value = S.sort;
+  }
+  // each choice says how many phones it would leave; one that would leave none can't be picked (unless it is picked)
+  function paintSpecs() {
+    const chosen = [];
+    for (const sel of fields) {
+      const k = sel.dataset.k, f = FIELD[k] || k, o = opts();
+      const vals = [...sel.options].filter((x) => x.value).map((x) => x.value);
+      const n = specCounts(phones, o, f, vals);
+      for (const x of sel.options) {
+        if (!x.value) continue;
+        x.textContent = `${x.dataset.l} (${n[x.value]})`;
+        x.disabled = !n[x.value] && sel.value !== x.value;
+      }
+      if (sel.value) chosen.push(sel.selectedOptions[0].dataset.l + (k === "ram" ? " RAM" : ""));
+    }
+    const on = $("ss-on");
+    on.hidden = !chosen.length;
+    on.textContent = chosen.join(", ");
+    $("ss-clear").hidden = !chosen.length;
   }
   function render() {
     paintChips();
+    paintSpecs();
     const order = sortRows(phones, S.sort);
-    const keep = new Set(filterRows(phones, { chip: S.chip, brand: S.brand, storage: S.rom, q: S.q, watched: watched() }));
+    const keep = new Set(filterRows(phones, opts()));
     const ids = order.filter((id) => keep.has(id));
     const vis = S.all || S.q ? ids : ids.slice(0, FIRST);
     // a plain-link row asked for (Show all, a search, a sort): draw again once the full rows are in; offline, the
@@ -173,24 +223,27 @@ function wire(root) {
   // ---- settings or storage changed: the default rows and summaries, or re-priced from the region's files ----
   function apply() {
     const s = load(), token = ++seq;
-    if (isDefault(s) && !S.rom) {
+    if (isDefault(s) && !S.rom && !S.ram) {
       els = dflt; phones.forEach((p) => { p.s = stock.get(p.id); }); note = ""; render();
       return Promise.resolve();
     }
     return loadRegion(s.region).then(({ offers, tax }) => {
       if (token !== seq) return;   // a newer change came in while the files loaded
-      const by = groupRows(offers, tax, s), rom = S.rom;
-      const view = phones.map((p) => ({ ...p, rows: narrow(by.get(p.id) || [], rom) }));
+      const by = groupRows(offers, tax, s), rom = S.rom, ram = S.ram;
+      const view = phones.map((p) => ({ ...p, rows: narrow(by.get(p.id) || [], rom, ram) }));
       els = new Map();
       const tpl = document.createElement("template");
       tpl.innerHTML = listHtml(view, s, "", watched());
       tpl.content.querySelectorAll("li[data-id]").forEach((li) => els.set(li.dataset.id, li));
-      phones.forEach((p) => { p.s = summarize(by.get(p.id) || [], rom); });
+      phones.forEach((p) => { p.s = summarize(by.get(p.id) || [], rom, ram); });
       note = ""; render();
     }, () => {
       if (token !== seq) return;
       // offline or a missing file: the prices on screen stay; say so only when the visitor asked for something new
-      if (S.rom) { S.rom = ""; $("rom").value = ""; note = "Couldn't load prices for that storage size. Try again."; render(); }
+      if (S.rom || S.ram) {
+        S.rom = S.ram = ""; $("rom").value = $("ram").value = "";
+        note = "Couldn't load prices for that memory or storage size. Try again."; render();
+      }
     }).catch((e) => console.error(e));   // a bug while painting: say so in the console
   }
 
@@ -204,19 +257,32 @@ function wire(root) {
   $("nr-clear").addEventListener("click", (e) => {
     if (e.currentTarget.dataset.clear === "search") { q.value = ""; setQ(""); q.focus(); return; }
     S.chip = "all"; S.brand = ""; S.all = false;
-    if (S.rom) { S.rom = ""; $("rom").value = ""; apply(); } else render();
+    clearSpecs();
   });
+  // the spec search: memory and storage re-price the rows (apply), the other fields only filter
+  function clearSpecs() {
+    const sized = S.rom || S.ram;
+    for (const sel of fields) { sel.value = ""; S[sel.id] = ""; }
+    if (sized) apply(); else render();
+  }
+  for (const sel of fields) {
+    sel.addEventListener("change", () => { S[sel.id] = sel.value; if (sel.id === "rom" || sel.id === "ram") apply(); else render(); });
+  }
+  $("ss-clear").addEventListener("click", clearSpecs);
+  $("sort").addEventListener("change", (e) => { S.sort = e.target.value; render(); });
+  // folded to one line on a phone, open on a wide screen
+  if (window.matchMedia && matchMedia("(min-width: 720px)").matches) ss.open = true;
   root.addEventListener("click", (ev) => {
-    const t = ev.target, chip = t.closest("#chips button"), sort = t.closest("#sorts button");
+    const t = ev.target, chip = t.closest("#chips button");
     if (chip) {
       if (chip.dataset.b) S.brand = S.brand === chip.dataset.b ? "" : chip.dataset.b;
       else { S.chip = chip.dataset.f; if (S.chip === "all") S.brand = ""; }
       render();
-    } else if (sort) { S.sort = sort.dataset.s; render(); }
-    else if (t.closest("#showall")) { S.all = true; render(); }
+    } else if (t.closest("#showall")) { S.all = true; render(); }
   });
-  $("rom").addEventListener("change", (e) => { S.rom = e.target.value; apply(); });
-  $("rom").addEventListener("focus", () => { loadRegion(load().region).catch(() => {}); }, { once: true });   // warm up before the choice is made
+  for (const id of ["rom", "ram"]) {   // warm up before the choice is made
+    $(id).addEventListener("focus", () => { loadRegion(load().region).catch(() => {}); }, { once: true });
+  }
 
   window.addEventListener("dp:settings", () => apply());
   window.addEventListener("storage", (e) => {

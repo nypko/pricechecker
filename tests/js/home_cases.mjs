@@ -2,7 +2,7 @@
 // node home_cases.mjs --summaries <home files, comma separated> <tax file>: prints {id: summary} for EU/card/EUR (parity check).
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { filterRows, sortRows, summarize, groupRows, narrow, matches, listHtml, emptyState } from "../../static/js/home.js";
+import { filterRows, sortRows, summarize, groupRows, narrow, matches, listHtml, emptyState, specCounts } from "../../static/js/home.js";
 import { DEFAULT } from "../../static/js/view.js";
 
 if (process.argv[2] === "--summaries") {
@@ -91,16 +91,16 @@ assert.deepEqual(order("drop", withDrops), ["galaxy-s27", "pixel-11", "oppo-find
 const us = { region: "US", area: "", pay: "card", cur: "usd" };
 const pix = groupRows([offer("pixel-11", "global", "12/256", 800, { ship: { EU: zero, US: false }, store_label: "Gomibo" })], TAX, us).get("pixel-11");
 const html = listHtml([{ ...meta[3], rows: pix }], us, "");
-assert.match(html, /<span class="p none"><span class="lab">Global<\/span><b>–<\/b><\/span>/);
-assert.match(html, /<span class="p none"><span class="lab">China<\/span><b>–<\/b><\/span>/);
+assert.match(html, /<span class="p none gl"><span class="lab">Global<\/span><b>–<\/b><\/span>/);
+assert.match(html, /<span class="p none cn"><span class="lab">China<\/span><b>–<\/b><\/span>/);
 const eu = listHtml([{ ...meta[3], rows: by.get("pixel-11") }], s, "");
 assert.match(eu, /<span class="p gl"><span class="lab">Global<\/span><b class="num">€/);
-assert.match(eu, /<span class="p none"><span class="lab">China<\/span><b>–<\/b>/);
+assert.match(eu, /<span class="p none cn"><span class="lab">China<\/span><b>–<\/b>/);
 // the Asia label for brands that use it
 assert.match(listHtml([{ ...meta[0], l: "Asia", rows: by.get("oppo-find-x9-ultra") }], s, ""), /<span class="p cn"><span class="lab">Asia<\/span>/);
 assert.match(listHtml([{ ...meta[0], rows: [] }], s, "../"), /href="\.\.\/phones\/oppo-find-x9-ultra"/);
 // no price at all: both cells read "–" (the row stays; the server writes the same)
-assert.match(listHtml([{ ...meta[5], rows: [] }], s, ""), /<span class="p none"><span class="lab">China<\/span><b>–<\/b><\/span><span class="p none"><span class="lab">Global<\/span><b>–<\/b><\/span>/);
+assert.match(listHtml([{ ...meta[5], rows: [] }], s, ""), /<span class="p none cn"><span class="lab">China<\/span><b>–<\/b><\/span><span class="p none gl"><span class="lab">Global<\/span><b>–<\/b><\/span>/);
 
 // marks, inside the row's li after its link: "↓ this week" from the phone's drop (kept when rows are rebuilt), "Watched" for watched ids
 const mk = (id, drop) => listHtml([{ ...meta.find((m) => m.id === id), drop, rows: by.get(id) || [] }], s, "", new Set(["pixel-11"]));
@@ -115,4 +115,49 @@ assert.equal((dropped.match(/<li /g) || []).length, 1, "one li per phone, no wra
 assert.deepEqual(emptyState(""), { text: "No phones match these filters.", button: "Clear filters", clear: "filters" });
 assert.deepEqual(emptyState("   "), { text: "No phones match these filters.", button: "Clear filters", clear: "filters" });
 assert.deepEqual(emptyState(" x99 "), { text: "No phones match “x99”. Try fewer words.", button: "Clear search", clear: "search" });
+// memory: like storage, only phones sold with it stay, and the prices become each phone's cheapest at that size
+assert.deepEqual(ids({ ram: "16" }), ["oppo-find-x9-ultra"]);
+assert.deepEqual(summarize(by.get("galaxy-s27")).rams, [12]);
+assert.deepEqual([...new Set(narrow(by.get("oppo-find-x9-ultra"), 0, 16).map((r) => r.storage))], ["16/512", "16/1024"]);
+assert.deepEqual([...new Set(narrow(by.get("oppo-find-x9-ultra"), 1024, 16).map((r) => r.storage))], ["16/1024"]);
+assert.equal(narrow(by.get("oppo-find-x9-ultra"), 256, 16).length, 0);
+// a memory and a storage size that the phone isn't sold in together: none = 1, and the phone leaves the list
+assert.equal(summarize(by.get("oppo-find-x9-ultra"), 256, 16).none, 1);
+assert.equal(summarize(by.get("oppo-find-x9-ultra"), 512, 16).none, undefined);
+assert.equal(summarize(by.get("oppo-find-x9-ultra")).none, undefined, "no size asked for: never none");
+const sized = phones.map((p) => ({ ...p, s: summarize(by.get(p.id) || [], 256, 12) }));
+assert.deepEqual(filterRows(sized, { storage: "256", ram: "12" }), ["oppo-find-x9-pro", "oppo-find-x90-ultra", "pixel-11"]);
+
+// processor, operating system and screen: from the server's k (pages/home.py specs_of); a phone with two chip families is in both
+const K = { "oppo-find-x9-ultra": { cpu: ["snapdragon"], os: ["android"], scr: "l" }, "oppo-find-x9-pro": { cpu: ["dimensity"], os: ["android"], scr: "m" },
+  "oppo-find-x90-ultra": { cpu: ["snapdragon"], os: ["android"], scr: "fold" }, "pixel-11": { cpu: ["tensor"], os: ["android"], scr: "s" },
+  "galaxy-s27": { cpu: ["snapdragon", "exynos"], os: ["android"], scr: "l" }, "no-date": { os: ["android"] } };
+const speced = phones.map((p) => ({ ...p, k: K[p.id], drop: p.id === "pixel-11" ? 40 : 0 }));
+const pick = (o) => filterRows(speced, o);
+assert.deepEqual(pick({ cpu: "snapdragon" }), ["oppo-find-x9-ultra", "oppo-find-x90-ultra", "galaxy-s27"]);
+assert.deepEqual(pick({ cpu: "exynos" }), ["galaxy-s27"]);
+assert.deepEqual(pick({ cpu: "snapdragon", scr: "l" }), ["oppo-find-x9-ultra", "galaxy-s27"]);
+assert.deepEqual(pick({ cpu: "snapdragon", scr: "l", chip: "china" }), ["oppo-find-x9-ultra", "galaxy-s27"]);
+assert.deepEqual(pick({ cpu: "snapdragon", scr: "l", storage: "1024" }), ["oppo-find-x9-ultra"]);
+assert.deepEqual(pick({ os: "ios" }), []);
+assert.deepEqual(pick({ scr: "fold" }), ["oppo-find-x90-ultra"]);
+assert.deepEqual(pick({ cpu: "kirin" }), [], "a phone without a known chip matches no processor");
+assert.deepEqual(pick({ chip: "drop" }), ["pixel-11"], "the drop chip: phones with a drop this week");
+assert.deepEqual(pick({ cpu: "", os: "", scr: "", ram: "", storage: "" }).length, 6, "empty fields filter nothing");
+// counts: what each choice would leave, the other filters as they are
+assert.deepEqual(specCounts(speced, {}, "cpu", ["snapdragon", "dimensity", "tensor", "exynos"]), { snapdragon: 3, dimensity: 1, tensor: 1, exynos: 1 });
+assert.deepEqual(specCounts(speced, { scr: "l" }, "cpu", ["snapdragon", "tensor"]), { snapdragon: 2, tensor: 0 });
+assert.deepEqual(specCounts(speced, { chip: "global", cpu: "snapdragon" }, "scr", ["s", "m", "l", "fold"]), { s: 0, m: 0, l: 2, fold: 1 });
+assert.deepEqual(specCounts(sized.map((p) => ({ ...p, k: K[p.id] })), { storage: "256", ram: "12" }, "ram", ["12", "16"]), { 12: 3, 16: 0 },
+  "a size the list is narrowed to doesn't hide the phones another size would bring");
+
+// "sold as": the other name shows on the row, under its version's label
+assert.match(listHtml([{ ...meta[0], sa: { global: "Oppo Find X9 Ultra Global" }, rows: by.get("oppo-find-x9-ultra") }], s, ""),
+  /<span class="aka">Global version sold as <b>Oppo Find X9 Ultra Global<\/b><\/span>/);
+// a one-version phone: one wide cell, and the meta line says which version
+const solo = listHtml([{ ...meta[1], eds: ["china"], rows: by.get("oppo-find-x9-pro") }], s, "");
+assert.match(solo, /<span class="two one"><span class="p cn">/);
+assert.match(solo, /<span class="meta">1 store · China only<\/span>/);
+assert.doesNotMatch(solo, /Global/);
+assert.match(listHtml([{ ...meta[5], rows: [] }], s, ""), /<span class="meta">No current price<\/span>/);
 console.log("home cases: ok");

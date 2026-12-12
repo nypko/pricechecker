@@ -254,23 +254,26 @@ export function buyBar(row, s, labels) {
     `<a class="bb-go" href="${esc(row.link)}" ${LINK} aria-label="View deal at ${esc(row.store)}">View deal<span aria-hidden="true"> ↗</span></a></div>`;
 }
 
-// one version's cell in a home row; the version label has a span of its own, the only text set in capitals
-const cell = (b, e, s, labels, has = true) => (!has
-  ? `<span class="p none absent">No ${esc(labels[e])} version</span>`
-  : b
-  ? `<span class="p ${edCls(e)}"><span class="lab">${esc(labels[e])}</span><b class="num">${b.approx ? "≈" : ""}${money(b.total, s.cur)}${b.tail ? `<small>${esc(b.tail)}</small>` : ""}</b>${memLabel(b.storage)}<span class="at">at ${esc(b.store)}</span></span>`
-  : `<span class="p none"><span class="lab">${esc(labels[e])}</span><b>–</b></span>`);
+// one version's cell in a home row; the version label has a span of its own, the only text set in capitals. The cost
+// tail ("+ tax?") sits after the amount, not inside it, so it wraps as a whole on a narrow screen.
+const cell = (b, e, s, labels) => (b
+  ? `<span class="p ${edCls(e)}"><span class="lab">${esc(labels[e])}</span><b class="num">${b.approx ? "≈" : ""}${money(b.total, s.cur)}</b>${b.tail ? `<small>${esc(b.tail)}</small>` : ""}<span class="mem">${memLabel(b.storage)}</span><span class="at">at ${esc(b.store)}</span></span>`
+  : `<span class="p none ${edCls(e)}"><span class="lab">${esc(labels[e])}</span><b>–</b></span>`);
 
-/** A phone on the home list: small photo, name, launch month, key specs, China (red) and Global (blue) best current price with the
- *  store behind it ("No ... version" for a version the phone doesn't have), the gap. phone: {id, name, announced, ph?, sp?, eds?}. */
+/** A phone on the home list: small photo, name, launch month, key specs, the name a version is sold under, then a cell per
+ *  version the phone is made in (China red, Global blue: its best current price, memory and store; "–" without a price),
+ *  the gap, and how many stores sell it ("China only" for a one-version phone). phone: {id, name, announced, ph?, sp?,
+ *  eds?, sa?}. */
 export function homeRow(phone, rows, s, labels, root = "", marks = []) {
   const g = gap(rows), n = new Set(rows.filter((r) => r.state === "ok").map((r) => r.store)).size, eds = phone.eds || ["china", "global"];
+  const shown = ["china", "global"].filter((e) => eds.includes(e));
   return `<li class="pair" data-block="home_row" data-id="${esc(phone.id)}"><a href="${esc(root)}phones/${esc(phone.id)}">` +
     (phone.ph ? `<img class="ph" src="${esc(root)}${esc(phone.ph)}" width="58" height="72" alt="" loading="lazy" decoding="async">` : "") +
     `<span class="nm">${esc(phone.name)}<small>${month(phone.announced)}</small></span>` + (phone.sp ? `<span class="sp">${esc(phone.sp)}</span>` : "") +
-    `<span class="two">${cell(bestOf(rows, "china"), "china", s, labels, eds.includes("china"))}${cell(bestOf(rows, "global"), "global", s, labels, eds.includes("global"))}</span>` +
-    (g ? `<span class="gap">${esc(g.diff >= 0 ? labels.china : labels.global)} ${money(Math.abs(g.diff), s.cur)} less at ${memTiny(g.storage)}</span>` : "") +
-    `<span class="meta">${n} ${n === 1 ? "store" : "stores"} compared</span></a>` +
+    Object.entries(phone.sa || {}).map(([e, other]) => `<span class="aka">${esc(labels[e])} version sold as <b>${esc(other)}</b></span>`).join("") +
+    `<span class="two${shown.length === 1 ? " one" : ""}">${shown.map((e) => cell(bestOf(rows, e), e, s, labels)).join("")}</span>` +
+    `<span class="ft">${g ? `<span class="gap">${esc(g.diff >= 0 ? labels.china : labels.global)} ${money(Math.abs(g.diff), s.cur)} less at ${memTiny(g.storage)}</span>` : ""}` +
+    `<span class="meta">${n ? `${n} ${n === 1 ? "store" : "stores"}` : "No current price"}${shown.length === 1 ? ` · ${esc(labels[shown[0]])} only` : ""}</span></span></a>` +
     (marks.length ? `<span class="marks">${marks.map((m) => `<span class="mark ${esc(m.kind)}">${esc(m.text)}</span>`).join("")}</span>` : "") + "</li>";
 }
 

@@ -297,7 +297,8 @@ def test_home_row_marks_parity(fixture_doc, tax_file, tax, tmp_path):
 
 
 def test_home_row_photo_specs_store_and_absent_version_parity(fixture_doc, tax_file, tax, tmp_path):
-    """Photo, key specs, 'at {store}', 'No {Label} version' and 'n stores compared' are drawn the same in Jinja and JS."""
+    """Photo, key specs, 'at {store}', a cell per version the phone is made in ('{Label} only' instead of an empty box for
+    the other) and the store count are drawn the same in Jinja and JS."""
     labels = ed_labels(fixture_doc["meta"]["brand"])
     f, inputs, s, e, st = next(iter(_fixture_cases(fixture_doc, tmp_path)))
     rows = view.rows(inputs, tax, s)
@@ -310,8 +311,11 @@ def test_home_row_photo_specs_store_and_absent_version_parity(fixture_doc, tax_f
         assert_same(py, js, f"home meta {i}")
         h = py["home_row"]
         assert ("<img class=\"ph\"" in h) == ("ph" in meta) and ('<span class="sp">' in h) == bool(meta.get("sp"))
-        assert '<span class="at">at ' in h and " compared</span>" in h
-        assert ("No Global version" in h) == (meta.get("eds") == ["china"]) and (f"No {labels['china']} version" in h) == (meta.get("eds") == ["global"])
+        assert '<span class="at">at ' in h and re.search(r'<span class="meta">\d+ stores?( · \w+ only)?</span>', h)
+        eds = meta.get("eds", ["china", "global"])
+        assert len(re.findall(r'<span class="p (?:none )?(?:cn|gl)">', h)) == len(eds) and "No " not in h and "absent" not in h
+        assert (f"{labels['china']} only" in h) == (eds == ["china"]) and ("Global only" in h) == (eds == ["global"])
+        assert ('class="two one"' in h) == (len(eds) == 1)
 
 
 @needs_node
@@ -327,7 +331,7 @@ def test_home_row_sets_only_the_version_label_in_capitals(fixture_doc, tax_file,
         cells = re.findall(r'<span class="p (?:cn|gl)">(.*?)<span class="at">', h)
         assert len(cells) == 2, side
         for c, lab in zip(cells, (labels["china"], "Global"), strict=True):
-            assert c.startswith(f'<span class="lab">{lab}</span><b class="num">') and c.endswith("</b>RAM/storage not listed"), side
+            assert c.startswith(f'<span class="lab">{lab}</span><b class="num">') and c.endswith('<span class="mem">RAM/storage not listed</span>'), side
     css = (ROOT / "static" / "d.css").read_text()
     caps = [rule for rule in re.findall(r"([^{}]*)\{([^}]*)\}", css) if "uppercase" in rule[1] and ".pairs" in rule[0]]
     assert [sel.strip() for sel, _ in caps] == [".pairs .p .lab"]

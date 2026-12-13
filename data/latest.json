@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T01:24:19Z",
+ "updated": "2026-12-13T01:41:39Z",
  "stores": {
   "wonda": {
-   "checked": "2026-12-13T01:24:19Z",
+   "checked": "2026-12-13T01:41:39Z",
    "ok": true,
    "offers": [
     {
@@ -3187,7 +3187,7 @@
    ]
   },
   "mobilemarvel": {
-   "checked": "2026-12-13T01:24:19Z",
+   "checked": "2026-12-13T01:41:39Z",
    "ok": true,
    "offers": [
     {
@@ -6678,7 +6678,7 @@
    ]
   },
   "averagedad": {
-   "checked": "2026-12-13T01:24:19Z",
+   "checked": "2026-12-13T01:41:39Z",
    "ok": true,
    "offers": [
     {
@@ -9353,7 +9353,7 @@
    ]
   },
   "aduk": {
-   "checked": "2026-12-13T01:24:19Z",
+   "checked": "2026-12-13T01:41:39Z",
    "ok": true,
    "offers": [
     {
@@ -11753,7 +11753,7 @@
    ]
   },
   "tradingshenzhen": {
-   "checked": "2026-12-13T01:24:19Z",
+   "checked": "2026-12-13T01:41:39Z",
    "ok": true,
    "offers": [
     {
@@ -13719,12 +13719,12 @@
    ]
   },
   "tradingshenzhen_eu": {
-   "checked": "2026-12-13T01:24:19Z",
+   "checked": "2026-12-13T01:41:39Z",
    "ok": true,
    "offers": []
   },
   "giztop": {
-   "checked": "2026-12-13T01:24:19Z",
+   "checked": "2026-12-13T01:41:39Z",
    "ok": true,
    "offers": [
     {
@@ -17174,7 +17174,7 @@
    ]
   },
   "gomibo": {
-   "checked": "2026-12-13T01:24:19Z",
+   "checked": "2026-12-13T01:41:39Z",
    "ok": true,
    "offers": [
     {
@@ -17224,13 +17224,13 @@
      "model_id": "honor-magic-v5",
      "edition": "global",
      "storage": "16/512",
-     "title": "Honor Magic V5 16GB/512GB Schwarz",
-     "price": 1149.0,
+     "title": "Honor Magic V5 16GB/512GB Wei\u00df",
+     "price": 1136.0,
      "currency": "EUR",
-     "available": false,
-     "url": "https://www.gomibo.de/honor-magic-v5/512gb-schwarz",
+     "available": true,
+     "url": "https://www.gomibo.de/honor-magic-v5/512gb-weiss",
      "prices": {
-      "EUR": 1149.0
+      "EUR": 1136.0
      }
     },
     {

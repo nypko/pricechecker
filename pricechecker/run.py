@@ -98,6 +98,7 @@ def main(argv=None) -> int:
         return 0
     tracked = {p["id"] for p in catalog}   # by model: any edition a store sells is shown (Global and China side by side)
     also = {name: p["id"] for p in catalog for name in p.get("also") or []}
+    no_china = {p["id"] for p in catalog if p.get("no_china")}   # the brand sells no China version: an untagged title is Global
     only = set(args.only.split(",")) if args.only else None
     results, failures, untracked_lines = {}, {}, []
     had = {s: len(st.get("offers", [])) for s, st in history.load_latest()["stores"].items()}   # offers each store had last time
@@ -128,6 +129,8 @@ def main(argv=None) -> int:
             continue
         for o in offers:   # a store's own name for a catalog phone ("Mate 90 RS Ultimate") -> the catalog id
             o.model_id = also.get(o.model_id, o.model_id)
+            if o.model_id in no_china:
+                o.edition = "global"
         kept = []
         for o in offers:
             if o.model_id in tracked:

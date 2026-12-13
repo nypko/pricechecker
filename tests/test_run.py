@@ -33,9 +33,10 @@ def job(monkeypatch, tmp_path):
     monkeypatch.setattr(terms, "saved_status", lambda: {"terms": "saved"})
     monkeypatch.setattr(site, "build", lambda catalog, stores, rates, status: seen.update(built=status))
 
-    def start(adapters, stores):
+    def start(adapters, stores, catalog=None):
         monkeypatch.setattr(run, "ADAPTERS", adapters)
-        monkeypatch.setattr(run, "load_config", lambda: (stores, [{"id": "phone-x", "name": "Phone X", "edition": "china"}]))
+        catalog = catalog or [{"id": "phone-x", "name": "Phone X", "edition": "china"}]
+        monkeypatch.setattr(run, "load_config", lambda: (stores, catalog))
         seen["exit"] = run.main([])
         return seen
     return start
@@ -85,6 +86,15 @@ def test_a_store_with_only_impossible_offers_keeps_its_last_prices(job):
     seen["had"] = {"a": {"offers": [{}] * 3}}
     seen = job({"sitemap": free, "magento": lambda n, c, k: [offer(n)]}, stores)
     assert list(seen["failures"]) == ["a"] and list(seen["results"]) == ["b"]
+
+
+def test_a_phone_the_brand_sells_only_outside_china_is_never_shown_as_a_china_version(job):
+    # Giztop's "OPPO Find X9s" has no "Global" in its title, so it read as China, but Oppo sells no China Find X9s
+    catalog = [{"id": "phone-x", "name": "Phone X", "edition": "global", "no_china": True}]
+    seen = job({"magento": lambda n, c, k: [offer(n)]}, {"a": {"type": "magento"}}, catalog)
+    assert [o.edition for o in seen["results"]["a"]] == ["global"]
+    seen = job({"magento": lambda n, c, k: [offer(n)]}, {"a": {"type": "magento"}})   # without the flag: as the title says
+    assert [o.edition for o in seen["results"]["a"]] == ["china"]
 
 
 def test_no_request_starts_after_the_time_for_stores_is_up(monkeypatch):

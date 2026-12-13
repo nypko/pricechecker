@@ -3,13 +3,22 @@
 # it is Motorola's own China site. Read in a desktop browser (the table loads with JavaScript). Chip, screen, battery
 # and charging agree. The page gives the network type (5G)
 # but no band numbers, so the China version has none here.
+# 2026-12-13: stores (Gomibo) sell the European version too. Motorola's European page (sources; the spec table
+# is in the page's data, read in a desktop browser) gives two unlabelled band lists, in the same order as its 'North
+# America' and 'Other Regions' Wi-Fi lines; the first adds US bands (B13/14/71, n14/n71), so the second is used here.
+# Both have all the main EU bands. It also gives 65 W charging (68 W on Lenovo's China page).
 id: motorola-razr-70-ultra
 sources:
   china: {url: https://item.lenovo.com.cn/product/1054545.html, checked: 2026-12-13, lang: Chinese}
+  global: {url: https://www.motorola.com/we/en/p/phones/razr/razr-70-ultra/pmipmjk44m2, checked: 2026-12-13, lang: English}
 key:
   chip: "Snapdragon 8 Elite"
   screen: "6.96 inside"
   battery: "5,000 mAh"
-  charging: "68 W"
+  charging: "68 W (China) / 65 W (Global)"
+bands:
+  global:
+    lte: [1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 29, 30, 32, 66, 34, 38, 39, 40, 41, 48]
+    nr: [1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 29, 30, 38, 40, 41, 48, 66, 70, 75, 77, 78, 80, 81, 83, 84, 89]
 bands_unpublished: [china]   # the spec page lists no band numbers
 photo: {url: "https://p3-ofp.static.pub/fes/cms/2026/04/25/l6s5vz5e1k9arxopcixr9gqmmj949f344899.png", page: "https://www.motorola.com/we/en/p/phones/razr/razr-70-ultra/pmipmjk44m2", checked: 2026-11-12}

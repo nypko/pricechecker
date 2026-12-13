@@ -1,16 +1,24 @@
 # Key specs shown on the phone page. Entered by hand, checked 2026-10-19/20 against GSMArena, brand announcements and
 # Android Authority. 'brand' = the brand's own spec page; otherwise launch coverage where at least two sources agree.
 # A field sources disagree on is left out rather than guessed. Battery is the typical (advertised) capacity.
+# 2026-12-13: stores (Gomibo) sell the Global version too, and it is a bigger phone under the same name: vivo's
+# Global page (sources; read in a desktop browser) gives 6.85" and, for Europe, two cells of 3,375 mAh (6,750 mAh;
+# 7,800 mAh single cell elsewhere), against 6.36" and 6,510 mAh on the China page. Same chip and 90 W. Global bands
+# from that page.
 id: vivo-x500-pro
 sources:
   china: {url: https://www.vivo.com/cn/products/param/x500pro, checked: 2026-11-01, lang: Chinese}
+  global: {url: https://www.vivo.com/en/products/param/x500-pro, checked: 2026-12-13, lang: English}
 key:
   chip: "Dimensity 9600 Pro"
-  screen: 6.36
-  battery: "6,510 mAh"
+  screen: "6.36 (China; Global: 6.85″)"
+  battery: "6,510 mAh (China) / 6,750 mAh (Global, EU units)"
   charging: "90 W"
 bands:
   china:
     lte: [1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 25, 26, 28, 66, 34, 38, 39, 40, 41, 42, 43, 48]
     nr: [1, 2, 3, 5, 7, 8, 18, 20, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78, 79]
+  global:
+    lte: [1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 66, 71, 34, 38, 39, 40, 41, 42, 43, 48]
+    nr: [1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 38, 40, 41, 66, 71, 75, 77, 78, 79]
 photo: {url: "https://shopstatic.vivo.com.cn/vivoshop/commodity/commodity/10064609_cb977f3c48573fd1d9b60b2f41aa2654_750x750.png.webp", page: "https://shop.vivo.com.cn/product/10064609", checked: 2026-11-12}

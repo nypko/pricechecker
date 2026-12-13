@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1236.89
+   "ref": 1137.95
   },
   "honor-magic-v6": {
    "left": "",
@@ -320,6 +320,12 @@
     "eur": 927.0,
     "slug": "xiaomi-18-pro-max",
     "was": 977.0
+   },
+   {
+    "at": "2026-12-13T01:42:08Z",
+    "eur": 1137.95,
+    "slug": "honor-magic-v5",
+    "was": 1236.89
    }
   ],
   "realme-gt-8-pro": {
@@ -459,5 +465,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-13T01:24:46Z"
+ "updated": "2026-12-13T01:42:08Z"
 }

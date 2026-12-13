@@ -37,9 +37,12 @@
  "https://www.giztop.com": {
   "currency": "USD",
   "rates": {
-   "USD": 1.0
+   "USD": 1.0,
+   "EUR": 0.9122,
+   "GBP": 0.7687,
+   "AUD": 1.59
   },
-  "fetched": "2026-12-12T08:52:18+00:00"
+  "fetched": "2026-12-13T16:13:44+00:00"
  },
  "https://averagedadofficial.com": {
   "currency": "GBP",

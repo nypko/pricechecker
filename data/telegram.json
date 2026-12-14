@@ -226,12 +226,6 @@
   },
   "posted": [
    {
-    "at": "2026-11-30T04:10:24Z",
-    "eur": 2300.95,
-    "slug": "apple-iphone-duo",
-    "was": 2632.89
-   },
-   {
     "at": "2026-11-30T16:26:18Z",
     "eur": 495.95,
     "slug": "xiaomi-17t",
@@ -362,7 +356,7 @@
   },
   "samsung-galaxy-z-flip-8": {
    "left": "",
-   "ref": 903.95
+   "ref": 911.95
   },
   "samsung-galaxy-z-fold-8": {
    "left": "",
@@ -465,5 +459,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-13T16:43:56Z"
+ "updated": "2026-12-14T06:59:30Z"
 }

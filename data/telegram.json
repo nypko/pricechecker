@@ -6,7 +6,7 @@
   },
   "apple-iphone-18-pro-max": {
    "left": "",
-   "ref": 1559.95
+   "ref": 1507.95
   },
   "apple-iphone-duo": {
    "left": "",
@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1236.89
+   "ref": 1242.11
   },
   "honor-magic-v6": {
    "left": "",
@@ -70,11 +70,11 @@
   },
   "huawei-mate-80": {
    "left": "import tax",
-   "ref": 856.76
+   "ref": 860.0
   },
   "huawei-mate-80-pro": {
    "left": "import tax",
-   "ref": 1018.98
+   "ref": 1022.83
   },
   "huawei-mate-80-pro-max": {
    "left": "",
@@ -82,7 +82,7 @@
   },
   "huawei-mate-90": {
    "left": "import tax",
-   "ref": 931.35
+   "ref": 934.86
   },
   "huawei-mate-90-air": {
    "left": "import tax",
@@ -90,7 +90,7 @@
   },
   "huawei-mate-90-pro": {
    "left": "import tax",
-   "ref": 1158.82
+   "ref": 1163.19
   },
   "huawei-mate-90-pro-max": {
    "left": "",
@@ -118,15 +118,15 @@
   },
   "huawei-pura-90": {
    "left": "import tax",
-   "ref": 770.99
+   "ref": 773.9
   },
   "huawei-pura-90-plus": {
    "left": "import tax",
-   "ref": 1004.06
+   "ref": 1007.85
   },
   "huawei-pura-90-pro": {
    "left": "import tax",
-   "ref": 866.09
+   "ref": 869.35
   },
   "huawei-pura-90-pro-max": {
    "left": "",
@@ -166,7 +166,7 @@
   },
   "motorola-razr-fold": {
    "left": "",
-   "ref": 1337.95
+   "ref": 1279.95
   },
   "motorola-signature-27": {
    "left": "",
@@ -186,7 +186,7 @@
   },
   "oppo-find-n5": {
    "left": "",
-   "ref": 1177.0
+   "ref": 1119.95
   },
   "oppo-find-n6": {
    "left": "",
@@ -225,18 +225,6 @@
    "ref": 707.0
   },
   "posted": [
-   {
-    "at": "2026-11-30T16:26:18Z",
-    "eur": 495.95,
-    "slug": "xiaomi-17t",
-    "was": 516.95
-   },
-   {
-    "at": "2026-11-30T16:26:18Z",
-    "eur": 839.95,
-    "slug": "samsung-galaxy-z-flip-8",
-    "was": 868.95
-   },
    {
     "at": "2026-12-04T15:40:37Z",
     "eur": 913.95,
@@ -320,6 +308,24 @@
     "eur": 1137.95,
     "slug": "honor-magic-v5",
     "was": 1236.89
+   },
+   {
+    "at": "2026-12-15T04:36:53Z",
+    "eur": 1119.95,
+    "slug": "oppo-find-n5",
+    "was": 1177.0
+   },
+   {
+    "at": "2026-12-15T04:36:53Z",
+    "eur": 1279.95,
+    "slug": "motorola-razr-fold",
+    "was": 1337.95
+   },
+   {
+    "at": "2026-12-15T04:36:53Z",
+    "eur": 1507.95,
+    "slug": "apple-iphone-18-pro-max",
+    "was": 1559.95
    }
   ],
   "realme-gt-8-pro": {
@@ -459,5 +465,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-14T06:59:30Z"
+ "updated": "2026-12-15T04:36:55Z"
 }

@@ -6,7 +6,7 @@
   },
   "apple-iphone-18-pro-max": {
    "left": "",
-   "ref": 1507.95
+   "ref": 1516.95
   },
   "apple-iphone-duo": {
    "left": "",
@@ -14,7 +14,7 @@
   },
   "google-pixel-10-pro": {
    "left": "",
-   "ref": 691.95
+   "ref": 730.95
   },
   "google-pixel-10-pro-xl": {
    "left": "",
@@ -30,7 +30,7 @@
   },
   "google-pixel-11-pro-xl": {
    "left": "",
-   "ref": 1074.95
+   "ref": 1039.95
   },
   "honor-magic-8": {
    "left": "shipping and import tax",
@@ -162,7 +162,7 @@
   },
   "motorola-razr-70-ultra": {
    "left": "",
-   "ref": 1293.95
+   "ref": 1200.95
   },
   "motorola-razr-fold": {
    "left": "",
@@ -326,6 +326,18 @@
     "eur": 1507.95,
     "slug": "apple-iphone-18-pro-max",
     "was": 1559.95
+   },
+   {
+    "at": "2026-12-16T01:04:03Z",
+    "eur": 1200.95,
+    "slug": "motorola-razr-70-ultra",
+    "was": 1293.95
+   },
+   {
+    "at": "2026-12-16T01:04:03Z",
+    "eur": 1039.95,
+    "slug": "google-pixel-11-pro-xl",
+    "was": 1074.95
    }
   ],
   "realme-gt-8-pro": {
@@ -358,7 +370,7 @@
   },
   "samsung-galaxy-s26-ultra": {
    "left": "",
-   "ref": 1079.95
+   "ref": 1093.95
   },
   "samsung-galaxy-z-flip-8": {
    "left": "",
@@ -370,7 +382,7 @@
   },
   "samsung-galaxy-z-fold-8-ultra": {
    "left": "",
-   "ref": 1480.95
+   "ref": 1482.95
   },
   "sony-xperia-1-viii": {
    "left": "",
@@ -438,11 +450,11 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 514.95
+   "ref": 539.95
   },
   "xiaomi-17t-pro": {
    "left": "",
-   "ref": 706.95
+   "ref": 728.95
   },
   "xiaomi-18": {
    "left": "shipping and import tax",
@@ -458,12 +470,12 @@
   },
   "xiaomi-18-pro-max": {
    "left": "",
-   "ref": 957.0
+   "ref": 1007.0
   },
   "xiaomi-mix-flip-2": {
    "left": "",
    "ref": 938.13
   }
  },
- "updated": "2026-12-15T04:36:55Z"
+ "updated": "2026-12-16T01:04:04Z"
 }

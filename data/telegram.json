@@ -26,11 +26,11 @@
   },
   "google-pixel-11-pro": {
    "left": "",
-   "ref": 913.95
+   "ref": 917.95
   },
   "google-pixel-11-pro-xl": {
    "left": "",
-   "ref": 1039.95
+   "ref": 1080.95
   },
   "honor-magic-8": {
    "left": "shipping and import tax",
@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1242.11
+   "ref": 1245.15
   },
   "honor-magic-v6": {
    "left": "",
@@ -82,7 +82,7 @@
   },
   "huawei-mate-90": {
    "left": "import tax",
-   "ref": 934.86
+   "ref": 941.95
   },
   "huawei-mate-90-air": {
    "left": "import tax",
@@ -90,7 +90,7 @@
   },
   "huawei-mate-90-pro": {
    "left": "import tax",
-   "ref": 1163.19
+   "ref": 1166.45
   },
   "huawei-mate-90-pro-max": {
    "left": "",
@@ -118,15 +118,15 @@
   },
   "huawei-pura-90": {
    "left": "import tax",
-   "ref": 773.9
+   "ref": 775.45
   },
   "huawei-pura-90-plus": {
    "left": "import tax",
-   "ref": 1007.85
+   "ref": 1013.04
   },
   "huawei-pura-90-pro": {
    "left": "import tax",
-   "ref": 869.35
+   "ref": 876.47
   },
   "huawei-pura-90-pro-max": {
    "left": "",
@@ -370,7 +370,7 @@
   },
   "samsung-galaxy-s26-ultra": {
    "left": "",
-   "ref": 1093.95
+   "ref": 1099.95
   },
   "samsung-galaxy-z-flip-8": {
    "left": "",
@@ -477,5 +477,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-16T01:04:04Z"
+ "updated": "2026-12-16T12:54:20Z"
 }

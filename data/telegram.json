@@ -6,7 +6,7 @@
   },
   "apple-iphone-18-pro-max": {
    "left": "",
-   "ref": 1516.95
+   "ref": 1520.95
   },
   "apple-iphone-duo": {
    "left": "",
@@ -170,7 +170,7 @@
   },
   "motorola-signature-27": {
    "left": "",
-   "ref": 1659.95
+   "ref": 1900.95
   },
   "oneplus-15": {
    "left": "",
@@ -456,7 +456,7 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 547.95
+   "ref": 553.95
   },
   "xiaomi-17t-pro": {
    "left": "",
@@ -483,5 +483,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-18T01:49:38Z"
+ "updated": "2026-12-18T08:44:59Z"
 }

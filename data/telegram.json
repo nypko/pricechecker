@@ -30,7 +30,7 @@
   },
   "google-pixel-11-pro-xl": {
    "left": "",
-   "ref": 1080.95
+   "ref": 1047.95
   },
   "honor-magic-8": {
    "left": "shipping and import tax",
@@ -38,7 +38,7 @@
   },
   "honor-magic-8-pro": {
    "left": "",
-   "ref": 920.95
+   "ref": 950.31
   },
   "honor-magic-8-pro-air": {
    "left": "import tax",
@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1143.95
+   "ref": 1108.95
   },
   "honor-magic-v6": {
    "left": "",
@@ -314,6 +314,24 @@
     "eur": 920.95,
     "slug": "honor-magic-8-pro",
     "was": 956.13
+   },
+   {
+    "at": "2026-12-19T13:39:45Z",
+    "eur": 533.95,
+    "slug": "xiaomi-17t",
+    "was": 553.95
+   },
+   {
+    "at": "2026-12-19T13:39:45Z",
+    "eur": 1108.95,
+    "slug": "honor-magic-v5",
+    "was": 1143.95
+   },
+   {
+    "at": "2026-12-19T13:39:45Z",
+    "eur": 1047.95,
+    "slug": "google-pixel-11-pro-xl",
+    "was": 1080.95
    }
   ],
   "realme-gt-8-pro": {
@@ -426,7 +444,7 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 553.95
+   "ref": 533.95
   },
   "xiaomi-17t-pro": {
    "left": "",
@@ -453,5 +471,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-19T06:44:58Z"
+ "updated": "2026-12-19T13:39:46Z"
 }

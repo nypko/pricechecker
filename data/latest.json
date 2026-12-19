@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T00:56:54Z",
+ "updated": "2026-12-19T06:44:25Z",
  "stores": {
   "wonda": {
-   "checked": "2026-12-19T00:56:54Z",
+   "checked": "2026-12-19T06:44:25Z",
    "ok": true,
    "offers": [
     {
@@ -3238,7 +3238,7 @@
    ]
   },
   "mobilemarvel": {
-   "checked": "2026-12-19T00:56:54Z",
+   "checked": "2026-12-19T06:44:25Z",
    "ok": true,
    "offers": [
     {
@@ -6729,7 +6729,7 @@
    ]
   },
   "averagedad": {
-   "checked": "2026-12-19T00:56:54Z",
+   "checked": "2026-12-19T06:44:25Z",
    "ok": true,
    "offers": [
     {
@@ -9404,7 +9404,7 @@
    ]
   },
   "aduk": {
-   "checked": "2026-12-19T00:56:54Z",
+   "checked": "2026-12-19T06:44:25Z",
    "ok": true,
    "offers": [
     {
@@ -11804,7 +11804,7 @@
    ]
   },
   "tradingshenzhen": {
-   "checked": "2026-12-19T00:56:54Z",
+   "checked": "2026-12-19T06:44:25Z",
    "ok": true,
    "offers": [
     {
@@ -13770,12 +13770,12 @@
    ]
   },
   "tradingshenzhen_eu": {
-   "checked": "2026-12-19T00:56:54Z",
+   "checked": "2026-12-19T06:44:25Z",
    "ok": true,
    "offers": []
   },
   "giztop": {
-   "checked": "2026-12-19T00:56:54Z",
+   "checked": "2026-12-19T06:44:25Z",
    "ok": true,
    "offers": [
     {
@@ -17963,7 +17963,7 @@
    ]
   },
   "gomibo": {
-   "checked": "2026-12-19T00:56:54Z",
+   "checked": "2026-12-19T06:44:25Z",
    "ok": true,
    "offers": [
     {
@@ -19119,13 +19119,13 @@
      "model_id": "motorola-signature-27",
      "edition": "global",
      "storage": "12/512",
-     "title": "Motorola Signature 27 512GB Schwarz",
-     "price": 1899.0,
+     "title": "Motorola Signature 27 512GB Gr\u00fcn",
+     "price": 1867.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/motorola-signature-27/512gb-schwarz",
+     "url": "https://www.gomibo.de/motorola-signature-27/512gb-gruen",
      "prices": {
-      "EUR": 1899.0
+      "EUR": 1867.0
      }
     }
    ]

@@ -505,17 +505,6 @@
 "ram_mb": 12288
 }
 },
-"https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-gold": {
-"lastmod": "",
-"fetched": "2026-12-18T20:38:37+00:00",
-"info": {
-"name": "Samsung Galaxy S26 512GB Gold",
-"price": 899.0,
-"currency": "EUR",
-"available": false,
-"ram_mb": 12288
-}
-},
 "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-silber": {
 "lastmod": "",
 "fetched": "2026-12-18T20:38:37+00:00",
@@ -733,17 +722,6 @@
 "price": 1516.0,
 "currency": "EUR",
 "available": true,
-"ram_mb": 16384
-}
-},
-"https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-gold": {
-"lastmod": "",
-"fetched": "2026-12-18T20:38:37+00:00",
-"info": {
-"name": "Samsung Galaxy S26 Ultra 1TB Gold",
-"price": 1485.0,
-"currency": "EUR",
-"available": false,
 "ram_mb": 16384
 }
 },
@@ -2630,13 +2608,24 @@
 },
 "https://www.gomibo.de/honor-magic-v5/512gb-weiss": {
 "lastmod": "",
-"fetched": "2026-12-18T15:52:02+00:00",
+"fetched": "2026-12-19T06:29:24+00:00",
 "info": {
 "name": "Honor Magic V5 16GB/512GB Wei\u00df",
-"price": 1142.0,
+"price": 1135.0,
 "currency": "EUR",
 "available": true,
 "ram_mb": 16384
+}
+},
+"https://www.gomibo.de/motorola-signature-27/512gb-gruen": {
+"lastmod": "",
+"fetched": "2026-12-19T06:29:24+00:00",
+"info": {
+"name": "Motorola Signature 27 512GB Gr\u00fcn",
+"price": 1867.0,
+"currency": "EUR",
+"available": true,
+"ram_mb": 12288
 }
 }
 }

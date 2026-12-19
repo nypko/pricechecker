@@ -388,7 +388,7 @@
   },
   "vivo-x300": {
    "left": "",
-   "ref": 687.0
+   "ref": 769.01
   },
   "vivo-x300-fe": {
    "left": "",
@@ -396,7 +396,7 @@
   },
   "vivo-x300-pro": {
    "left": "",
-   "ref": 757.0
+   "ref": 898.37
   },
   "vivo-x300-ultra": {
    "left": "",
@@ -419,8 +419,8 @@
    "ref": 1017.0
   },
   "xiaomi-17": {
-   "left": "",
-   "ref": 697.0
+   "left": "shipping and import tax",
+   "ref": 774.46
   },
   "xiaomi-17-max": {
    "left": "",
@@ -428,11 +428,11 @@
   },
   "xiaomi-17-pro": {
    "left": "",
-   "ref": 727.0
+   "ref": 816.05
   },
   "xiaomi-17-pro-max": {
    "left": "",
-   "ref": 907.0
+   "ref": 991.47
   },
   "xiaomi-17-ultra": {
    "left": "",
@@ -471,5 +471,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-19T19:05:49Z"
+ "updated": "2026-12-19T22:39:59Z"
 }

@@ -82,7 +82,7 @@
   },
   "huawei-mate-90": {
    "left": "import tax",
-   "ref": 946.48
+   "ref": 948.18
   },
   "huawei-mate-90-air": {
    "left": "import tax",
@@ -90,7 +90,7 @@
   },
   "huawei-mate-90-pro": {
    "left": "import tax",
-   "ref": 1172.05
+   "ref": 1174.16
   },
   "huawei-mate-90-pro-max": {
    "left": "",
@@ -118,15 +118,15 @@
   },
   "huawei-pura-90": {
    "left": "import tax",
-   "ref": 779.17
+   "ref": 780.58
   },
   "huawei-pura-90-plus": {
    "left": "import tax",
-   "ref": 1017.91
+   "ref": 1019.74
   },
   "huawei-pura-90-pro": {
    "left": "import tax",
-   "ref": 880.68
+   "ref": 882.27
   },
   "huawei-pura-90-pro-max": {
    "left": "",
@@ -471,5 +471,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-19T13:39:46Z"
+ "updated": "2026-12-19T19:05:49Z"
 }

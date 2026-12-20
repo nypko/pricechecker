@@ -30,7 +30,7 @@
   },
   "google-pixel-11-pro-xl": {
    "left": "",
-   "ref": 1047.95
+   "ref": 1053.95
   },
   "honor-magic-8": {
    "left": "shipping and import tax",
@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1108.95
+   "ref": 1114.95
   },
   "honor-magic-v6": {
    "left": "",
@@ -332,6 +332,30 @@
     "eur": 1047.95,
     "slug": "google-pixel-11-pro-xl",
     "was": 1080.95
+   },
+   {
+    "at": "2026-12-20T02:27:32Z",
+    "eur": 757.0,
+    "slug": "vivo-x300-pro",
+    "was": 898.37
+   },
+   {
+    "at": "2026-12-20T02:27:32Z",
+    "eur": 727.0,
+    "slug": "xiaomi-17-pro",
+    "was": 816.05
+   },
+   {
+    "at": "2026-12-20T02:27:32Z",
+    "eur": 687.0,
+    "slug": "vivo-x300",
+    "was": 769.01
+   },
+   {
+    "at": "2026-12-20T02:27:32Z",
+    "eur": 897.0,
+    "slug": "xiaomi-17-pro-max",
+    "was": 991.47
    }
   ],
   "realme-gt-8-pro": {
@@ -388,7 +412,7 @@
   },
   "vivo-x300": {
    "left": "",
-   "ref": 769.01
+   "ref": 687.0
   },
   "vivo-x300-fe": {
    "left": "",
@@ -396,7 +420,7 @@
   },
   "vivo-x300-pro": {
    "left": "",
-   "ref": 898.37
+   "ref": 757.0
   },
   "vivo-x300-ultra": {
    "left": "",
@@ -419,8 +443,8 @@
    "ref": 1017.0
   },
   "xiaomi-17": {
-   "left": "shipping and import tax",
-   "ref": 774.46
+   "left": "",
+   "ref": 697.0
   },
   "xiaomi-17-max": {
    "left": "",
@@ -428,11 +452,11 @@
   },
   "xiaomi-17-pro": {
    "left": "",
-   "ref": 816.05
+   "ref": 727.0
   },
   "xiaomi-17-pro-max": {
    "left": "",
-   "ref": 991.47
+   "ref": 897.0
   },
   "xiaomi-17-ultra": {
    "left": "",
@@ -444,7 +468,7 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 533.95
+   "ref": 539.95
   },
   "xiaomi-17t-pro": {
    "left": "",
@@ -471,5 +495,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-19T22:39:59Z"
+ "updated": "2026-12-20T02:27:33Z"
 }

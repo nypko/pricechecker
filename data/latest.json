@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T22:39:29Z",
+ "updated": "2026-12-20T02:27:05Z",
  "stores": {
   "wonda": {
-   "checked": "2026-12-19T22:39:29Z",
+   "checked": "2026-12-20T02:27:05Z",
    "ok": true,
    "offers": [
     {
@@ -3238,7 +3238,7 @@
    ]
   },
   "mobilemarvel": {
-   "checked": "2026-12-19T22:39:29Z",
+   "checked": "2026-12-20T02:27:05Z",
    "ok": true,
    "offers": [
     {
@@ -4983,7 +4983,7 @@
      "title": "Sony 1 VIII (Global version) - Gold / 16GB+1TB",
      "price": 2263.0,
      "currency": "USD",
-     "available": true,
+     "available": false,
      "url": "https://www.themobilemarvel.com/products/sony-1-viii-global-version?variant=48340909654275",
      "prices": {
       "USD": 2263.0,
@@ -6729,7 +6729,7 @@
    ]
   },
   "averagedad": {
-   "checked": "2026-12-19T22:39:29Z",
+   "checked": "2026-12-20T02:27:05Z",
    "ok": true,
    "offers": [
     {
@@ -9404,7 +9404,7 @@
    ]
   },
   "aduk": {
-   "checked": "2026-12-19T22:39:29Z",
+   "checked": "2026-12-20T02:27:05Z",
    "ok": true,
    "offers": [
     {
@@ -11804,9 +11804,275 @@
    ]
   },
   "tradingshenzhen": {
-   "checked": "2026-12-19T22:39:29Z",
+   "checked": "2026-12-20T02:27:05Z",
    "ok": true,
    "offers": [
+    {
+     "store": "tradingshenzhen",
+     "model_id": "oppo-find-n5",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Oppo Find N5 - 16GB/512GB - Foldable",
+     "price": 1167.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/oppo-find-n5/oppo-find-n5-16gb512gb-foldable",
+     "prices": {
+      "EUR": 1167.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "oppo-find-n5",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Oppo Find N5 - 12GB/256GB - Foldable",
+     "price": 1197.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/oppo-find-n5/oppo-find-n5-12gb256gb-foldable",
+     "prices": {
+      "EUR": 1197.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "oppo-find-n5",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Oppo Find N5 - 16GB/1TB - Foldable",
+     "price": 1327.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/oppo-find-n5/oppo-find-n5-16gb1tb",
+     "prices": {
+      "EUR": 1327.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 17 - 16GB/512GB",
+     "price": 777.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-16gb512gb",
+     "prices": {
+      "EUR": 777.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Xiaomi 17 - 12GB/512GB",
+     "price": 737.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-12gb512gb",
+     "prices": {
+      "EUR": 737.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Xiaomi 17 - 12GB/256GB",
+     "price": 687.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-12gb256gb",
+     "prices": {
+      "EUR": 687.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Xiaomi 17 PRO - 16GB/1TB",
+     "price": 887.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-pro-16gb1tb",
+     "prices": {
+      "EUR": 887.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 17 PRO - 16GB/512GB",
+     "price": 827.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-pro-16gb512gb",
+     "prices": {
+      "EUR": 827.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Xiaomi 17 PRO - 12GB/256GB",
+     "price": 717.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-pro-12gb256gb",
+     "prices": {
+      "EUR": 717.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17-pro-max",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Xiaomi 17 Pro MAX - 16GB/1024GB",
+     "price": 1047.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-pro-max-16gb1024gb",
+     "prices": {
+      "EUR": 1047.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 17 Pro MAX - 16GB/512GB",
+     "price": 947.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-pro-max-16gb512gb",
+     "prices": {
+      "EUR": 947.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "xiaomi-17-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Xiaomi 17 Pro MAX - 12GB/512GB",
+     "price": 887.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/xiaomi-17-series/xiaomi-17-pro-max-12gb512gb",
+     "prices": {
+      "EUR": 887.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Vivo X300 - 16GB/1024GB",
+     "price": 807.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/vivo-x300-series/vivo-x300-16gb1024gb",
+     "prices": {
+      "EUR": 807.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Vivo X300 - 16GB/512GB",
+     "price": 717.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/vivo-x300-series/vivo-x300-16gb512gb",
+     "prices": {
+      "EUR": 717.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Vivo X300 - 12GB/512GB",
+     "price": 707.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/vivo-x300-series/vivo-x300-12gb512gb",
+     "prices": {
+      "EUR": 707.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "16/256",
+     "title": "Vivo X300 - 16GB/256GB",
+     "price": 677.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/vivo-x300-series/vivo-x300-16gb256gb",
+     "prices": {
+      "EUR": 677.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "vivo-x300-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Vivo X300 Pro - 16GB/1024GB",
+     "price": 1067.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/vivo-x300-series/vivo-x300-pro-16gb1024gb",
+     "prices": {
+      "EUR": 1067.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "vivo-x300-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Vivo X300 Pro - 16GB/512GB",
+     "price": 897.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/vivo-x300-series/vivo-x300-pro-16gb512gb",
+     "prices": {
+      "EUR": 897.0
+     }
+    },
+    {
+     "store": "tradingshenzhen",
+     "model_id": "vivo-x300-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Vivo X300 Pro - 12GB/256GB",
+     "price": 747.0,
+     "currency": "EUR",
+     "available": true,
+     "url": "https://tradingshenzhen.com/en/vivo-x300-series/vivo-x300-pro-12gb256gb",
+     "prices": {
+      "EUR": 747.0
+     }
+    },
     {
      "store": "tradingshenzhen",
      "model_id": "honor-magic-8",
@@ -13504,12 +13770,12 @@
    ]
   },
   "tradingshenzhen_eu": {
-   "checked": "2026-12-19T22:39:29Z",
+   "checked": "2026-12-20T02:27:05Z",
    "ok": true,
    "offers": []
   },
   "giztop": {
-   "checked": "2026-12-19T22:39:29Z",
+   "checked": "2026-12-20T02:27:05Z",
    "ok": true,
    "offers": [
     {
@@ -17697,7 +17963,7 @@
    ]
   },
   "gomibo": {
-   "checked": "2026-12-19T22:39:29Z",
+   "checked": "2026-12-20T02:27:05Z",
    "ok": true,
    "offers": [
     {
@@ -17720,12 +17986,12 @@
      "edition": "global",
      "storage": "16/128",
      "title": "Google Pixel 10 Pro 128GB Schwarz",
-     "price": 723.0,
+     "price": 729.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/google-pixel-10-pro-eu/128gb-schwarz",
      "prices": {
-      "EUR": 723.0
+      "EUR": 729.0
      }
     },
     {
@@ -17734,12 +18000,12 @@
      "edition": "global",
      "storage": "16/256",
      "title": "Google Pixel 10 Pro XL 256GB Schwarz",
-     "price": 897.0,
+     "price": 903.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/google-pixel-10-pro-xl-eu/256gb-schwarz",
      "prices": {
-      "EUR": 897.0
+      "EUR": 903.0
      }
     },
     {
@@ -17748,12 +18014,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "Honor Magic V5 16GB/512GB Schwarz",
-     "price": 1107.0,
+     "price": 1113.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/honor-magic-v5/512gb-schwarz",
      "prices": {
-      "EUR": 1107.0
+      "EUR": 1113.0
      }
     },
     {
@@ -17762,12 +18028,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "vivo X300 Pro 16GB/512GB Braun",
-     "price": 1106.0,
+     "price": 1105.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/vivo-x300-pro/512gb-braun",
      "prices": {
-      "EUR": 1106.0
+      "EUR": 1105.0
      }
     },
     {
@@ -17776,12 +18042,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "OPPO Find X9 Pro 16GB/512GB Wei\u00df",
-     "price": 1156.0,
+     "price": 1162.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oppo-find-x9-pro/512gb-weiss",
      "prices": {
-      "EUR": 1156.0
+      "EUR": 1162.0
      }
     },
     {
@@ -17790,12 +18056,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Realme GT 8 Pro 12GB/256GB Blau",
-     "price": 710.0,
+     "price": 713.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/realme-gt-8-pro/256gb-blau",
      "prices": {
-      "EUR": 710.0
+      "EUR": 713.0
      }
     },
     {
@@ -17804,12 +18070,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "Realme GT 8 Pro 16GB/512GB Blau",
-     "price": 879.0,
+     "price": 876.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/realme-gt-8-pro/512gb-blau",
      "prices": {
-      "EUR": 879.0
+      "EUR": 876.0
      }
     },
     {
@@ -17818,12 +18084,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "OnePlus 15 256GB Schwarz",
-     "price": 1443.0,
+     "price": 1442.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oneplus-15/256gb-schwarz",
      "prices": {
-      "EUR": 1443.0
+      "EUR": 1442.0
      }
     },
     {
@@ -17832,12 +18098,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "OnePlus 15 512GB Schwarz",
-     "price": 1353.0,
+     "price": 1357.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oneplus-15/512gb-schwarz",
      "prices": {
-      "EUR": 1353.0
+      "EUR": 1357.0
      }
     },
     {
@@ -17845,13 +18111,13 @@
      "model_id": "honor-magic-8-pro",
      "edition": "global",
      "storage": "12/512",
-     "title": "Honor Magic8 Pro 512GB Gold",
-     "price": 982.0,
+     "title": "Honor Magic8 Pro 512GB Blau",
+     "price": 970.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/honor-magic8-pro/512gb-gold",
+     "url": "https://www.gomibo.de/honor-magic8-pro/512gb-blau",
      "prices": {
-      "EUR": 982.0
+      "EUR": 970.0
      }
     },
     {
@@ -17860,12 +18126,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Samsung Galaxy S26 256GB Hellblau",
-     "price": 713.0,
+     "price": 721.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-s26-eu/256gb-hellblau",
      "prices": {
-      "EUR": 713.0
+      "EUR": 721.0
      }
     },
     {
@@ -17873,13 +18139,13 @@
      "model_id": "samsung-galaxy-s26",
      "edition": "global",
      "storage": "12/512",
-     "title": "Samsung Galaxy S26 512GB Schwarz",
-     "price": 857.0,
+     "title": "Samsung Galaxy S26 512GB Wei\u00df",
+     "price": 864.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-schwarz",
+     "url": "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-weiss",
      "prices": {
-      "EUR": 857.0
+      "EUR": 864.0
      }
     },
     {
@@ -17888,12 +18154,12 @@
      "edition": "global",
      "storage": "12/128",
      "title": "Samsung Galaxy S26 128GB Lila",
-     "price": 678.0,
+     "price": 679.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-s26-eu/128gb-lila",
      "prices": {
-      "EUR": 678.0
+      "EUR": 679.0
      }
     },
     {
@@ -17902,12 +18168,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Samsung Galaxy S26 Ultra 256GB Wei\u00df",
-     "price": 1092.0,
+     "price": 1098.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/256gb-weiss",
      "prices": {
-      "EUR": 1092.0
+      "EUR": 1098.0
      }
     },
     {
@@ -17915,13 +18181,13 @@
      "model_id": "samsung-galaxy-s26-ultra",
      "edition": "global",
      "storage": "16/1024",
-     "title": "Samsung Galaxy S26 Ultra 1TB Silber",
-     "price": 1510.0,
+     "title": "Samsung Galaxy S26 Ultra 1TB Wei\u00df",
+     "price": 1569.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-silber",
+     "url": "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/1tb-weiss",
      "prices": {
-      "EUR": 1510.0
+      "EUR": 1569.0
      }
     },
     {
@@ -17930,12 +18196,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Samsung Galaxy S26 Ultra 512GB Hellblau",
-     "price": 1222.0,
+     "price": 1228.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-s26-ultra-eu/512gb-hellblau",
      "prices": {
-      "EUR": 1222.0
+      "EUR": 1228.0
      }
     },
     {
@@ -17944,12 +18210,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Samsung Galaxy S26+ 256GB Lila",
-     "price": 939.0,
+     "price": 945.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/256gb-lila",
      "prices": {
-      "EUR": 939.0
+      "EUR": 945.0
      }
     },
     {
@@ -17958,12 +18224,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Samsung Galaxy S26+ 512GB Wei\u00df",
-     "price": 1034.0,
+     "price": 1040.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-s26-plus-eu/512gb-weiss",
      "prices": {
-      "EUR": 1034.0
+      "EUR": 1040.0
      }
     },
     {
@@ -18000,12 +18266,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "Xiaomi 17 Ultra 512GB Gr\u00fcn",
-     "price": 1101.0,
+     "price": 1100.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-17-ultra/512gb-gruen",
      "prices": {
-      "EUR": 1101.0
+      "EUR": 1100.0
      }
     },
     {
@@ -18056,12 +18322,12 @@
      "edition": "global",
      "storage": "16/1024",
      "title": "Xiaomi Leica Leitzphone 1TB Schwarz",
-     "price": 1628.0,
+     "price": 1634.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-leica-leitzphone/1tb-schwarz",
      "prices": {
-      "EUR": 1628.0
+      "EUR": 1634.0
      }
     },
     {
@@ -18070,12 +18336,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "OPPO Find X9 Ultra 512GB Schwarz",
-     "price": 1465.0,
+     "price": 1472.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oppo-find-x9-ultra/512gb-schwarz",
      "prices": {
-      "EUR": 1465.0
+      "EUR": 1472.0
      }
     },
     {
@@ -18084,12 +18350,12 @@
      "edition": "global",
      "storage": "16/1024",
      "title": "OPPO Find X9 Ultra 1TB Schwarz",
-     "price": 1740.0,
+     "price": 1746.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oppo-find-x9-ultra/1tb-schwarz",
      "prices": {
-      "EUR": 1740.0
+      "EUR": 1746.0
      }
     },
     {
@@ -18098,12 +18364,12 @@
      "edition": "global",
      "storage": "16/1024",
      "title": "vivo X300 Ultra 1TB Schwarz",
-     "price": 1585.0,
+     "price": 1591.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/vivo-x300-ultra/1tb-schwarz",
      "prices": {
-      "EUR": 1585.0
+      "EUR": 1591.0
      }
     },
     {
@@ -18112,12 +18378,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "vivo X300 Ultra 512GB Gr\u00fcn",
-     "price": 1496.0,
+     "price": 1502.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/vivo-x300-ultra/512gb-gruen",
      "prices": {
-      "EUR": 1496.0
+      "EUR": 1502.0
      }
     },
     {
@@ -18126,12 +18392,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Xiaomi 17T Pro 512GB Schwarz",
-     "price": 719.0,
+     "price": 725.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-17t-pro-de/512gb-schwarz",
      "prices": {
-      "EUR": 719.0
+      "EUR": 725.0
      }
     },
     {
@@ -18154,12 +18420,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Xiaomi 17T 256GB Lila",
-     "price": 532.0,
+     "price": 538.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-17t-de/256gb-lila",
      "prices": {
-      "EUR": 532.0
+      "EUR": 538.0
      }
     },
     {
@@ -18168,12 +18434,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Xiaomi 17T 512GB Schwarz ",
-     "price": 622.0,
+     "price": 628.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-17t-de/512gb-schwarz",
      "prices": {
-      "EUR": 622.0
+      "EUR": 628.0
      }
     },
     {
@@ -18182,12 +18448,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "Motorola Razr 70 Ultra 512GB Lila",
-     "price": 1195.0,
+     "price": 1194.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/motorola-razr-70-ultra/512gb-lila",
      "prices": {
-      "EUR": 1195.0
+      "EUR": 1194.0
      }
     },
     {
@@ -18195,13 +18461,13 @@
      "model_id": "honor-magic-v6",
      "edition": "global",
      "storage": "16/512",
-     "title": "Honor Magic V6 512GB Schwarz",
-     "price": 1508.0,
+     "title": "Honor Magic V6 512GB Wei\u00df",
+     "price": 1513.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/honor-magic-v6/512gb-schwarz",
+     "url": "https://www.gomibo.de/honor-magic-v6/512gb-weiss",
      "prices": {
-      "EUR": 1508.0
+      "EUR": 1513.0
      }
     },
     {
@@ -18224,12 +18490,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Sony Xperia 1 VIII 256GB Silber",
-     "price": 1549.0,
+     "price": 1555.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/sony-xperia-1-viii/256gb-silber",
      "prices": {
-      "EUR": 1549.0
+      "EUR": 1555.0
      }
     },
     {
@@ -18238,12 +18504,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Samsung Galaxy Z Fold 8 256GB Wei\u00df",
-     "price": 1362.0,
+     "price": 1368.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/256gb-weiss",
      "prices": {
-      "EUR": 1362.0
+      "EUR": 1368.0
      }
     },
     {
@@ -18252,12 +18518,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Samsung Galaxy Z Fold 8 512GB Wei\u00df",
-     "price": 1523.0,
+     "price": 1528.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/512gb-weiss",
      "prices": {
-      "EUR": 1523.0
+      "EUR": 1528.0
      }
     },
     {
@@ -18266,12 +18532,12 @@
      "edition": "global",
      "storage": "16/1024",
      "title": "Samsung Galaxy Z Fold 8 1TB Lila",
-     "price": 1722.0,
+     "price": 1728.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-z-fold-8-eu/1tb-lila",
      "prices": {
-      "EUR": 1722.0
+      "EUR": 1728.0
      }
     },
     {
@@ -18280,12 +18546,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Samsung Galaxy Z Flip 8 256GB Schwarz",
-     "price": 897.0,
+     "price": 903.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/256gb-schwarz",
      "prices": {
-      "EUR": 897.0
+      "EUR": 903.0
      }
     },
     {
@@ -18294,12 +18560,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Samsung Galaxy Z Flip 8 512GB Gr\u00fcn",
-     "price": 991.0,
+     "price": 997.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/512gb-gruen",
      "prices": {
-      "EUR": 991.0
+      "EUR": 997.0
      }
     },
     {
@@ -18308,12 +18574,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Samsung Galaxy Z Fold 8 Ultra 256GB Wei\u00df",
-     "price": 1475.0,
+     "price": 1479.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/256gb-weiss",
      "prices": {
-      "EUR": 1475.0
+      "EUR": 1479.0
      }
     },
     {
@@ -18335,13 +18601,13 @@
      "model_id": "samsung-galaxy-z-fold-8-ultra",
      "edition": "global",
      "storage": "12/512",
-     "title": "Samsung Galaxy Z Fold 8 Ultra 512GB Schwarz",
-     "price": 1649.0,
+     "title": "Samsung Galaxy Z Fold 8 Ultra 512GB Wei\u00df",
+     "price": 1801.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/512gb-schwarz",
+     "url": "https://www.gomibo.de/samsung-galaxy-z-fold-8-ultra-eu/512gb-weiss",
      "prices": {
-      "EUR": 1649.0
+      "EUR": 1801.0
      }
     },
     {
@@ -18364,12 +18630,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Google Pixel 11 512GB Schwarz",
-     "price": 889.0,
+     "price": 895.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/google-pixel-11-eu/512gb-schwarz",
      "prices": {
-      "EUR": 889.0
+      "EUR": 895.0
      }
     },
     {
@@ -18378,12 +18644,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Google Pixel 11 256GB Schwarz",
-     "price": 730.0,
+     "price": 736.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/google-pixel-11-eu/256gb-schwarz",
      "prices": {
-      "EUR": 730.0
+      "EUR": 736.0
      }
     },
     {
@@ -18392,12 +18658,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Google Pixel 11 Pro 256GB Gr\u00fcn",
-     "price": 903.0,
+     "price": 909.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/google-pixel-11-pro-eu/256gb-gruen",
      "prices": {
-      "EUR": 903.0
+      "EUR": 909.0
      }
     },
     {
@@ -18406,12 +18672,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "Google Pixel 11 Pro 512GB Schwarz ",
-     "price": 1056.0,
+     "price": 1062.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/google-pixel-11-pro-eu/512gb-schwarz",
      "prices": {
-      "EUR": 1056.0
+      "EUR": 1062.0
      }
     },
     {
@@ -18420,12 +18686,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Google Pixel 11 Pro XL 256GB Hellgr\u00fcn",
-     "price": 1046.0,
+     "price": 1052.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/google-pixel-11-pro-xl-eu/256gb-hellgrun",
      "prices": {
-      "EUR": 1046.0
+      "EUR": 1052.0
      }
     },
     {
@@ -18434,12 +18700,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "Google Pixel 11 Pro XL 512GB Schwarz",
-     "price": 1172.0,
+     "price": 1178.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/google-pixel-11-pro-xl-eu/512gb-schwarz",
      "prices": {
-      "EUR": 1172.0
+      "EUR": 1178.0
      }
     },
     {
@@ -18462,12 +18728,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "POCO F9 Pro 512GB Wei\u00df",
-     "price": 710.0,
+     "price": 716.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/poco-f9-pro/512gb-weiss",
      "prices": {
-      "EUR": 710.0
+      "EUR": 716.0
      }
     },
     {
@@ -18475,13 +18741,13 @@
      "model_id": "redmi-k100-pro-max",
      "edition": "global",
      "storage": "12/256",
-     "title": "POCO F9 Ultra 256GB Schwarz",
-     "price": 766.0,
+     "title": "POCO F9 Ultra 256GB Rot",
+     "price": 770.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/poco-f9-ultra/256gb-schwarz",
+     "url": "https://www.gomibo.de/poco-f9-ultra/256gb-rot",
      "prices": {
-      "EUR": 766.0
+      "EUR": 770.0
      }
     },
     {
@@ -18490,12 +18756,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "POCO F9 Ultra 512GB Rot",
-     "price": 982.0,
+     "price": 988.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/poco-f9-ultra/512gb-rot",
      "prices": {
-      "EUR": 982.0
+      "EUR": 988.0
      }
     },
     {
@@ -18504,12 +18770,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Apple iPhone 18 Pro Max 256GB Rot",
-     "price": 1505.0,
+     "price": 1515.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/apple-iphone-18-pro-max-eu/256gb-rot",
      "prices": {
-      "EUR": 1505.0
+      "EUR": 1515.0
      }
     },
     {
@@ -18518,12 +18784,12 @@
      "edition": "global",
      "storage": "12/1024",
      "title": "Apple iPhone 18 Pro Max 1TB Blau",
-     "price": 2266.0,
+     "price": 2272.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/apple-iphone-18-pro-max-eu/1tb-blau",
      "prices": {
-      "EUR": 2266.0
+      "EUR": 2272.0
      }
     },
     {
@@ -18546,12 +18812,12 @@
      "edition": "global",
      "storage": "12/2048",
      "title": "Apple iPhone 18 Pro Max 2TB Silber",
-     "price": 2766.0,
+     "price": 2772.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/apple-iphone-18-pro-max-eu/2tb-silber",
      "prices": {
-      "EUR": 2766.0
+      "EUR": 2772.0
      }
     },
     {
@@ -18574,12 +18840,12 @@
      "edition": "global",
      "storage": "12/2048",
      "title": "Apple iPhone Duo 2TB Blau",
-     "price": 3793.0,
+     "price": 3799.0,
      "currency": "EUR",
      "available": false,
      "url": "https://www.gomibo.de/apple-iphone-duo-eu/2tb-blau",
      "prices": {
-      "EUR": 3793.0
+      "EUR": 3799.0
      }
     },
     {
@@ -18588,12 +18854,12 @@
      "edition": "global",
      "storage": "12/1024",
      "title": "Apple iPhone Duo 1TB Wei\u00df",
-     "price": 3038.0,
+     "price": 3044.0,
      "currency": "EUR",
      "available": false,
      "url": "https://www.gomibo.de/apple-iphone-duo-eu/1tb-weiss",
      "prices": {
-      "EUR": 3038.0
+      "EUR": 3044.0
      }
     },
     {
@@ -18602,12 +18868,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Apple iPhone Duo 512GB Blau",
-     "price": 2546.0,
+     "price": 2549.0,
      "currency": "EUR",
      "available": false,
      "url": "https://www.gomibo.de/apple-iphone-duo-eu/512gb-blau",
      "prices": {
-      "EUR": 2546.0
+      "EUR": 2549.0
      }
     },
     {
@@ -18615,13 +18881,13 @@
      "model_id": "apple-iphone-18-pro",
      "edition": "global",
      "storage": "12/256",
-     "title": "Apple iPhone 18 Pro 256GB Schwarz",
-     "price": 1391.0,
+     "title": "Apple iPhone 18 Pro 256GB Rot",
+     "price": 1418.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/apple-iphone-18-pro-eu/256gb-schwarz",
+     "url": "https://www.gomibo.de/apple-iphone-18-pro-eu/256gb-rot",
      "prices": {
-      "EUR": 1391.0
+      "EUR": 1418.0
      }
     },
     {
@@ -18630,12 +18896,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Apple iPhone 18 Pro 512GB Schwarz",
-     "price": 1619.0,
+     "price": 1625.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/apple-iphone-18-pro-eu/512gb-schwarz",
      "prices": {
-      "EUR": 1619.0
+      "EUR": 1625.0
      }
     },
     {
@@ -18658,12 +18924,12 @@
      "edition": "global",
      "storage": "12/2048",
      "title": "Apple iPhone 18 Pro 2TB Silber",
-     "price": 2555.0,
+     "price": 2561.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/apple-iphone-18-pro-eu/2tb-silber",
      "prices": {
-      "EUR": 2555.0
+      "EUR": 2561.0
      }
     },
     {
@@ -18672,12 +18938,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "vivo X Fold6 12GB/512GB Blau",
-     "price": 1909.0,
+     "price": 1915.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/vivo-x-fold6/512gb-blau",
      "prices": {
-      "EUR": 1909.0
+      "EUR": 1915.0
      }
     },
     {
@@ -18686,12 +18952,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Xiaomi 18 Pro 256GB Schwarz",
-     "price": 1393.0,
+     "price": 1399.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-18-pro-de/256gb-schwarz",
      "prices": {
-      "EUR": 1393.0
+      "EUR": 1399.0
      }
     },
     {
@@ -18700,12 +18966,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Xiaomi 18 Pro 512GB Rot",
-     "price": 1593.0,
+     "price": 1599.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-18-pro-de/512gb-rot",
      "prices": {
-      "EUR": 1593.0
+      "EUR": 1599.0
      }
     },
     {
@@ -18714,12 +18980,12 @@
      "edition": "global",
      "storage": "16/512",
      "title": "OPPO Find X10 Pro Max 16GB/512GB Grau",
-     "price": 1484.0,
+     "price": 1490.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oppo-find-x10-pro-max-16gb/512gb-grau",
      "prices": {
-      "EUR": 1484.0
+      "EUR": 1490.0
      }
     },
     {
@@ -18812,12 +19078,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Xiaomi 18 Pro Max 256GB Schwarz",
-     "price": 1593.0,
+     "price": 1599.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-18-pro-max-de/256gb-schwarz",
      "prices": {
-      "EUR": 1593.0
+      "EUR": 1599.0
      }
     },
     {
@@ -18826,12 +19092,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "Xiaomi 18 Pro Max 512GB Schwarz",
-     "price": 1793.0,
+     "price": 1799.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/xiaomi-18-pro-max-de/512gb-schwarz",
      "prices": {
-      "EUR": 1793.0
+      "EUR": 1799.0
      }
     },
     {
@@ -18840,12 +19106,12 @@
      "edition": "global",
      "storage": "12/512",
      "title": "OPPO Find X10 Pro Max 12GB/512GB Wei\u00df",
-     "price": 1491.0,
+     "price": 1497.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/oppo-find-x10-pro-max-12gb/512gb-weiss",
      "prices": {
-      "EUR": 1491.0
+      "EUR": 1497.0
      }
     },
     {

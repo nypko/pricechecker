@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T08:39:02Z",
+ "updated": "2026-12-20T15:35:11Z",
  "stores": {
   "wonda": {
-   "checked": "2026-12-20T08:39:02Z",
+   "checked": "2026-12-20T15:35:11Z",
    "ok": true,
    "offers": [
     {
@@ -3238,7 +3238,7 @@
    ]
   },
   "mobilemarvel": {
-   "checked": "2026-12-20T08:39:02Z",
+   "checked": "2026-12-20T15:35:11Z",
    "ok": true,
    "offers": [
     {
@@ -6729,7 +6729,7 @@
    ]
   },
   "averagedad": {
-   "checked": "2026-12-20T08:39:02Z",
+   "checked": "2026-12-20T15:35:11Z",
    "ok": true,
    "offers": [
     {
@@ -9404,7 +9404,7 @@
    ]
   },
   "aduk": {
-   "checked": "2026-12-20T08:39:02Z",
+   "checked": "2026-12-20T15:35:11Z",
    "ok": true,
    "offers": [
     {
@@ -11804,7 +11804,7 @@
    ]
   },
   "tradingshenzhen": {
-   "checked": "2026-12-20T08:39:02Z",
+   "checked": "2026-12-20T15:35:11Z",
    "ok": true,
    "offers": [
     {
@@ -13770,12 +13770,12 @@
    ]
   },
   "tradingshenzhen_eu": {
-   "checked": "2026-12-20T08:39:02Z",
+   "checked": "2026-12-20T15:35:11Z",
    "ok": true,
    "offers": []
   },
   "giztop": {
-   "checked": "2026-12-20T08:39:02Z",
+   "checked": "2026-12-20T15:35:11Z",
    "ok": true,
    "offers": [
     {
@@ -14018,150 +14018,31 @@
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-8-pro-air",
+     "model_id": "oppo-find-n5",
      "edition": "china",
-     "storage": "12/512",
-     "title": "Honor Magic 8 Pro Air",
-     "price": 729.0,
+     "storage": "base",
+     "title": "OPPO Find N5",
+     "price": 1399.0,
      "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-8-pro-air.html",
+     "available": false,
+     "url": "https://www.giztop.com/oppo-find-n5.html",
      "prices": {
-      "USD": 729.0,
-      "EUR": 664.99,
-      "GBP": 560.38,
-      "AUD": 1159.11
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
      }
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-8-pro-air",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Honor Magic 8 Pro Air",
-     "price": 759.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-8-pro-air.html",
-     "prices": {
-      "USD": 759.0,
-      "EUR": 692.36,
-      "GBP": 583.44,
-      "AUD": 1206.81
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-8-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Honor Magic 8 Pro-White-12GB - 512GB",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-8-pro-white-12gb-512gb.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-8-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Honor Magic 8 Pro",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-8-pro.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-8-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Honor Magic 8 Pro",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-8-pro.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-8-pro",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Honor Magic 8 Pro",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-8-pro.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-8",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Honor Magic 8",
-     "price": 759.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-8.html",
-     "prices": {
-      "USD": 759.0,
-      "EUR": 692.36,
-      "GBP": 583.44,
-      "AUD": 1206.81
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-9-pro-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Honor Magic 9 Pro Max",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-9-pro-max.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-9-pro-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Honor Magic 9 Pro Max",
+     "model_id": "oppo-find-n5",
+     "edition": "global",
+     "storage": "base",
+     "title": "OPPO Find N5 Global Edition",
      "price": 1199.0,
      "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-9-pro-max.html",
+     "available": false,
+     "url": "https://www.giztop.com/oppo-find-n5-global-edition.html",
      "prices": {
       "USD": 1199.0,
       "EUR": 1093.73,
@@ -14171,48 +14052,65 @@
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-9-pro-max",
+     "model_id": "oppo-find-n5",
+     "edition": "global",
+     "storage": "16/512",
+     "title": "OPPO Find N5 Global Edition-Black-16GB - 512GB",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-n5-global-edition-black-16gb-512gb.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-80-ultra",
      "edition": "china",
      "storage": "16/512",
-     "title": "Honor Magic 9 Pro Max",
-     "price": 1299.0,
+     "title": "Huawei Pura 80 Ultra",
+     "price": 1999.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/honor-magic-9-pro-max.html",
+     "url": "https://www.giztop.com/huawei-pura-80-ultra.html",
      "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
+      "USD": 1999.0,
+      "EUR": 1823.49,
+      "GBP": 1536.63,
+      "AUD": 3178.41
      }
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-9-pro-max",
+     "model_id": "huawei-pura-80-ultra",
      "edition": "china",
      "storage": "16/1024",
-     "title": "Honor Magic 9 Pro Max",
-     "price": 1499.0,
+     "title": "Huawei Pura 80 Ultra",
+     "price": 2199.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/honor-magic-9-pro-max.html",
+     "url": "https://www.giztop.com/huawei-pura-80-ultra.html",
      "prices": {
-      "USD": 1499.0,
-      "EUR": 1367.39,
-      "GBP": 1152.28,
-      "AUD": 2383.41
+      "USD": 2199.0,
+      "EUR": 2005.93,
+      "GBP": 1690.37,
+      "AUD": 3496.41
      }
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-9-super",
+     "model_id": "xiaomi-mix-flip-2",
      "edition": "china",
      "storage": "12/256",
-     "title": "Honor Magic 9 Super Power Edition",
+     "title": "Xiaomi Mix Flip 2",
      "price": 799.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/honor-magic-9-super-power-edition.html",
+     "url": "https://www.giztop.com/xiaomi-mix-flip-2.html",
      "prices": {
       "USD": 799.0,
       "EUR": 728.85,
@@ -14222,104 +14120,36 @@
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-9-super",
+     "model_id": "xiaomi-mix-flip-2",
      "edition": "china",
      "storage": "12/512",
-     "title": "Honor Magic 9 Super Power Edition",
-     "price": 899.0,
+     "title": "Xiaomi Mix Flip 2",
+     "price": 1099.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/honor-magic-9-super-power-edition.html",
+     "url": "https://www.giztop.com/xiaomi-mix-flip-2.html",
      "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
      }
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-9-super",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Honor Magic 9 Super Power Edition",
-     "price": 1139.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-9-super-power-edition.html",
-     "prices": {
-      "USD": 1139.0,
-      "EUR": 1039.0,
-      "GBP": 875.55,
-      "AUD": 1811.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-9",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Honor Magic 9",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-9.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-9",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Honor Magic 9",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-9.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-9",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Honor Magic 9",
-     "price": 1139.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-9.html",
-     "prices": {
-      "USD": 1139.0,
-      "EUR": 1039.0,
-      "GBP": 875.55,
-      "AUD": 1811.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-9",
+     "model_id": "xiaomi-mix-flip-2",
      "edition": "china",
      "storage": "16/1024",
-     "title": "Honor Magic 9",
-     "price": 1299.0,
+     "title": "Xiaomi Mix Flip 2",
+     "price": 1199.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/honor-magic-9.html",
+     "url": "https://www.giztop.com/xiaomi-mix-flip-2.html",
      "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
      }
     },
     {
@@ -14375,762 +14205,48 @@
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-v6",
+     "model_id": "xiaomi-17",
      "edition": "china",
      "storage": "12/256",
-     "title": "Honor Magic V6",
-     "price": 1499.0,
+     "title": "Xiaomi 17",
+     "price": 849.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/honor-magic-v6.html",
+     "url": "https://www.giztop.com/xiaomi-17-phone.html",
      "prices": {
-      "USD": 1499.0,
-      "EUR": 1367.39,
-      "GBP": 1152.28,
-      "AUD": 2383.41
+      "USD": 849.0,
+      "EUR": 774.46,
+      "GBP": 652.63,
+      "AUD": 1349.91
      }
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-v6",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Honor Magic V6",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-v6.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-magic-v6",
+     "model_id": "xiaomi-17",
      "edition": "china",
      "storage": "16/512",
-     "title": "Honor Magic V6",
-     "price": 1799.0,
+     "title": "Xiaomi 17",
+     "price": 949.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/honor-magic-v6.html",
+     "url": "https://www.giztop.com/xiaomi-17-phone.html",
      "prices": {
-      "USD": 1799.0,
-      "EUR": 1641.05,
-      "GBP": 1382.89,
-      "AUD": 2860.41
+      "USD": 949.0,
+      "EUR": 865.68,
+      "GBP": 729.5,
+      "AUD": 1508.91
      }
     },
     {
      "store": "giztop",
-     "model_id": "honor-magic-v6",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Honor Magic V6",
-     "price": 1999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-magic-v6.html",
-     "prices": {
-      "USD": 1999.0,
-      "EUR": 1823.49,
-      "GBP": 1536.63,
-      "AUD": 3178.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-robot-phone",
+     "model_id": "xiaomi-17",
      "edition": "china",
      "storage": "12/512",
-     "title": "Honor Robot Phone-Grey-12GB - 512GB",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-robot-phone-grey-12gb-512gb.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "honor-robot-phone",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Honor Robot Phone",
-     "price": 2199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/honor-robot-phone.html",
-     "prices": {
-      "USD": 2199.0,
-      "EUR": 2005.93,
-      "GBP": 1690.37,
-      "AUD": 3496.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80-pro-max",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Mate 80 Pro Max",
-     "price": 1499.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80-pro-max.html",
-     "prices": {
-      "USD": 1499.0,
-      "EUR": 1367.39,
-      "GBP": 1152.28,
-      "AUD": 2383.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80-pro-max",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Huawei Mate 80 Pro Max",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80-pro-max.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Huawei Mate 80 Pro-White-12GB - 256GB  (Brand New, Clearance, 20% off, )",
-     "price": 799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80-pro-white-12gb-256gb.html",
-     "prices": {
-      "USD": 799.0,
-      "EUR": 728.85,
-      "GBP": 614.19,
-      "AUD": 1270.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Huawei Mate 80 Pro",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80-pro.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Mate 80 Pro",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80-pro.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80-pro",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Huawei Mate 80 Pro",
-     "price": 1459.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80-pro.html",
-     "prices": {
-      "USD": 1459.0,
-      "EUR": 1330.9,
-      "GBP": 1121.53,
-      "AUD": 2319.81
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Huawei Mate 80",
-     "price": 939.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80.html",
-     "prices": {
-      "USD": 939.0,
-      "EUR": 856.56,
-      "GBP": 721.81,
-      "AUD": 1493.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Mate 80",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-80",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Huawei Mate 80",
-     "price": 839.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-80.html",
-     "prices": {
-      "USD": 839.0,
-      "EUR": 765.34,
-      "GBP": 644.94,
-      "AUD": 1334.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-90-pro-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Huawei Mate 90 Pro Max",
-     "price": 1599.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-90-pro-max.html",
-     "prices": {
-      "USD": 1599.0,
-      "EUR": 1458.61,
-      "GBP": 1229.15,
-      "AUD": 2542.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-90-pro-max",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Mate 90 Pro Max",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-90-pro-max.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-90-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Huawei Mate 90 Pro",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-90-pro.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-90-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Huawei Mate 90 Pro",
-     "price": 1499.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-90-pro.html",
-     "prices": {
-      "USD": 1499.0,
-      "EUR": 1367.39,
-      "GBP": 1152.28,
-      "AUD": 2383.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-90-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Mate 90 Pro",
-     "price": 1599.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-90-pro.html",
-     "prices": {
-      "USD": 1599.0,
-      "EUR": 1458.61,
-      "GBP": 1229.15,
-      "AUD": 2542.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-90-pro",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Huawei Mate 90 Pro",
-     "price": 1899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-90-pro.html",
-     "prices": {
-      "USD": 1899.0,
-      "EUR": 1732.27,
-      "GBP": 1459.76,
-      "AUD": 3019.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-90-rs",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Mate 90 RS",
-     "price": 2999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-90-rs.html",
-     "prices": {
-      "USD": 2999.0,
-      "EUR": 2735.69,
-      "GBP": 2305.33,
-      "AUD": 4768.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-90-rs",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Huawei Mate 90 RS",
-     "price": 3499.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-90-rs.html",
-     "prices": {
-      "USD": 3499.0,
-      "EUR": 3191.79,
-      "GBP": 2689.68,
-      "AUD": 5563.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-x7",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Huawei Mate X7",
-     "price": 2999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-x7.html",
-     "prices": {
-      "USD": 2999.0,
-      "EUR": 2735.69,
-      "GBP": 2305.33,
-      "AUD": 4768.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-xt-2-ultimate-design",
-     "edition": "china",
-     "storage": "16/256",
-     "title": "Huawei Mate XT 2 Ultimate Design",
-     "price": 3999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-xt-2-ultimate-design.html",
-     "prices": {
-      "USD": 3999.0,
-      "EUR": 3647.89,
-      "GBP": 3074.03,
-      "AUD": 6358.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-xt-2-ultimate-design",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Mate XT 2 Ultimate Design",
-     "price": 4599.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-xt-2-ultimate-design.html",
-     "prices": {
-      "USD": 4599.0,
-      "EUR": 4195.21,
-      "GBP": 3535.25,
-      "AUD": 7312.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-mate-xt-2-ultimate-design",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Huawei Mate XT 2 Ultimate Design",
-     "price": 4999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-mate-xt-2-ultimate-design.html",
-     "prices": {
-      "USD": 4999.0,
-      "EUR": 4560.09,
-      "GBP": 3842.73,
-      "AUD": 7948.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-80-ultra",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Pura 80 Ultra",
-     "price": 1999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-80-ultra.html",
-     "prices": {
-      "USD": 1999.0,
-      "EUR": 1823.49,
-      "GBP": 1536.63,
-      "AUD": 3178.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-80-ultra",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Huawei Pura 80 Ultra",
-     "price": 2199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-80-ultra.html",
-     "prices": {
-      "USD": 2199.0,
-      "EUR": 2005.93,
-      "GBP": 1690.37,
-      "AUD": 3496.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90-pro-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Huawei Pura 90 Pro Max",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90-pro-max.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90-pro-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Huawei Pura 90 Pro Max",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90-pro-max.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90-pro-max",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Pura 90 Pro Max",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90-pro-max.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90-pro-max",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Huawei Pura 90 Pro Max",
-     "price": 1349.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90-pro-max.html",
-     "prices": {
-      "USD": 1349.0,
-      "EUR": 1230.56,
-      "GBP": 1036.98,
-      "AUD": 2144.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Huawei Pura 90 Pro",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90-pro.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Huawei Pura 90 Pro",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90-pro.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Huawei Pura 90 Pro",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90-pro.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Huawei Pura 90",
-     "price": 859.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90.html",
-     "prices": {
-      "USD": 859.0,
-      "EUR": 783.58,
-      "GBP": 660.31,
-      "AUD": 1365.81
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-90",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Huawei Pura 90",
-     "price": 959.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-90.html",
-     "prices": {
-      "USD": 959.0,
-      "EUR": 874.8,
-      "GBP": 737.18,
-      "AUD": 1524.81
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-x-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "HUAWEI Pura X Max",
-     "price": 1999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-x-max.html",
-     "prices": {
-      "USD": 1999.0,
-      "EUR": 1823.49,
-      "GBP": 1536.63,
-      "AUD": 3178.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-x-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "HUAWEI Pura X Max",
-     "price": 2349.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-x-max.html",
-     "prices": {
-      "USD": 2349.0,
-      "EUR": 2142.76,
-      "GBP": 1805.68,
-      "AUD": 3734.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-x-view",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "HUAWEI Pura X View",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-x-view.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-x-view",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "HUAWEI Pura X View",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-x-view.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "huawei-pura-x-view",
-     "edition": "china",
-     "storage": "12/1024",
-     "title": "HUAWEI Pura X View",
-     "price": 1599.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/huawei-pura-x-view.html",
-     "prices": {
-      "USD": 1599.0,
-      "EUR": 1458.61,
-      "GBP": 1229.15,
-      "AUD": 2542.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "iqoo-15",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "iQOO 15-Black-12GB - 256GB",
-     "price": 739.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/iqoo-15-black-12gb-256gb.html",
-     "prices": {
-      "USD": 739.0,
-      "EUR": 674.12,
-      "GBP": 568.07,
-      "AUD": 1175.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "iqoo-15-ultra",
-     "edition": "china",
-     "storage": "16/256",
-     "title": "iQOO 15 Ultra",
+     "title": "Xiaomi 17",
      "price": 899.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/iqoo-15-ultra.html",
+     "url": "https://www.giztop.com/xiaomi-17-phone.html",
      "prices": {
       "USD": 899.0,
       "EUR": 820.07,
@@ -15140,31 +14256,48 @@
     },
     {
      "store": "giztop",
-     "model_id": "iqoo-15-ultra",
+     "model_id": "vivo-x300-pro",
      "edition": "china",
-     "storage": "16/512",
-     "title": "iQOO 15 Ultra",
-     "price": 969.0,
+     "storage": "12/256",
+     "title": "Vivo X300 Pro",
+     "price": 849.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/iqoo-15-ultra.html",
+     "url": "https://www.giztop.com/vivo-x300-pro.html",
      "prices": {
-      "USD": 969.0,
-      "EUR": 883.92,
-      "GBP": 744.87,
-      "AUD": 1540.71
+      "USD": 849.0,
+      "EUR": 774.46,
+      "GBP": 652.63,
+      "AUD": 1349.91
      }
     },
     {
      "store": "giztop",
-     "model_id": "iqoo-15-ultra",
+     "model_id": "vivo-x300-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Vivo X300 Pro",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300-pro.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300-pro",
      "edition": "china",
      "storage": "16/1024",
-     "title": "iQOO 15 Ultra",
+     "title": "Vivo X300 Pro",
      "price": 1099.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/iqoo-15-ultra.html",
+     "url": "https://www.giztop.com/vivo-x300-pro.html",
      "prices": {
       "USD": 1099.0,
       "EUR": 1002.51,
@@ -15174,19 +14307,19 @@
     },
     {
      "store": "giztop",
-     "model_id": "iqoo-15-ultra",
+     "model_id": "iqoo-15",
      "edition": "china",
-     "storage": "24/1024",
-     "title": "iQOO 15 Ultra",
-     "price": 1399.0,
+     "storage": "12/256",
+     "title": "vivo iQOO 15",
+     "price": 739.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/iqoo-15-ultra.html",
+     "url": "https://www.giztop.com/iqoo-15.html",
      "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
+      "USD": 739.0,
+      "EUR": 674.12,
+      "GBP": 568.07,
+      "AUD": 1175.01
      }
     },
     {
@@ -15259,6 +14392,1808 @@
     },
     {
      "store": "giztop",
+     "model_id": "xiaomi-17-ultra",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Xiaomi 17 Ultra",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-ultra.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-ultra",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 17 Ultra",
+     "price": 1119.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-ultra.html",
+     "prices": {
+      "USD": 1119.0,
+      "EUR": 1020.75,
+      "GBP": 860.18,
+      "AUD": 1779.21
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-ultra",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Xiaomi 17 Ultra",
+     "price": 1219.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-ultra.html",
+     "prices": {
+      "USD": 1219.0,
+      "EUR": 1111.97,
+      "GBP": 937.05,
+      "AUD": 1938.21
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "redmi-k90-pro-max",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Redmi K90 Pro Max",
+     "price": 699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/redmi-k90-pro-max.html",
+     "prices": {
+      "USD": 699.0,
+      "EUR": 637.63,
+      "GBP": 537.32,
+      "AUD": 1111.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "redmi-k90-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Redmi K90 Pro Max",
+     "price": 799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/redmi-k90-pro-max.html",
+     "prices": {
+      "USD": 799.0,
+      "EUR": 728.85,
+      "GBP": 614.19,
+      "AUD": 1270.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15",
+     "edition": "global",
+     "storage": "12/256",
+     "title": "OnePlus 15 Global",
+     "price": 799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15.html",
+     "prices": {
+      "USD": 799.0,
+      "EUR": 728.85,
+      "GBP": 614.19,
+      "AUD": 1270.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15",
+     "edition": "global",
+     "storage": "16/512",
+     "title": "OnePlus 15 Global",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15",
+     "edition": "global",
+     "storage": "16/1024",
+     "title": "OnePlus 15 Global",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15",
+     "edition": "global",
+     "storage": "16/256",
+     "title": "OnePlus 15 Global",
+     "price": 849.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15.html",
+     "prices": {
+      "USD": 849.0,
+      "EUR": 774.46,
+      "GBP": 652.63,
+      "AUD": 1349.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15",
+     "edition": "global",
+     "storage": "12/512",
+     "title": "OnePlus 15 Global",
+     "price": 839.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15.html",
+     "prices": {
+      "USD": 839.0,
+      "EUR": 765.34,
+      "GBP": 644.94,
+      "AUD": 1334.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OPPO Find X9",
+     "price": 699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9.html",
+     "prices": {
+      "USD": 699.0,
+      "EUR": 637.63,
+      "GBP": 537.32,
+      "AUD": 1111.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OPPO Find X9",
+     "price": 849.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9.html",
+     "prices": {
+      "USD": 849.0,
+      "EUR": 774.46,
+      "GBP": 652.63,
+      "AUD": 1349.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OPPO Find X9",
+     "price": 939.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9.html",
+     "prices": {
+      "USD": 939.0,
+      "EUR": 856.56,
+      "GBP": 721.81,
+      "AUD": 1493.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9",
+     "edition": "china",
+     "storage": "16/256",
+     "title": "OPPO Find X9",
+     "price": 759.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9.html",
+     "prices": {
+      "USD": 759.0,
+      "EUR": 692.36,
+      "GBP": 583.44,
+      "AUD": 1206.81
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "OPPO Find X9",
+     "price": 799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9.html",
+     "prices": {
+      "USD": 799.0,
+      "EUR": 728.85,
+      "GBP": 614.19,
+      "AUD": 1270.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Xiaomi 17 Pro",
+     "price": 869.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-pro.html",
+     "prices": {
+      "USD": 869.0,
+      "EUR": 792.7,
+      "GBP": 668.0,
+      "AUD": 1381.71
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 17 Pro",
+     "price": 1039.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-pro.html",
+     "prices": {
+      "USD": 1039.0,
+      "EUR": 947.78,
+      "GBP": 798.68,
+      "AUD": 1652.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Xiaomi 17 Pro",
+     "price": 1119.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-pro.html",
+     "prices": {
+      "USD": 1119.0,
+      "EUR": 1020.75,
+      "GBP": 860.18,
+      "AUD": 1779.21
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Xiaomi 17 Pro",
+     "price": 849.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-pro.html",
+     "prices": {
+      "USD": 849.0,
+      "EUR": 774.46,
+      "GBP": 652.63,
+      "AUD": 1349.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OPPO Find X9 Pro",
+     "price": 879.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-pro.html",
+     "prices": {
+      "USD": 879.0,
+      "EUR": 801.82,
+      "GBP": 675.69,
+      "AUD": 1397.61
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OPPO Find X9 Pro",
+     "price": 1019.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-pro.html",
+     "prices": {
+      "USD": 1019.0,
+      "EUR": 929.53,
+      "GBP": 783.31,
+      "AUD": 1620.21
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OPPO Find X9 Pro",
+     "price": 1079.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-pro.html",
+     "prices": {
+      "USD": 1079.0,
+      "EUR": 984.26,
+      "GBP": 829.43,
+      "AUD": 1715.61
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "OPPO Find X9 Pro",
+     "price": 939.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-pro.html",
+     "prices": {
+      "USD": 939.0,
+      "EUR": 856.56,
+      "GBP": 721.81,
+      "AUD": 1493.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Vivo X300",
+     "price": 699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300.html",
+     "prices": {
+      "USD": 699.0,
+      "EUR": 637.63,
+      "GBP": 537.32,
+      "AUD": 1111.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Vivo X300",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Vivo X300",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "16/256",
+     "title": "Vivo X300",
+     "price": 799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300.html",
+     "prices": {
+      "USD": 799.0,
+      "EUR": 728.85,
+      "GBP": 614.19,
+      "AUD": 1270.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Vivo X300",
+     "price": 849.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300.html",
+     "prices": {
+      "USD": 849.0,
+      "EUR": 774.46,
+      "GBP": 652.63,
+      "AUD": 1349.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 17 Pro Max",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-pro-max.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-pro-max",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Xiaomi 17 Pro Max",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-pro-max.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Xiaomi 17 Pro Max",
+     "price": 1049.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-pro-max.html",
+     "prices": {
+      "USD": 1049.0,
+      "EUR": 956.9,
+      "GBP": 806.37,
+      "AUD": 1667.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-pro-max",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Xiaomi 17 Pro Max",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-pro-max.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OnePlus 15-Black-12GB - 256GB",
+     "price": 799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15-black-12gb-256gb.html",
+     "prices": {
+      "USD": 799.0,
+      "EUR": 728.85,
+      "GBP": 614.19,
+      "AUD": 1270.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "realme-gt-8-pro",
+     "edition": "china",
+     "storage": "base",
+     "title": "Realme GT 8 Pro",
+     "price": 659.0,
+     "currency": "USD",
+     "available": false,
+     "url": "https://www.giztop.com/realme-gt-8-pro.html",
+     "prices": {
+      "USD": 659.0,
+      "EUR": 601.14,
+      "GBP": 506.57,
+      "AUD": 1047.81
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-8",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Honor Magic 8",
+     "price": 759.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-8.html",
+     "prices": {
+      "USD": 759.0,
+      "EUR": 692.36,
+      "GBP": 583.44,
+      "AUD": 1206.81
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-8-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Honor Magic 8 Pro",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-8-pro.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-8-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Honor Magic 8 Pro",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-8-pro.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-8-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Honor Magic 8 Pro",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-8-pro.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-8-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Honor Magic 8 Pro",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-8-pro.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "realme-gt-8-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Realme GT 8 Pro-Blue-12GB - 256GB",
+     "price": 679.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/realme-gt-8-pro-blue-12gb-256gb.html",
+     "prices": {
+      "USD": 679.0,
+      "EUR": 619.38,
+      "GBP": 521.95,
+      "AUD": 1079.61
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OnePlus 15-Titanium-16GB - 1TB",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15-titanium-16gb-1tb.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Huawei Mate 80",
+     "price": 939.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80.html",
+     "prices": {
+      "USD": 939.0,
+      "EUR": 856.56,
+      "GBP": 721.81,
+      "AUD": 1493.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Mate 80",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Huawei Mate 80",
+     "price": 839.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80.html",
+     "prices": {
+      "USD": 839.0,
+      "EUR": 765.34,
+      "GBP": 644.94,
+      "AUD": 1334.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Huawei Mate 80 Pro",
+     "price": 799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80-pro.html",
+     "prices": {
+      "USD": 799.0,
+      "EUR": 728.85,
+      "GBP": 614.19,
+      "AUD": 1270.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Huawei Mate 80 Pro",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80-pro.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Mate 80 Pro",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80-pro.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Huawei Mate 80 Pro",
+     "price": 1459.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80-pro.html",
+     "prices": {
+      "USD": 1459.0,
+      "EUR": 1330.9,
+      "GBP": 1121.53,
+      "AUD": 2319.81
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Mate 80 Pro Max",
+     "price": 1499.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80-pro-max.html",
+     "prices": {
+      "USD": 1499.0,
+      "EUR": 1367.39,
+      "GBP": 1152.28,
+      "AUD": 2383.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-80-pro-max",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Huawei Mate 80 Pro Max",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-80-pro-max.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-x7",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Huawei Mate X7",
+     "price": 2999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-x7.html",
+     "prices": {
+      "USD": 2999.0,
+      "EUR": 2735.69,
+      "GBP": 2305.33,
+      "AUD": 4768.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-ultra-leica-edition",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 17 Ultra By Leica",
+     "price": 1249.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-ultra-leica.html",
+     "prices": {
+      "USD": 1249.0,
+      "EUR": 1139.34,
+      "GBP": 960.11,
+      "AUD": 1985.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-ultra-leica-edition",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Xiaomi 17 Ultra By Leica",
+     "price": 1399.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-ultra-leica.html",
+     "prices": {
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-8-pro-air",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Honor Magic 8 Pro Air",
+     "price": 729.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-8-pro-air.html",
+     "prices": {
+      "USD": 729.0,
+      "EUR": 664.99,
+      "GBP": 560.38,
+      "AUD": 1159.11
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-8-pro-air",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Honor Magic 8 Pro Air",
+     "price": 759.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-8-pro-air.html",
+     "prices": {
+      "USD": 759.0,
+      "EUR": 692.36,
+      "GBP": 583.44,
+      "AUD": 1206.81
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "iqoo-15-ultra",
+     "edition": "china",
+     "storage": "16/256",
+     "title": "iQOO 15 Ultra",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/iqoo-15-ultra.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "iqoo-15-ultra",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "iQOO 15 Ultra",
+     "price": 969.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/iqoo-15-ultra.html",
+     "prices": {
+      "USD": 969.0,
+      "EUR": 883.92,
+      "GBP": 744.87,
+      "AUD": 1540.71
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "iqoo-15-ultra",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "iQOO 15 Ultra",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/iqoo-15-ultra.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "iqoo-15-ultra",
+     "edition": "china",
+     "storage": "24/1024",
+     "title": "iQOO 15 Ultra",
+     "price": 1399.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/iqoo-15-ultra.html",
+     "prices": {
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300-ultra",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Vivo X300 Ultra",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300-ultra.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300-ultra",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Vivo X300 Ultra",
+     "price": 1329.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300-ultra.html",
+     "prices": {
+      "USD": 1329.0,
+      "EUR": 1212.31,
+      "GBP": 1021.6,
+      "AUD": 2113.11
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300-ultra",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Vivo X300 Ultra",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300-ultra.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300-ultra",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Vivo X300 Ultra",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300-ultra.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-n6",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OPPO Find N6",
+     "price": 1399.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-n6.html",
+     "prices": {
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-n6",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OPPO Find N6",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-n6.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-n6",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OPPO Find N6",
+     "price": 1899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-n6.html",
+     "prices": {
+      "USD": 1899.0,
+      "EUR": 1732.27,
+      "GBP": 1459.76,
+      "AUD": 3019.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15t",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OnePlus 15T",
+     "price": 699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15t.html",
+     "prices": {
+      "USD": 699.0,
+      "EUR": 637.63,
+      "GBP": 537.32,
+      "AUD": 1111.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15t",
+     "edition": "china",
+     "storage": "16/256",
+     "title": "OnePlus 15T",
+     "price": 799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15t.html",
+     "prices": {
+      "USD": 799.0,
+      "EUR": 728.85,
+      "GBP": 614.19,
+      "AUD": 1270.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15t",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "OnePlus 15T",
+     "price": 819.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15t.html",
+     "prices": {
+      "USD": 819.0,
+      "EUR": 747.09,
+      "GBP": 629.57,
+      "AUD": 1302.21
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15t",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OnePlus 15T",
+     "price": 829.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15t.html",
+     "prices": {
+      "USD": 829.0,
+      "EUR": 756.21,
+      "GBP": 637.25,
+      "AUD": 1318.11
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-15t",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OnePlus 15T",
+     "price": 969.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-15t.html",
+     "prices": {
+      "USD": 969.0,
+      "EUR": 883.92,
+      "GBP": 744.87,
+      "AUD": 1540.71
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-v6",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Honor Magic V6",
+     "price": 1499.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-v6.html",
+     "prices": {
+      "USD": 1499.0,
+      "EUR": 1367.39,
+      "GBP": 1152.28,
+      "AUD": 2383.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-v6",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Honor Magic V6",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-v6.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-v6",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Honor Magic V6",
+     "price": 1799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-v6.html",
+     "prices": {
+      "USD": 1799.0,
+      "EUR": 1641.05,
+      "GBP": 1382.89,
+      "AUD": 2860.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-v6",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Honor Magic V6",
+     "price": 1999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-v6.html",
+     "prices": {
+      "USD": 1999.0,
+      "EUR": 1823.49,
+      "GBP": 1536.63,
+      "AUD": 3178.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17-ultra-leica-edition",
+     "edition": "china",
+     "storage": "base",
+     "title": "Xiaomi 17 Ultra By Leica",
+     "price": 1249.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17-ultra-by-leica-edition-black-silver.html",
+     "prices": {
+      "USD": 1249.0,
+      "EUR": 1139.34,
+      "GBP": 960.11,
+      "AUD": 1985.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9s",
+     "edition": "global",
+     "storage": "base",
+     "title": "OPPO Find X9s",
+     "price": 749.0,
+     "currency": "USD",
+     "available": false,
+     "url": "https://www.giztop.com/oppo-find-x9s.html",
+     "prices": {
+      "USD": 749.0,
+      "EUR": 683.24,
+      "GBP": 575.76,
+      "AUD": 1190.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-ultra",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OPPO Find X9 Ultra",
+     "price": 1399.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-ultra.html",
+     "prices": {
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-ultra",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OPPO Find X9 Ultra",
+     "price": 1149.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-ultra.html",
+     "prices": {
+      "USD": 1149.0,
+      "EUR": 1048.12,
+      "GBP": 883.24,
+      "AUD": 1826.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-ultra",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OPPO Find X9 Ultra",
+     "price": 1499.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-ultra.html",
+     "prices": {
+      "USD": 1499.0,
+      "EUR": 1367.39,
+      "GBP": 1152.28,
+      "AUD": 2383.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-ultra",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "OPPO Find X9 Ultra",
+     "price": 1249.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-ultra.html",
+     "prices": {
+      "USD": 1249.0,
+      "EUR": 1139.34,
+      "GBP": 960.11,
+      "AUD": 1985.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300s",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Vivo X300s",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300s.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300s",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Vivo X300s",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300s.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300s",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Vivo X300s",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300s.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300s",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Vivo X300s",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300s.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9-ultra",
+     "edition": "global",
+     "storage": "16/1024",
+     "title": "OPPO Find X9 Ultra Global",
+     "price": 1799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9-ultra-global.html",
+     "prices": {
+      "USD": 1799.0,
+      "EUR": 1641.05,
+      "GBP": 1382.89,
+      "AUD": 2860.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9s-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OPPO Find X9s Pro",
+     "price": 799.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9s-pro.html",
+     "prices": {
+      "USD": 799.0,
+      "EUR": 728.85,
+      "GBP": 614.19,
+      "AUD": 1270.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9s-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "OPPO Find X9s Pro",
+     "price": 899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9s-pro.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9s-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OPPO Find X9s Pro",
+     "price": 959.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9s-pro.html",
+     "prices": {
+      "USD": 959.0,
+      "EUR": 874.8,
+      "GBP": 737.18,
+      "AUD": 1524.81
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x9s-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OPPO Find X9s Pro",
+     "price": 1139.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x9s-pro.html",
+     "prices": {
+      "USD": 1139.0,
+      "EUR": 1039.0,
+      "GBP": 875.55,
+      "AUD": 1811.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Huawei Pura 90 Pro",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90-pro.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Huawei Pura 90 Pro",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90-pro.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Pura 90 Pro",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90-pro.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90-pro-max",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Huawei Pura 90 Pro Max",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90-pro-max.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Huawei Pura 90 Pro Max",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90-pro-max.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Pura 90 Pro Max",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90-pro-max.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90-pro-max",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Huawei Pura 90 Pro Max",
+     "price": 1349.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90-pro-max.html",
+     "prices": {
+      "USD": 1349.0,
+      "EUR": 1230.56,
+      "GBP": 1036.98,
+      "AUD": 2144.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Huawei Pura 90",
+     "price": 859.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90.html",
+     "prices": {
+      "USD": 859.0,
+      "EUR": 783.58,
+      "GBP": 660.31,
+      "AUD": 1365.81
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-90",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Huawei Pura 90",
+     "price": 959.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-90.html",
+     "prices": {
+      "USD": 959.0,
+      "EUR": 874.8,
+      "GBP": 737.18,
+      "AUD": 1524.81
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-x-max",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "HUAWEI Pura X Max",
+     "price": 1999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-x-max.html",
+     "prices": {
+      "USD": 1999.0,
+      "EUR": 1823.49,
+      "GBP": 1536.63,
+      "AUD": 3178.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-x-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "HUAWEI Pura X Max",
+     "price": 2349.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-x-max.html",
+     "prices": {
+      "USD": 2349.0,
+      "EUR": 2142.76,
+      "GBP": 1805.68,
+      "AUD": 3734.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Vivo X500 Pro",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Vivo X500 Pro",
+     "price": 1399.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro.html",
+     "prices": {
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro",
+     "edition": "china",
+     "storage": "12/1024",
+     "title": "Vivo X500 Pro",
+     "price": 1599.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro.html",
+     "prices": {
+      "USD": 1599.0,
+      "EUR": 1458.61,
+      "GBP": 1229.15,
+      "AUD": 2542.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Vivo X500 Pro",
+     "price": 1499.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro.html",
+     "prices": {
+      "USD": 1499.0,
+      "EUR": 1367.39,
+      "GBP": 1152.28,
+      "AUD": 2383.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Vivo X500 Pro",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
+     }
+    },
+    {
+     "store": "giztop",
      "model_id": "iqoo-16",
      "edition": "china",
      "storage": "12/256",
@@ -15323,6 +16258,57 @@
       "EUR": 1367.39,
       "GBP": 1152.28,
       "AUD": 2383.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300-ultra",
+     "edition": "global",
+     "storage": "base",
+     "title": "Vivo X300 Ultra Global",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": false,
+     "url": "https://www.giztop.com/vivo-x300-ultra-global.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300-ultra",
+     "edition": "global",
+     "storage": "16/512",
+     "title": "Vivo X300 Ultra Global-Black-16GB - 512GB",
+     "price": 1499.0,
+     "currency": "USD",
+     "available": false,
+     "url": "https://www.giztop.com/vivo-x300-ultra-global-black-16gb-512gb.html",
+     "prices": {
+      "USD": 1499.0,
+      "EUR": 1367.39,
+      "GBP": 1152.28,
+      "AUD": 2383.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x300-ultra",
+     "edition": "global",
+     "storage": "16/1024",
+     "title": "Vivo X300 Ultra Global-Black-16GB - 1TB",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x300-ultra-global-black-16gb-1tb.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
      }
     },
     {
@@ -15429,116 +16415,31 @@
     },
     {
      "store": "giztop",
-     "model_id": "oneplus-15",
+     "model_id": "xiaomi-17-max",
      "edition": "china",
      "storage": "12/256",
-     "title": "OnePlus 15-Black-12GB - 256GB",
-     "price": 799.0,
+     "title": "Xiaomi 17 Max",
+     "price": 749.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/oneplus-15-black-12gb-256gb.html",
+     "url": "https://www.giztop.com/xiaomi-17-max.html",
      "prices": {
-      "USD": 799.0,
-      "EUR": 728.85,
-      "GBP": 614.19,
-      "AUD": 1270.41
+      "USD": 749.0,
+      "EUR": 683.24,
+      "GBP": 575.76,
+      "AUD": 1190.91
      }
     },
     {
      "store": "giztop",
-     "model_id": "oneplus-15",
+     "model_id": "xiaomi-17-max",
      "edition": "china",
-     "storage": "16/1024",
-     "title": "OnePlus 15-Titanium-16GB - 1TB",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15-titanium-16gb-1tb.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15",
-     "edition": "global",
-     "storage": "12/256",
-     "title": "OnePlus 15 Global",
-     "price": 799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15.html",
-     "prices": {
-      "USD": 799.0,
-      "EUR": 728.85,
-      "GBP": 614.19,
-      "AUD": 1270.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15",
-     "edition": "global",
-     "storage": "16/512",
-     "title": "OnePlus 15 Global",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15",
-     "edition": "global",
-     "storage": "16/1024",
-     "title": "OnePlus 15 Global",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15",
-     "edition": "global",
      "storage": "16/256",
-     "title": "OnePlus 15 Global",
-     "price": 849.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15.html",
-     "prices": {
-      "USD": 849.0,
-      "EUR": 774.46,
-      "GBP": 652.63,
-      "AUD": 1349.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15",
-     "edition": "global",
-     "storage": "12/512",
-     "title": "OnePlus 15 Global",
+     "title": "Xiaomi 17 Max",
      "price": 839.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/oneplus-15.html",
+     "url": "https://www.giztop.com/xiaomi-17-max.html",
      "prices": {
       "USD": 839.0,
       "EUR": 765.34,
@@ -15548,99 +16449,14 @@
     },
     {
      "store": "giztop",
-     "model_id": "oneplus-15t",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OnePlus 15T",
-     "price": 699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15t.html",
-     "prices": {
-      "USD": 699.0,
-      "EUR": 637.63,
-      "GBP": 537.32,
-      "AUD": 1111.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15t",
-     "edition": "china",
-     "storage": "16/256",
-     "title": "OnePlus 15T",
-     "price": 799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15t.html",
-     "prices": {
-      "USD": 799.0,
-      "EUR": 728.85,
-      "GBP": 614.19,
-      "AUD": 1270.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15t",
+     "model_id": "xiaomi-17-max",
      "edition": "china",
      "storage": "12/512",
-     "title": "OnePlus 15T",
-     "price": 819.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15t.html",
-     "prices": {
-      "USD": 819.0,
-      "EUR": 747.09,
-      "GBP": 629.57,
-      "AUD": 1302.21
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15t",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OnePlus 15T",
-     "price": 829.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15t.html",
-     "prices": {
-      "USD": 829.0,
-      "EUR": 756.21,
-      "GBP": 637.25,
-      "AUD": 1318.11
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-15t",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OnePlus 15T",
-     "price": 969.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-15t.html",
-     "prices": {
-      "USD": 969.0,
-      "EUR": 883.92,
-      "GBP": 744.87,
-      "AUD": 1540.71
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-16",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OnePlus 16",
+     "title": "Xiaomi 17 Max",
      "price": 849.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/oneplus-16.html",
+     "url": "https://www.giztop.com/xiaomi-17-max.html",
      "prices": {
       "USD": 849.0,
       "EUR": 774.46,
@@ -15650,48 +16466,14 @@
     },
     {
      "store": "giztop",
-     "model_id": "oneplus-16",
+     "model_id": "xiaomi-17-max",
      "edition": "china",
      "storage": "16/512",
-     "title": "OnePlus 16",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-16.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-16",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OnePlus 16",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oneplus-16.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oneplus-16",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "OnePlus 16",
+     "title": "Xiaomi 17 Max",
      "price": 999.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/oneplus-16.html",
+     "url": "https://www.giztop.com/xiaomi-17-max.html",
      "prices": {
       "USD": 999.0,
       "EUR": 911.29,
@@ -15701,541 +16483,14 @@
     },
     {
      "store": "giztop",
-     "model_id": "oppo-find-n5",
-     "edition": "global",
-     "storage": "16/512",
-     "title": "OPPO Find N5 Global Edition-Black-16GB - 512GB",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-n5-global-edition-black-16gb-512gb.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-n5",
+     "model_id": "vivo-x300-fe",
      "edition": "global",
      "storage": "base",
-     "title": "OPPO Find N5 Global Edition",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/oppo-find-n5-global-edition.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-n5",
-     "edition": "china",
-     "storage": "base",
-     "title": "OPPO Find N5",
-     "price": 1399.0,
-     "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/oppo-find-n5.html",
-     "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-n6",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OPPO Find N6",
-     "price": 1399.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-n6.html",
-     "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-n6",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OPPO Find N6",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-n6.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-n6",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OPPO Find N6",
-     "price": 1899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-n6.html",
-     "prices": {
-      "USD": 1899.0,
-      "EUR": 1732.27,
-      "GBP": 1459.76,
-      "AUD": 3019.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10-e",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OPPO Find X10 E",
-     "price": 919.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10-e.html",
-     "prices": {
-      "USD": 919.0,
-      "EUR": 838.31,
-      "GBP": 706.44,
-      "AUD": 1461.21
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10-e",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OPPO Find X10 E",
-     "price": 1019.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10-e.html",
-     "prices": {
-      "USD": 1019.0,
-      "EUR": 929.53,
-      "GBP": 783.31,
-      "AUD": 1620.21
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10-pro-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OPPO Find X10 Pro Max",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10-pro-max.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10-pro-max",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OPPO Find X10 Pro Max",
-     "price": 1399.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10-pro-max.html",
-     "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10-pro-max",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OPPO Find X10 Pro Max",
-     "price": 1599.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10-pro-max.html",
-     "prices": {
-      "USD": 1599.0,
-      "EUR": 1458.61,
-      "GBP": 1229.15,
-      "AUD": 2542.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10-pro-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "OPPO Find X10 Pro Max",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10-pro-max.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OPPO Find X10",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "OPPO Find X10",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OPPO Find X10",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x10",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OPPO Find X10",
-     "price": 1399.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x10.html",
-     "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OPPO Find X9 Pro-Titanium-12GB - 256GB",
-     "price": 879.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-pro-titanium-12gb-256gb.html",
-     "prices": {
-      "USD": 879.0,
-      "EUR": 801.82,
-      "GBP": 675.69,
-      "AUD": 1397.61
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OPPO Find X9 Pro",
-     "price": 1019.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-pro.html",
-     "prices": {
-      "USD": 1019.0,
-      "EUR": 929.53,
-      "GBP": 783.31,
-      "AUD": 1620.21
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-pro",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OPPO Find X9 Pro",
-     "price": 1079.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-pro.html",
-     "prices": {
-      "USD": 1079.0,
-      "EUR": 984.26,
-      "GBP": 829.43,
-      "AUD": 1715.61
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "OPPO Find X9 Pro",
-     "price": 939.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-pro.html",
-     "prices": {
-      "USD": 939.0,
-      "EUR": 856.56,
-      "GBP": 721.81,
-      "AUD": 1493.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-ultra",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OPPO Find X9 Ultra-Black-12GB - 256GB",
-     "price": 1149.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-ultra-black-12gb-256gb.html",
-     "prices": {
-      "USD": 1149.0,
-      "EUR": 1048.12,
-      "GBP": 883.24,
-      "AUD": 1826.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-ultra",
-     "edition": "global",
-     "storage": "16/1024",
-     "title": "OPPO Find X9 Ultra Global-Black-16GB - 1TB",
-     "price": 1799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-ultra-global-black-16gb-1tb.html",
-     "prices": {
-      "USD": 1799.0,
-      "EUR": 1641.05,
-      "GBP": 1382.89,
-      "AUD": 2860.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-ultra",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OPPO Find X9 Ultra",
-     "price": 1399.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-ultra.html",
-     "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-ultra",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OPPO Find X9 Ultra",
-     "price": 1499.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-ultra.html",
-     "prices": {
-      "USD": 1499.0,
-      "EUR": 1367.39,
-      "GBP": 1152.28,
-      "AUD": 2383.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9-ultra",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "OPPO Find X9 Ultra",
-     "price": 1249.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9-ultra.html",
-     "prices": {
-      "USD": 1249.0,
-      "EUR": 1139.34,
-      "GBP": 960.11,
-      "AUD": 1985.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OPPO Find X9",
-     "price": 699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9.html",
-     "prices": {
-      "USD": 699.0,
-      "EUR": 637.63,
-      "GBP": 537.32,
-      "AUD": 1111.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OPPO Find X9",
-     "price": 849.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9.html",
-     "prices": {
-      "USD": 849.0,
-      "EUR": 774.46,
-      "GBP": 652.63,
-      "AUD": 1349.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OPPO Find X9",
-     "price": 939.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9.html",
-     "prices": {
-      "USD": 939.0,
-      "EUR": 856.56,
-      "GBP": 721.81,
-      "AUD": 1493.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9",
-     "edition": "china",
-     "storage": "16/256",
-     "title": "OPPO Find X9",
-     "price": 759.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9.html",
-     "prices": {
-      "USD": 759.0,
-      "EUR": 692.36,
-      "GBP": 583.44,
-      "AUD": 1206.81
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "OPPO Find X9",
-     "price": 799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9.html",
-     "prices": {
-      "USD": 799.0,
-      "EUR": 728.85,
-      "GBP": 614.19,
-      "AUD": 1270.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9s-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "OPPO Find X9s Pro",
-     "price": 799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9s-pro.html",
-     "prices": {
-      "USD": 799.0,
-      "EUR": 728.85,
-      "GBP": 614.19,
-      "AUD": 1270.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9s-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "OPPO Find X9s Pro",
+     "title": "Vivo X300 FE Global",
      "price": 899.0,
      "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9s-pro.html",
+     "available": false,
+     "url": "https://www.giztop.com/vivo-x300-fe-global.html",
      "prices": {
       "USD": 899.0,
       "EUR": 820.07,
@@ -16245,82 +16500,31 @@
     },
     {
      "store": "giztop",
-     "model_id": "oppo-find-x9s-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "OPPO Find X9s Pro",
-     "price": 959.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9s-pro.html",
-     "prices": {
-      "USD": 959.0,
-      "EUR": 874.8,
-      "GBP": 737.18,
-      "AUD": 1524.81
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9s-pro",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "OPPO Find X9s Pro",
-     "price": 1139.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/oppo-find-x9s-pro.html",
-     "prices": {
-      "USD": 1139.0,
-      "EUR": 1039.0,
-      "GBP": 875.55,
-      "AUD": 1811.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "oppo-find-x9s",
-     "edition": "global",
-     "storage": "base",
-     "title": "OPPO Find X9s",
-     "price": 749.0,
-     "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/oppo-find-x9s.html",
-     "prices": {
-      "USD": 749.0,
-      "EUR": 683.24,
-      "GBP": 575.76,
-      "AUD": 1190.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "realme-gt-8-pro",
+     "model_id": "xiaomi-17t",
      "edition": "china",
      "storage": "12/256",
-     "title": "Realme GT 8 Pro-Blue-12GB - 256GB",
-     "price": 679.0,
+     "title": "Xiaomi 17T",
+     "price": 539.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/realme-gt-8-pro-blue-12gb-256gb.html",
+     "url": "https://www.giztop.com/xiaomi-17t.html",
      "prices": {
-      "USD": 679.0,
-      "EUR": 619.38,
-      "GBP": 521.95,
-      "AUD": 1079.61
+      "USD": 539.0,
+      "EUR": 491.68,
+      "GBP": 414.33,
+      "AUD": 857.01
      }
     },
     {
      "store": "giztop",
-     "model_id": "realme-gt-8-pro",
+     "model_id": "xiaomi-17t",
      "edition": "china",
-     "storage": "base",
-     "title": "Realme GT 8 Pro",
+     "storage": "12/512",
+     "title": "Xiaomi 17T",
      "price": 659.0,
      "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/realme-gt-8-pro.html",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17t.html",
      "prices": {
       "USD": 659.0,
       "EUR": 601.14,
@@ -16330,201 +16534,82 @@
     },
     {
      "store": "giztop",
-     "model_id": "redmagic-12-pro-plus",
+     "model_id": "xiaomi-17t-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Xiaomi 17T Pro",
+     "price": 679.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17t-pro.html",
+     "prices": {
+      "USD": 679.0,
+      "EUR": 619.38,
+      "GBP": 521.95,
+      "AUD": 1079.61
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17t-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Xiaomi 17T Pro",
+     "price": 829.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17t-pro.html",
+     "prices": {
+      "USD": 829.0,
+      "EUR": 756.21,
+      "GBP": 637.25,
+      "AUD": 1318.11
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17t-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 17T Pro",
+     "price": 879.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-17t-pro.html",
+     "prices": {
+      "USD": 879.0,
+      "EUR": 801.82,
+      "GBP": 675.69,
+      "AUD": 1397.61
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-17t-pro",
      "edition": "global",
      "storage": "base",
-     "title": "Red Magic 12 Pro Global",
-     "price": 1199.0,
+     "title": "Xiaomi 17T Pro Global",
+     "price": 899.0,
      "currency": "USD",
      "available": false,
-     "url": "https://www.giztop.com/red-magic-12-pro-plus-black-16gb-512gb-1.html",
+     "url": "https://www.giztop.com/xiaomi-17t-pro-global.html",
      "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
      }
     },
     {
      "store": "giztop",
-     "model_id": "redmagic-12-pro-plus",
-     "edition": "china",
+     "model_id": "xiaomi-17t",
+     "edition": "global",
      "storage": "base",
-     "title": "Red Magic 12 Pro",
-     "price": 1099.0,
+     "title": "Xiaomi 17T Global ",
+     "price": 799.0,
      "currency": "USD",
      "available": false,
-     "url": "https://www.giztop.com/red-magic-12-pro.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k100-pro-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Redmi K100 Pro Max-Black-12GB - 256GB",
-     "price": 649.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k100-pro-max-black-12gb-256gb.html",
-     "prices": {
-      "USD": 649.0,
-      "EUR": 592.02,
-      "GBP": 498.89,
-      "AUD": 1031.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k100-pro-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Redmi K100 Pro Max",
-     "price": 789.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k100-pro-max.html",
-     "prices": {
-      "USD": 789.0,
-      "EUR": 719.73,
-      "GBP": 606.5,
-      "AUD": 1254.51
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k100-pro-max",
-     "edition": "china",
-     "storage": "16/256",
-     "title": "Redmi K100 Pro Max",
-     "price": 749.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k100-pro-max.html",
-     "prices": {
-      "USD": 749.0,
-      "EUR": 683.24,
-      "GBP": 575.76,
-      "AUD": 1190.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k100-pro-max",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Redmi K100 Pro Max",
-     "price": 889.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k100-pro-max.html",
-     "prices": {
-      "USD": 889.0,
-      "EUR": 810.95,
-      "GBP": 683.37,
-      "AUD": 1413.51
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k100-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Redmi K100 Pro",
-     "price": 649.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k100-pro.html",
-     "prices": {
-      "USD": 649.0,
-      "EUR": 592.02,
-      "GBP": 498.89,
-      "AUD": 1031.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k100-pro",
-     "edition": "china",
-     "storage": "16/256",
-     "title": "Redmi K100 Pro",
-     "price": 699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k100-pro.html",
-     "prices": {
-      "USD": 699.0,
-      "EUR": 637.63,
-      "GBP": 537.32,
-      "AUD": 1111.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k100-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Redmi K100 Pro",
-     "price": 749.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k100-pro.html",
-     "prices": {
-      "USD": 749.0,
-      "EUR": 683.24,
-      "GBP": 575.76,
-      "AUD": 1190.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k100-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Redmi K100 Pro",
-     "price": 799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k100-pro.html",
-     "prices": {
-      "USD": 799.0,
-      "EUR": 728.85,
-      "GBP": 614.19,
-      "AUD": 1270.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k90-pro-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Redmi K90 Pro Max",
-     "price": 699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k90-pro-max.html",
-     "prices": {
-      "USD": 699.0,
-      "EUR": 637.63,
-      "GBP": 537.32,
-      "AUD": 1111.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "redmi-k90-pro-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Redmi K90 Pro Max",
-     "price": 799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/redmi-k90-pro-max.html",
+     "url": "https://www.giztop.com/xiaomi-17t-global.html",
      "prices": {
       "USD": 799.0,
       "EUR": 728.85,
@@ -16602,14 +16687,167 @@
     },
     {
      "store": "giztop",
-     "model_id": "vivo-x300",
+     "model_id": "honor-magic-9-pro-max",
      "edition": "china",
      "storage": "12/256",
-     "title": "Vivo X300-Black-12GB - 256GB",
+     "title": "Honor Magic 9 Pro Max",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-9-pro-max.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-9-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Honor Magic 9 Pro Max",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-9-pro-max.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-9-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Honor Magic 9 Pro Max",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-9-pro-max.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-9-pro-max",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Honor Magic 9 Pro Max",
+     "price": 1499.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-9-pro-max.html",
+     "prices": {
+      "USD": 1499.0,
+      "EUR": 1367.39,
+      "GBP": 1152.28,
+      "AUD": 2383.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10-pro-max",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OPPO Find X10 Pro Max",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10-pro-max.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OPPO Find X10 Pro Max",
+     "price": 1399.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10-pro-max.html",
+     "prices": {
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10-pro-max",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OPPO Find X10 Pro Max",
+     "price": 1599.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10-pro-max.html",
+     "prices": {
+      "USD": 1599.0,
+      "EUR": 1458.61,
+      "GBP": 1229.15,
+      "AUD": 2542.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "OPPO Find X10 Pro Max",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10-pro-max.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "redmi-k100-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Redmi K100 Pro",
+     "price": 649.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/redmi-k100-pro.html",
+     "prices": {
+      "USD": 649.0,
+      "EUR": 592.02,
+      "GBP": 498.89,
+      "AUD": 1031.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "redmi-k100-pro",
+     "edition": "china",
+     "storage": "16/256",
+     "title": "Redmi K100 Pro",
      "price": 699.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/vivo-x300-black-12gb-256gb.html",
+     "url": "https://www.giztop.com/redmi-k100-pro.html",
      "prices": {
       "USD": 699.0,
       "EUR": 637.63,
@@ -16619,558 +16857,14 @@
     },
     {
      "store": "giztop",
-     "model_id": "vivo-x300-fe",
-     "edition": "global",
-     "storage": "base",
-     "title": "Vivo X300 FE Global",
-     "price": 899.0,
-     "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/vivo-x300-fe-global.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Vivo X300 Pro",
-     "price": 849.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300-pro.html",
-     "prices": {
-      "USD": 849.0,
-      "EUR": 774.46,
-      "GBP": 652.63,
-      "AUD": 1349.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Vivo X300 Pro",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300-pro.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-pro",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Vivo X300 Pro",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300-pro.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-ultra",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Vivo X300 Ultra-Black-16GB - 1TB (Brand New, Clearance, 15% off, )",
-     "price": 1329.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300-ultra-black-16gb-1tb.html",
-     "prices": {
-      "USD": 1329.0,
-      "EUR": 1212.31,
-      "GBP": 1021.6,
-      "AUD": 2113.11
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-ultra",
-     "edition": "global",
-     "storage": "16/1024",
-     "title": "Vivo X300 Ultra Global-Black-16GB - 1TB",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300-ultra-global-black-16gb-1tb.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-ultra",
-     "edition": "global",
-     "storage": "16/512",
-     "title": "Vivo X300 Ultra Global-Black-16GB - 512GB",
-     "price": 1499.0,
-     "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/vivo-x300-ultra-global-black-16gb-512gb.html",
-     "prices": {
-      "USD": 1499.0,
-      "EUR": 1367.39,
-      "GBP": 1152.28,
-      "AUD": 2383.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-ultra",
-     "edition": "global",
-     "storage": "base",
-     "title": "Vivo X300 Ultra Global",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/vivo-x300-ultra-global.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-ultra",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Vivo X300 Ultra",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300-ultra.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-ultra",
+     "model_id": "redmi-k100-pro",
      "edition": "china",
      "storage": "12/512",
-     "title": "Vivo X300 Ultra",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300-ultra.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300-ultra",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Vivo X300 Ultra",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300-ultra.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Vivo X300",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Vivo X300",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300",
-     "edition": "china",
-     "storage": "16/256",
-     "title": "Vivo X300",
-     "price": 799.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300.html",
-     "prices": {
-      "USD": 799.0,
-      "EUR": 728.85,
-      "GBP": 614.19,
-      "AUD": 1270.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Vivo X300",
-     "price": 849.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300.html",
-     "prices": {
-      "USD": 849.0,
-      "EUR": 774.46,
-      "GBP": 652.63,
-      "AUD": 1349.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300s",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Vivo X300s",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300s.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300s",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Vivo X300s",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300s.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300s",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Vivo X300s",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300s.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x300s",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Vivo X300s",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x300s.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Vivo X500 Pro Max",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Vivo X500 Pro Max",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro-max",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Vivo X500 Pro Max",
-     "price": 1399.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
-     "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro-max",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Vivo X500 Pro Max",
-     "price": 1599.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
-     "prices": {
-      "USD": 1599.0,
-      "EUR": 1458.61,
-      "GBP": 1229.15,
-      "AUD": 2542.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro-max",
-     "edition": "china",
-     "storage": "12/1024",
-     "title": "Vivo X500 Pro Max",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Vivo X500 Pro",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Vivo X500 Pro",
-     "price": 1399.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro.html",
-     "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro",
-     "edition": "china",
-     "storage": "12/1024",
-     "title": "Vivo X500 Pro",
-     "price": 1599.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro.html",
-     "prices": {
-      "USD": 1599.0,
-      "EUR": 1458.61,
-      "GBP": 1229.15,
-      "AUD": 2542.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Vivo X500 Pro",
-     "price": 1499.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro.html",
-     "prices": {
-      "USD": 1499.0,
-      "EUR": 1367.39,
-      "GBP": 1152.28,
-      "AUD": 2383.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500-pro",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Vivo X500 Pro",
-     "price": 1699.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500-pro.html",
-     "prices": {
-      "USD": 1699.0,
-      "EUR": 1549.83,
-      "GBP": 1306.02,
-      "AUD": 2701.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Vivo X500",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Vivo X500",
-     "price": 1099.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500.html",
-     "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "vivo-x500",
-     "edition": "china",
-     "storage": "12/1024",
-     "title": "Vivo X500",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/vivo-x500.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Xiaomi 17 Max-Black-12GB - 256GB",
+     "title": "Redmi K100 Pro",
      "price": 749.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-max-black-12gb-256gb.html",
+     "url": "https://www.giztop.com/redmi-k100-pro.html",
      "prices": {
       "USD": 749.0,
       "EUR": 683.24,
@@ -17180,354 +16874,14 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-17-max",
-     "edition": "china",
-     "storage": "16/256",
-     "title": "Xiaomi 17 Max",
-     "price": 839.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-max.html",
-     "prices": {
-      "USD": 839.0,
-      "EUR": 765.34,
-      "GBP": 644.94,
-      "AUD": 1334.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Xiaomi 17 Max",
-     "price": 849.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-max.html",
-     "prices": {
-      "USD": 849.0,
-      "EUR": 774.46,
-      "GBP": 652.63,
-      "AUD": 1349.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-max",
+     "model_id": "redmi-k100-pro",
      "edition": "china",
      "storage": "16/512",
-     "title": "Xiaomi 17 Max",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-max.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Xiaomi 17",
-     "price": 849.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-phone.html",
-     "prices": {
-      "USD": 849.0,
-      "EUR": 774.46,
-      "GBP": 652.63,
-      "AUD": 1349.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Xiaomi 17",
-     "price": 949.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-phone.html",
-     "prices": {
-      "USD": 949.0,
-      "EUR": 865.68,
-      "GBP": 729.5,
-      "AUD": 1508.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Xiaomi 17",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-phone.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Xiaomi 17 Pro-Black-12GB - 256GB",
-     "price": 869.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-pro-black-12gb-256gb.html",
-     "prices": {
-      "USD": 869.0,
-      "EUR": 792.7,
-      "GBP": 668.0,
-      "AUD": 1381.71
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-pro-max",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Xiaomi 17 Pro Max-Black-12GB - 512GB",
-     "price": 1049.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-pro-max-black-12gb-512gb.html",
-     "prices": {
-      "USD": 1049.0,
-      "EUR": 956.9,
-      "GBP": 806.37,
-      "AUD": 1667.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-pro-max",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Xiaomi 17 Pro Max-Black-16GB - 1TB",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-pro-max-black-16gb-1tb.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-pro-max",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Xiaomi 17 Pro Max",
-     "price": 1199.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-pro-max.html",
-     "prices": {
-      "USD": 1199.0,
-      "EUR": 1093.73,
-      "GBP": 921.67,
-      "AUD": 1906.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-pro-max",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Xiaomi 17 Pro Max",
-     "price": 899.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-pro-max.html",
-     "prices": {
-      "USD": 899.0,
-      "EUR": 820.07,
-      "GBP": 691.06,
-      "AUD": 1429.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Xiaomi 17 Pro",
-     "price": 1039.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-pro.html",
-     "prices": {
-      "USD": 1039.0,
-      "EUR": 947.78,
-      "GBP": 798.68,
-      "AUD": 1652.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-pro",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Xiaomi 17 Pro",
-     "price": 1119.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-pro.html",
-     "prices": {
-      "USD": 1119.0,
-      "EUR": 1020.75,
-      "GBP": 860.18,
-      "AUD": 1779.21
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-pro",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Xiaomi 17 Pro",
-     "price": 849.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-pro.html",
-     "prices": {
-      "USD": 849.0,
-      "EUR": 774.46,
-      "GBP": 652.63,
-      "AUD": 1349.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-ultra-leica-edition",
-     "edition": "china",
-     "storage": "base",
-     "title": "Xiaomi 17 Ultra By Leica",
-     "price": 1249.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-ultra-by-leica-edition-black-silver.html",
-     "prices": {
-      "USD": 1249.0,
-      "EUR": 1139.34,
-      "GBP": 960.11,
-      "AUD": 1985.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-ultra-leica-edition",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Xiaomi 17 Ultra By Leica",
-     "price": 1249.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-ultra-leica.html",
-     "prices": {
-      "USD": 1249.0,
-      "EUR": 1139.34,
-      "GBP": 960.11,
-      "AUD": 1985.91
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-ultra-leica-edition",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Xiaomi 17 Ultra By Leica",
-     "price": 1399.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-ultra-leica.html",
-     "prices": {
-      "USD": 1399.0,
-      "EUR": 1276.17,
-      "GBP": 1075.41,
-      "AUD": 2224.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-ultra",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Xiaomi 17 Ultra",
-     "price": 999.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-ultra.html",
-     "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-ultra",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Xiaomi 17 Ultra",
-     "price": 1119.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-ultra.html",
-     "prices": {
-      "USD": 1119.0,
-      "EUR": 1020.75,
-      "GBP": 860.18,
-      "AUD": 1779.21
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17-ultra",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Xiaomi 17 Ultra",
-     "price": 1219.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17-ultra.html",
-     "prices": {
-      "USD": 1219.0,
-      "EUR": 1111.97,
-      "GBP": 937.05,
-      "AUD": 1938.21
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17t",
-     "edition": "global",
-     "storage": "base",
-     "title": "Xiaomi 17T Global ",
+     "title": "Redmi K100 Pro",
      "price": 799.0,
      "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/xiaomi-17t-global.html",
+     "available": true,
+     "url": "https://www.giztop.com/redmi-k100-pro.html",
      "prices": {
       "USD": 799.0,
       "EUR": 728.85,
@@ -17537,14 +16891,150 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-17t-pro",
-     "edition": "global",
-     "storage": "base",
-     "title": "Xiaomi 17T Pro Global",
+     "model_id": "redmi-k100-pro-max",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Redmi K100 Pro Max",
+     "price": 649.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/redmi-k100-pro-max.html",
+     "prices": {
+      "USD": 649.0,
+      "EUR": 592.02,
+      "GBP": 498.89,
+      "AUD": 1031.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "redmi-k100-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Redmi K100 Pro Max",
+     "price": 789.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/redmi-k100-pro-max.html",
+     "prices": {
+      "USD": 789.0,
+      "EUR": 719.73,
+      "GBP": 606.5,
+      "AUD": 1254.51
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "redmi-k100-pro-max",
+     "edition": "china",
+     "storage": "16/256",
+     "title": "Redmi K100 Pro Max",
+     "price": 749.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/redmi-k100-pro-max.html",
+     "prices": {
+      "USD": 749.0,
+      "EUR": 683.24,
+      "GBP": 575.76,
+      "AUD": 1190.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "redmi-k100-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Redmi K100 Pro Max",
+     "price": 889.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/redmi-k100-pro-max.html",
+     "prices": {
+      "USD": 889.0,
+      "EUR": 810.95,
+      "GBP": 683.37,
+      "AUD": 1413.51
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-robot-phone",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Honor Robot Phone",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-robot-phone.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-robot-phone",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Honor Robot Phone",
+     "price": 2199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-robot-phone.html",
+     "prices": {
+      "USD": 2199.0,
+      "EUR": 2005.93,
+      "GBP": 1690.37,
+      "AUD": 3496.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-18-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Xiaomi 18 Pro",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-18-pro.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-18-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Xiaomi 18 Pro",
+     "price": 1399.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-18-pro.html",
+     "prices": {
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-18-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Xiaomi 18 Pro",
      "price": 899.0,
      "currency": "USD",
-     "available": false,
-     "url": "https://www.giztop.com/xiaomi-17t-pro-global.html",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-18-pro.html",
      "prices": {
       "USD": 899.0,
       "EUR": 820.07,
@@ -17554,87 +17044,19 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-17t-pro",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Xiaomi 17T Pro",
-     "price": 679.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17t-pro.html",
-     "prices": {
-      "USD": 679.0,
-      "EUR": 619.38,
-      "GBP": 521.95,
-      "AUD": 1079.61
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17t-pro",
+     "model_id": "xiaomi-18-pro",
      "edition": "china",
      "storage": "12/512",
-     "title": "Xiaomi 17T Pro",
-     "price": 829.0,
+     "title": "Xiaomi 18 Pro",
+     "price": 1099.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-17t-pro.html",
+     "url": "https://www.giztop.com/xiaomi-18-pro.html",
      "prices": {
-      "USD": 829.0,
-      "EUR": 756.21,
-      "GBP": 637.25,
-      "AUD": 1318.11
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17t-pro",
-     "edition": "china",
-     "storage": "16/512",
-     "title": "Xiaomi 17T Pro",
-     "price": 879.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17t-pro.html",
-     "prices": {
-      "USD": 879.0,
-      "EUR": 801.82,
-      "GBP": 675.69,
-      "AUD": 1397.61
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17t",
-     "edition": "china",
-     "storage": "12/256",
-     "title": "Xiaomi 17T",
-     "price": 539.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17t.html",
-     "prices": {
-      "USD": 539.0,
-      "EUR": 491.68,
-      "GBP": 414.33,
-      "AUD": 857.01
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-17t",
-     "edition": "china",
-     "storage": "12/512",
-     "title": "Xiaomi 17T",
-     "price": 659.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-17t.html",
-     "prices": {
-      "USD": 659.0,
-      "EUR": 601.14,
-      "GBP": 506.57,
-      "AUD": 1047.81
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
      }
     },
     {
@@ -17707,31 +17129,48 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-18-pro",
-     "edition": "global",
+     "model_id": "huawei-pura-x-view",
+     "edition": "china",
      "storage": "12/256",
-     "title": "Xiaomi 18 Pro Global",
-     "price": 1299.0,
+     "title": "HUAWEI Pura X View",
+     "price": 1099.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro-global.html",
+     "url": "https://www.giztop.com/huawei-pura-x-view.html",
      "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
      }
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-18-pro",
-     "edition": "global",
+     "model_id": "huawei-pura-x-view",
+     "edition": "china",
      "storage": "12/512",
-     "title": "Xiaomi 18 Pro Global",
+     "title": "HUAWEI Pura X View",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-pura-x-view.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-pura-x-view",
+     "edition": "china",
+     "storage": "12/1024",
+     "title": "HUAWEI Pura X View",
      "price": 1599.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro-global.html",
+     "url": "https://www.giztop.com/huawei-pura-x-view.html",
      "prices": {
       "USD": 1599.0,
       "EUR": 1458.61,
@@ -17743,51 +17182,17 @@
      "store": "giztop",
      "model_id": "xiaomi-18-pro-max",
      "edition": "china",
-     "storage": "12/256",
-     "title": "Xiaomi 18 Pro Max-Black-12GB - 256GB",
-     "price": 999.0,
+     "storage": "16/512",
+     "title": "Xiaomi 18 Pro Max",
+     "price": 1499.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro-max-black-12gb-256gb.html",
+     "url": "https://www.giztop.com/xiaomi-18-pro-max.html",
      "prices": {
-      "USD": 999.0,
-      "EUR": 911.29,
-      "GBP": 767.93,
-      "AUD": 1588.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-18-pro-max",
-     "edition": "global",
-     "storage": "12/256",
-     "title": "Xiaomi 18 Pro Max Global",
-     "price": 1299.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro-max-global.html",
-     "prices": {
-      "USD": 1299.0,
-      "EUR": 1184.95,
-      "GBP": 998.54,
-      "AUD": 2065.41
-     }
-    },
-    {
-     "store": "giztop",
-     "model_id": "xiaomi-18-pro-max",
-     "edition": "global",
-     "storage": "12/512",
-     "title": "Xiaomi 18 Pro Max Global",
-     "price": 1599.0,
-     "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro-max-global.html",
-     "prices": {
-      "USD": 1599.0,
-      "EUR": 1458.61,
-      "GBP": 1229.15,
-      "AUD": 2542.41
+      "USD": 1499.0,
+      "EUR": 1367.39,
+      "GBP": 1152.28,
+      "AUD": 2383.41
      }
     },
     {
@@ -17811,17 +17216,17 @@
      "store": "giztop",
      "model_id": "xiaomi-18-pro-max",
      "edition": "china",
-     "storage": "16/512",
+     "storage": "12/256",
      "title": "Xiaomi 18 Pro Max",
-     "price": 1499.0,
+     "price": 999.0,
      "currency": "USD",
      "available": true,
      "url": "https://www.giztop.com/xiaomi-18-pro-max.html",
      "prices": {
-      "USD": 1499.0,
-      "EUR": 1367.39,
-      "GBP": 1152.28,
-      "AUD": 2383.41
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
      }
     },
     {
@@ -17843,14 +17248,48 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-18-pro",
+     "model_id": "oneplus-16",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OnePlus 16",
+     "price": 849.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-16.html",
+     "prices": {
+      "USD": 849.0,
+      "EUR": 774.46,
+      "GBP": 652.63,
+      "AUD": 1349.91
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-16",
      "edition": "china",
      "storage": "16/512",
-     "title": "Xiaomi 18 Pro",
+     "title": "OnePlus 16",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-16.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oneplus-16",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OnePlus 16",
      "price": 1199.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro.html",
+     "url": "https://www.giztop.com/oneplus-16.html",
      "prices": {
       "USD": 1199.0,
       "EUR": 1093.73,
@@ -17860,14 +17299,116 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-18-pro",
+     "model_id": "oneplus-16",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "OnePlus 16",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oneplus-16.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-xt-2-ultimate-design",
+     "edition": "china",
+     "storage": "16/256",
+     "title": "Huawei Mate XT 2 Ultimate Design",
+     "price": 3999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-xt-2-ultimate-design.html",
+     "prices": {
+      "USD": 3999.0,
+      "EUR": 3647.89,
+      "GBP": 3074.03,
+      "AUD": 6358.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-xt-2-ultimate-design",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Mate XT 2 Ultimate Design",
+     "price": 4599.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-xt-2-ultimate-design.html",
+     "prices": {
+      "USD": 4599.0,
+      "EUR": 4195.21,
+      "GBP": 3535.25,
+      "AUD": 7312.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-xt-2-ultimate-design",
      "edition": "china",
      "storage": "16/1024",
-     "title": "Xiaomi 18 Pro",
+     "title": "Huawei Mate XT 2 Ultimate Design",
+     "price": 4999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-xt-2-ultimate-design.html",
+     "prices": {
+      "USD": 4999.0,
+      "EUR": 4560.09,
+      "GBP": 3842.73,
+      "AUD": 7948.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro-max",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Vivo X500 Pro Max",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Vivo X500 Pro Max",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Vivo X500 Pro Max",
      "price": 1399.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro.html",
+     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
      "prices": {
       "USD": 1399.0,
       "EUR": 1276.17,
@@ -17877,14 +17418,269 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-18-pro",
+     "model_id": "vivo-x500-pro-max",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Vivo X500 Pro Max",
+     "price": 1599.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
+     "prices": {
+      "USD": 1599.0,
+      "EUR": 1458.61,
+      "GBP": 1229.15,
+      "AUD": 2542.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500-pro-max",
+     "edition": "china",
+     "storage": "12/1024",
+     "title": "Vivo X500 Pro Max",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500-pro-max.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10",
      "edition": "china",
      "storage": "12/256",
-     "title": "Xiaomi 18 Pro",
+     "title": "OPPO Find X10",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "OPPO Find X10",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OPPO Find X10",
+     "price": 1199.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10.html",
+     "prices": {
+      "USD": 1199.0,
+      "EUR": 1093.73,
+      "GBP": 921.67,
+      "AUD": 1906.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "OPPO Find X10",
+     "price": 1399.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10.html",
+     "prices": {
+      "USD": 1399.0,
+      "EUR": 1276.17,
+      "GBP": 1075.41,
+      "AUD": 2224.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10-e",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "OPPO Find X10 E",
+     "price": 919.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10-e.html",
+     "prices": {
+      "USD": 919.0,
+      "EUR": 838.31,
+      "GBP": 706.44,
+      "AUD": 1461.21
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "oppo-find-x10-e",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "OPPO Find X10 E",
+     "price": 1019.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/oppo-find-x10-e.html",
+     "prices": {
+      "USD": 1019.0,
+      "EUR": 929.53,
+      "GBP": 783.31,
+      "AUD": 1620.21
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Vivo X500",
+     "price": 999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500.html",
+     "prices": {
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Vivo X500",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500.html",
+     "prices": {
+      "USD": 1099.0,
+      "EUR": 1002.51,
+      "GBP": 844.8,
+      "AUD": 1747.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "vivo-x500",
+     "edition": "china",
+     "storage": "12/1024",
+     "title": "Vivo X500",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/vivo-x500.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-18-pro",
+     "edition": "global",
+     "storage": "12/256",
+     "title": "Xiaomi 18 Pro Global",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-18-pro-global.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-18-pro",
+     "edition": "global",
+     "storage": "12/512",
+     "title": "Xiaomi 18 Pro Global",
+     "price": 1599.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-18-pro-global.html",
+     "prices": {
+      "USD": 1599.0,
+      "EUR": 1458.61,
+      "GBP": 1229.15,
+      "AUD": 2542.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-18-pro-max",
+     "edition": "global",
+     "storage": "12/256",
+     "title": "Xiaomi 18 Pro Max Global",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-18-pro-max-global.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "xiaomi-18-pro-max",
+     "edition": "global",
+     "storage": "12/512",
+     "title": "Xiaomi 18 Pro Max Global",
+     "price": 1599.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/xiaomi-18-pro-max-global.html",
+     "prices": {
+      "USD": 1599.0,
+      "EUR": 1458.61,
+      "GBP": 1229.15,
+      "AUD": 2542.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-9",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Honor Magic 9",
      "price": 899.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro.html",
+     "url": "https://www.giztop.com/honor-magic-9.html",
      "prices": {
       "USD": 899.0,
       "EUR": 820.07,
@@ -17894,31 +17690,65 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-18-pro",
+     "model_id": "honor-magic-9",
      "edition": "china",
      "storage": "12/512",
-     "title": "Xiaomi 18 Pro",
-     "price": 1099.0,
+     "title": "Honor Magic 9",
+     "price": 999.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-18-pro.html",
+     "url": "https://www.giztop.com/honor-magic-9.html",
      "prices": {
-      "USD": 1099.0,
-      "EUR": 1002.51,
-      "GBP": 844.8,
-      "AUD": 1747.41
+      "USD": 999.0,
+      "EUR": 911.29,
+      "GBP": 767.93,
+      "AUD": 1588.41
      }
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-mix-flip-2",
+     "model_id": "honor-magic-9",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Honor Magic 9",
+     "price": 1139.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-9.html",
+     "prices": {
+      "USD": 1139.0,
+      "EUR": 1039.0,
+      "GBP": 875.55,
+      "AUD": 1811.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-9",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Honor Magic 9",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-9.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-9-super",
      "edition": "china",
      "storage": "12/256",
-     "title": "Xiaomi Mix Flip 2-Gold-12GB - 256GB",
+     "title": "Honor Magic 9 Super Power Edition",
      "price": 799.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-mix-flip-2-gold-12gb-256gb.html",
+     "url": "https://www.giztop.com/honor-magic-9-super-power-edition.html",
      "prices": {
       "USD": 799.0,
       "EUR": 728.85,
@@ -17928,14 +17758,184 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-mix-flip-2",
+     "model_id": "honor-magic-9-super",
      "edition": "china",
      "storage": "12/512",
-     "title": "Xiaomi Mix Flip 2",
-     "price": 1099.0,
+     "title": "Honor Magic 9 Super Power Edition",
+     "price": 899.0,
      "currency": "USD",
      "available": true,
-     "url": "https://www.giztop.com/xiaomi-mix-flip-2.html",
+     "url": "https://www.giztop.com/honor-magic-9-super-power-edition.html",
+     "prices": {
+      "USD": 899.0,
+      "EUR": 820.07,
+      "GBP": 691.06,
+      "AUD": 1429.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "honor-magic-9-super",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Honor Magic 9 Super Power Edition",
+     "price": 1139.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/honor-magic-9-super-power-edition.html",
+     "prices": {
+      "USD": 1139.0,
+      "EUR": 1039.0,
+      "GBP": 875.55,
+      "AUD": 1811.01
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-90-rs",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Mate 90 RS",
+     "price": 2999.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-90-rs.html",
+     "prices": {
+      "USD": 2999.0,
+      "EUR": 2735.69,
+      "GBP": 2305.33,
+      "AUD": 4768.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-90-rs",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Huawei Mate 90 RS",
+     "price": 3499.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-90-rs.html",
+     "prices": {
+      "USD": 3499.0,
+      "EUR": 3191.79,
+      "GBP": 2689.68,
+      "AUD": 5563.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-90-pro-max",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Huawei Mate 90 Pro Max",
+     "price": 1599.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-90-pro-max.html",
+     "prices": {
+      "USD": 1599.0,
+      "EUR": 1458.61,
+      "GBP": 1229.15,
+      "AUD": 2542.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-90-pro-max",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Mate 90 Pro Max",
+     "price": 1699.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-90-pro-max.html",
+     "prices": {
+      "USD": 1699.0,
+      "EUR": 1549.83,
+      "GBP": 1306.02,
+      "AUD": 2701.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-90-pro",
+     "edition": "china",
+     "storage": "12/256",
+     "title": "Huawei Mate 90 Pro",
+     "price": 1299.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-90-pro.html",
+     "prices": {
+      "USD": 1299.0,
+      "EUR": 1184.95,
+      "GBP": 998.54,
+      "AUD": 2065.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-90-pro",
+     "edition": "china",
+     "storage": "12/512",
+     "title": "Huawei Mate 90 Pro",
+     "price": 1499.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-90-pro.html",
+     "prices": {
+      "USD": 1499.0,
+      "EUR": 1367.39,
+      "GBP": 1152.28,
+      "AUD": 2383.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-90-pro",
+     "edition": "china",
+     "storage": "16/512",
+     "title": "Huawei Mate 90 Pro",
+     "price": 1599.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-90-pro.html",
+     "prices": {
+      "USD": 1599.0,
+      "EUR": 1458.61,
+      "GBP": 1229.15,
+      "AUD": 2542.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "huawei-mate-90-pro",
+     "edition": "china",
+     "storage": "16/1024",
+     "title": "Huawei Mate 90 Pro",
+     "price": 1899.0,
+     "currency": "USD",
+     "available": true,
+     "url": "https://www.giztop.com/huawei-mate-90-pro.html",
+     "prices": {
+      "USD": 1899.0,
+      "EUR": 1732.27,
+      "GBP": 1459.76,
+      "AUD": 3019.41
+     }
+    },
+    {
+     "store": "giztop",
+     "model_id": "redmagic-12-pro-plus",
+     "edition": "china",
+     "storage": "base",
+     "title": "Red Magic 12 Pro",
+     "price": 1099.0,
+     "currency": "USD",
+     "available": false,
+     "url": "https://www.giztop.com/red-magic-12-pro.html",
      "prices": {
       "USD": 1099.0,
       "EUR": 1002.51,
@@ -17945,14 +17945,14 @@
     },
     {
      "store": "giztop",
-     "model_id": "xiaomi-mix-flip-2",
-     "edition": "china",
-     "storage": "16/1024",
-     "title": "Xiaomi Mix Flip 2",
+     "model_id": "redmagic-12-pro-plus",
+     "edition": "global",
+     "storage": "base",
+     "title": "Red Magic 12 Pro Global",
      "price": 1199.0,
      "currency": "USD",
-     "available": true,
-     "url": "https://www.giztop.com/xiaomi-mix-flip-2.html",
+     "available": false,
+     "url": "https://www.giztop.com/red-magic-12-pro-plus-black-16gb-512gb-1.html",
      "prices": {
       "USD": 1199.0,
       "EUR": 1093.73,
@@ -17963,7 +17963,7 @@
    ]
   },
   "gomibo": {
-   "checked": "2026-12-20T08:39:02Z",
+   "checked": "2026-12-20T15:35:11Z",
    "ok": true,
    "offers": [
     {
@@ -18139,13 +18139,13 @@
      "model_id": "samsung-galaxy-s26",
      "edition": "global",
      "storage": "12/512",
-     "title": "Samsung Galaxy S26 512GB Wei\u00df",
-     "price": 864.0,
+     "title": "Samsung Galaxy S26 512GB Hellblau",
+     "price": 868.0,
      "currency": "EUR",
      "available": true,
-     "url": "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-weiss",
+     "url": "https://www.gomibo.de/samsung-galaxy-s26-eu/512gb-hellblau",
      "prices": {
-      "EUR": 864.0
+      "EUR": 868.0
      }
     },
     {
@@ -18546,12 +18546,12 @@
      "edition": "global",
      "storage": "12/256",
      "title": "Samsung Galaxy Z Flip 8 256GB Schwarz",
-     "price": 903.0,
+     "price": 913.0,
      "currency": "EUR",
      "available": true,
      "url": "https://www.gomibo.de/samsung-galaxy-z-flip-8-eu/256gb-schwarz",
      "prices": {
-      "EUR": 903.0
+      "EUR": 913.0
      }
     },
     {

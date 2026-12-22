@@ -2,15 +2,15 @@
  "phones": {
   "apple-iphone-18-pro": {
    "left": "",
-   "ref": 1381.95
+   "ref": 1387.95
   },
   "apple-iphone-18-pro-max": {
    "left": "",
-   "ref": 1520.95
+   "ref": 1523.95
   },
   "apple-iphone-duo": {
    "left": "",
-   "ref": 2294.95
+   "ref": 2300.95
   },
   "google-pixel-10-pro": {
    "left": "",
@@ -26,7 +26,7 @@
   },
   "google-pixel-11-pro": {
    "left": "",
-   "ref": 917.95
+   "ref": 918.95
   },
   "google-pixel-11-pro-xl": {
    "left": "",
@@ -162,7 +162,7 @@
   },
   "motorola-razr-70-ultra": {
    "left": "",
-   "ref": 1200.95
+   "ref": 1160.95
   },
   "motorola-razr-fold": {
    "left": "",
@@ -350,6 +350,12 @@
     "eur": 1063.95,
     "slug": "samsung-galaxy-s26-ultra",
     "was": 1099.95
+   },
+   {
+    "at": "2026-12-22T12:08:46Z",
+    "eur": 1160.95,
+    "slug": "motorola-razr-70-ultra",
+    "was": 1200.95
    }
   ],
   "realme-gt-8-pro": {
@@ -374,7 +380,7 @@
   },
   "samsung-galaxy-s26": {
    "left": "",
-   "ref": 693.95
+   "ref": 699.95
   },
   "samsung-galaxy-s26-plus": {
    "left": "",
@@ -382,7 +388,7 @@
   },
   "samsung-galaxy-s26-ultra": {
    "left": "",
-   "ref": 1063.95
+   "ref": 1069.95
   },
   "samsung-galaxy-z-flip-8": {
    "left": "",
@@ -390,7 +396,7 @@
   },
   "samsung-galaxy-z-fold-8": {
    "left": "",
-   "ref": 1386.95
+   "ref": 1388.95
   },
   "samsung-galaxy-z-fold-8-ultra": {
    "left": "",
@@ -458,11 +464,11 @@
   },
   "xiaomi-17-ultra-leica-edition": {
    "left": "",
-   "ref": 1147.0
+   "ref": 1267.0
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 547.95
+   "ref": 553.95
   },
   "xiaomi-17t-pro": {
    "left": "",
@@ -489,5 +495,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-22T04:21:02Z"
+ "updated": "2026-12-22T12:08:47Z"
 }

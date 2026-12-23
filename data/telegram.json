@@ -106,7 +106,7 @@
   },
   "huawei-mate-x8": {
    "left": "",
-   "ref": 2340.13
+   "ref": 2234.22
   },
   "huawei-mate-xt-2-ultimate-design": {
    "left": "",
@@ -356,6 +356,12 @@
     "eur": 1167.95,
     "slug": "honor-magic-v5",
     "was": 1248.3
+   },
+   {
+    "at": "2026-12-23T21:40:29Z",
+    "eur": 2234.22,
+    "slug": "huawei-mate-x8",
+    "was": 2340.13
    }
   ],
   "realme-gt-8-pro": {
@@ -495,5 +501,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-23T16:23:54Z"
+ "updated": "2026-12-23T21:40:29Z"
 }

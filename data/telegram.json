@@ -10,7 +10,7 @@
   },
   "apple-iphone-duo": {
    "left": "",
-   "ref": 2300.95
+   "ref": 2301.95
   },
   "google-pixel-10-pro": {
    "left": "",
@@ -30,7 +30,7 @@
   },
   "google-pixel-11-pro-xl": {
    "left": "",
-   "ref": 1053.95
+   "ref": 1055.95
   },
   "honor-magic-8": {
    "left": "shipping and import tax",
@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1248.3
+   "ref": 1167.95
   },
   "honor-magic-v6": {
    "left": "",
@@ -350,6 +350,12 @@
     "eur": 1160.95,
     "slug": "motorola-razr-70-ultra",
     "was": 1200.95
+   },
+   {
+    "at": "2026-12-23T16:23:53Z",
+    "eur": 1167.95,
+    "slug": "honor-magic-v5",
+    "was": 1248.3
    }
   ],
   "realme-gt-8-pro": {
@@ -489,5 +495,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-23T07:44:24Z"
+ "updated": "2026-12-23T16:23:54Z"
 }

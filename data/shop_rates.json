@@ -48,9 +48,9 @@
   "currency": "GBP",
   "rates": {
    "GBP": 1.0,
-   "USD": 1.301214,
-   "EUR": 1.219818,
-   "AUD": 2.0367462
+   "USD": 1.3009386,
+   "EUR": 1.2185226,
+   "AUD": 1.9995774
   },
   "checked": [
    "GBP",
@@ -59,7 +59,7 @@
    "GBP",
    "AUD"
   ],
-  "fetched": "2026-12-16T22:04:49+00:00"
+  "fetched": "2026-12-23T22:59:08+00:00"
  },
  "https://adukofficial.com": {
   "currency": "GBP",

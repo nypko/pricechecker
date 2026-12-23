@@ -692,7 +692,7 @@
 1
 ],
 "averagedad|apple-iphone-duo|china|12/1024": [
-4291.0,
+4292.0,
 1
 ],
 "averagedad|apple-iphone-duo|china|12/256": [
@@ -700,7 +700,7 @@
 1
 ],
 "averagedad|apple-iphone-duo|china|12/512": [
-3641.0,
+3642.0,
 1
 ],
 "averagedad|honor-magic-8-pro-air|china|12/256": [
@@ -756,7 +756,7 @@
 1
 ],
 "averagedad|honor-magic-9-pro-max|global|16/1024": [
-2080.0,
+2081.0,
 1
 ],
 "averagedad|honor-magic-v6|china|12/256": [
@@ -764,7 +764,7 @@
 1
 ],
 "averagedad|honor-magic-v6|china|16/1024": [
-1950.0,
+1951.0,
 1
 ],
 "averagedad|honor-magic-v6|china|16/512": [
@@ -772,7 +772,7 @@
 1
 ],
 "averagedad|honor-magic-v6|global|16/1024": [
-1820.0,
+1821.0,
 1
 ],
 "averagedad|honor-magic-v6|global|16/512": [
@@ -784,7 +784,7 @@
 1
 ],
 "averagedad|honor-robot-phone|china|16/1024": [
-1950.0,
+1951.0,
 1
 ],
 "averagedad|huawei-mate-80-pro-max|china|16/1024": [
@@ -820,11 +820,11 @@
 1
 ],
 "averagedad|huawei-mate-90-pro-max|china|16/1024": [
-2405.0,
+2406.0,
 1
 ],
 "averagedad|huawei-mate-90-pro-max|china|16/512": [
-1950.0,
+1951.0,
 1
 ],
 "averagedad|huawei-mate-90-rs|china|16/1024": [
@@ -832,23 +832,23 @@
 1
 ],
 "averagedad|huawei-mate-90-rs|china|16/2048": [
-3511.0,
+3512.0,
 1
 ],
 "averagedad|huawei-mate-90-rs|china|16/512": [
-2470.0,
+2471.0,
 1
 ],
 "averagedad|huawei-mate-x7|china|12/512": [
-2470.0,
+2471.0,
 1
 ],
 "averagedad|huawei-mate-x7|china|16/1024": [
-2795.0,
+2796.0,
 1
 ],
 "averagedad|huawei-mate-x7|china|16/512": [
-2600.0,
+2601.0,
 1
 ],
 "averagedad|huawei-mate-x7|china|20/1024": [
@@ -856,19 +856,19 @@
 1
 ],
 "averagedad|huawei-mate-x7|global|16/512": [
-2210.0,
+2211.0,
 1
 ],
 "averagedad|huawei-mate-x8|china|12/256": [
-2470.0,
+2471.0,
 1
 ],
 "averagedad|huawei-mate-x8|china|12/512": [
-2730.0,
+2731.0,
 1
 ],
 "averagedad|huawei-mate-x8|china|16/1024": [
-3316.0,
+3317.0,
 1
 ],
 "averagedad|huawei-mate-x8|china|16/512": [
@@ -876,19 +876,19 @@
 1
 ],
 "averagedad|huawei-mate-xt-2-ultimate-design|china|16/1024": [
-5072.0,
+5073.0,
 1
 ],
 "averagedad|huawei-mate-xt-2-ultimate-design|china|16/2048": [
-6827.0,
+6829.0,
 1
 ],
 "averagedad|huawei-mate-xt-2-ultimate-design|china|16/256": [
-4226.0,
+4227.0,
 1
 ],
 "averagedad|huawei-mate-xt-2-ultimate-design|china|16/512": [
-4681.0,
+4683.0,
 1
 ],
 "averagedad|huawei-pura-80-ultra|china|16/1024": [
@@ -948,15 +948,15 @@
 1
 ],
 "averagedad|huawei-pura-x-max|china|12/256": [
-1885.0,
+1886.0,
 1
 ],
 "averagedad|huawei-pura-x-max|china|16/1024": [
-2340.0,
+2341.0,
 1
 ],
 "averagedad|huawei-pura-x-max|china|16/512": [
-2145.0,
+2146.0,
 1
 ],
 "averagedad|huawei-pura-x-view|china|12/1024": [
@@ -1016,11 +1016,11 @@
 1
 ],
 "averagedad|oppo-find-n6|china|16/1024": [
-1885.0,
+1886.0,
 1
 ],
 "averagedad|oppo-find-n6|global|16/512": [
-1820.0,
+1821.0,
 1
 ],
 "averagedad|oppo-find-x10-e|china|12/256": [
@@ -1096,7 +1096,7 @@
 1
 ],
 "averagedad|oppo-find-x9-ultra|china|base": [
-2340.0,
+2341.0,
 1
 ],
 "averagedad|oppo-find-x9-ultra|global|12/512": [
@@ -1140,19 +1140,19 @@
 1
 ],
 "averagedad|samsung-galaxy-z-fold-8-ultra|china|12/512": [
-2405.0,
+2406.0,
 1
 ],
 "averagedad|samsung-galaxy-z-fold-8-ultra|china|16/1024": [
-2665.0,
+2666.0,
 1
 ],
 "averagedad|samsung-galaxy-z-fold-8|china|12/512": [
-2106.0,
+2107.0,
 1
 ],
 "averagedad|samsung-galaxy-z-fold-8|china|16/1024": [
-2405.0,
+2406.0,
 1
 ],
 "averagedad|sony-xperia-1-viii|china|12/256": [
@@ -1176,7 +1176,7 @@
 1
 ],
 "averagedad|vivo-x-fold-6|global|12/512": [
-2015.0,
+2016.0,
 1
 ],
 "averagedad|vivo-x300-fe|global|12/256": [
@@ -1224,7 +1224,7 @@
 1
 ],
 "averagedad|vivo-x500-pro-max|china|16/1024": [
-2340.0,
+2341.0,
 1
 ],
 "averagedad|vivo-x500-pro-max|china|16/512": [
@@ -1300,7 +1300,7 @@
 1
 ],
 "averagedad|xiaomi-17-ultra-leica-edition|global|16/1024": [
-1950.0,
+1951.0,
 1
 ],
 "averagedad|xiaomi-17-ultra|china|12/512": [
@@ -1332,19 +1332,19 @@
 1
 ],
 "averagedad|xiaomi-18-fold|china|12/256": [
-1820.0,
+1821.0,
 1
 ],
 "averagedad|xiaomi-18-fold|china|12/512": [
-1950.0,
+1951.0,
 1
 ],
 "averagedad|xiaomi-18-fold|china|16/1024": [
-2405.0,
+2406.0,
 1
 ],
 "averagedad|xiaomi-18-fold|china|16/512": [
-2080.0,
+2081.0,
 1
 ],
 "averagedad|xiaomi-18-pro-max|china|12/256": [
@@ -1372,7 +1372,7 @@
 1
 ],
 "averagedad|xiaomi-18-pro-max|global|16/1024": [
-1950.0,
+1951.0,
 1
 ],
 "averagedad|xiaomi-18-pro|china|12/256": [

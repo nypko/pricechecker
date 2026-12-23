@@ -99,7 +99,7 @@ def sitemap_pages(store: str, cfg: dict, prefixes: set[str]) -> dict[str, str]:
     change, kept in data/<store>_sitemap.json. If it can't be read, the last list is used."""
     f = Path(f"data/{store}_sitemap.json")
     saved = json.loads(f.read_text()) if f.exists() else {}
-    key = hashlib.sha1("\n".join(sorted(prefixes)).encode()).hexdigest()[:12]
+    key = hashlib.sha1("\n".join(sorted(prefixes)).encode(), usedforsecurity=False).hexdigest()[:12]   # a cache key, not a secret
     if saved.get("key") == key and datetime.now(UTC) - datetime.fromisoformat(saved["fetched"]) < SITEMAP_TTL:
         return saved["urls"]
     try:

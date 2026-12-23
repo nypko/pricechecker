@@ -63,10 +63,30 @@ for (const [referer, want] of [["https://evil.example/x?y", "https://doorprice.a
                                ["//evil.example/p", "https://doorprice.app/#report-error"],
                                ["not a url at all", "https://doorprice.app/#report-error"],
                                ["javascript:alert(1)", "https://doorprice.app/#report-error"],
-                               ["", "https://doorprice.app/#report-error"]]) {
+                               ["", "https://doorprice.app/#report-error"],
+                               // a path on this site that starts with // or /\ is not read as another host
+                               ["https://doorprice.app//evil.example/x", "https://doorprice.app/evil.example/x#report-error"],
+                               ["https://doorprice.app/\\evil.example/x", "https://doorprice.app/evil.example/x#report-error"]]) {
   const res = await onRequestPost({ request: form({ ...good, country: "QQ" }, { referer }), env: { REPORTS: kv() } });
   assert.equal(res.status, 303);
   assert.equal(res.headers.get("location"), want, referer);
+}
+
+// only doorprice.app takes reports: Cloudflare's rate limit rule covers that zone, not the pages.dev addresses that
+// serve the same functions (REPORT_HOSTS can name other hosts, e.g. for a test deployment)
+for (const host of ["pricechecker-87q.pages.dev", "testing.pricechecker-87q.pages.dev", "abc123.pricechecker-87q.pages.dev"]) {
+  const e = { REPORTS: kv() };
+  const res = await onRequestPost({ request: new Request(`https://${host}/api/report`, { method: "POST", body: JSON.stringify(good),
+    headers: { "content-type": "application/json" } }), env: e });
+  assert.equal(res.status, 404, host);
+  assert.equal(e.REPORTS.puts.length, 0, host);
+}
+{
+  const e = { REPORTS: kv(), REPORT_HOSTS: "doorprice.app, testing.pricechecker-87q.pages.dev" };
+  const res = await onRequestPost({ request: new Request("https://testing.pricechecker-87q.pages.dev/api/report", { method: "POST",
+    body: JSON.stringify(good), headers: { "content-type": "application/json" } }), env: e });
+  assert.equal(res.status, 200);
+  assert.equal(e.REPORTS.puts.length, 1);
 }
 
 // the allowlist is what the form offers

@@ -116,7 +116,9 @@ Two sources, each reviewed by hand before it counts (`pricechecker/buyer_reports
 - **The form on each phone page** (`functions/api/report.js`, deployed with the site). In Cloudflare: Workers & Pages →
   KV → create a namespace (e.g. `doorprice-reports`); pricechecker → Settings → Bindings → add KV namespace binding
   `REPORTS`; Settings → Variables and secrets → add secret `REPORTS_ADMIN_KEY` (any long random string). Add the same
-  value as the GitHub secret `REPORTS_ADMIN_KEY`.
+  value as the GitHub secret `REPORTS_ADMIN_KEY`. The form takes reports on doorprice.app only (Cloudflare's rate limit
+  covers that domain, not the pages.dev addresses); to try it on another host, add the variable `REPORT_HOSTS`, e.g.
+  `doorprice.app,testing.pricechecker-87q.pages.dev`, to that deployment.
 
 New reports land in one GitHub issue, "Buyer reports to review". Open the links, then:
 

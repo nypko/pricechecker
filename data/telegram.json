@@ -6,7 +6,7 @@
   },
   "apple-iphone-18-pro-max": {
    "left": "",
-   "ref": 1523.95
+   "ref": 1529.95
   },
   "apple-iphone-duo": {
    "left": "",
@@ -14,7 +14,7 @@
   },
   "google-pixel-10-pro": {
    "left": "",
-   "ref": 730.95
+   "ref": 750.95
   },
   "google-pixel-10-pro-xl": {
    "left": "",
@@ -390,7 +390,7 @@
   },
   "samsung-galaxy-s26-plus": {
    "left": "",
-   "ref": 961.95
+   "ref": 967.95
   },
   "samsung-galaxy-s26-ultra": {
    "left": "",
@@ -501,5 +501,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-24T03:02:13Z"
+ "updated": "2026-12-24T11:06:45Z"
 }

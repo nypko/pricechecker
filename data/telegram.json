@@ -110,7 +110,7 @@
   },
   "huawei-mate-xt-2-ultimate-design": {
    "left": "",
-   "ref": 3868.13
+   "ref": 3751.17
   },
   "huawei-pura-80-ultra": {
    "left": "",
@@ -362,6 +362,12 @@
     "eur": 2234.22,
     "slug": "huawei-mate-x8",
     "was": 2340.13
+   },
+   {
+    "at": "2026-12-24T18:32:49Z",
+    "eur": 3751.17,
+    "slug": "huawei-mate-xt-2-ultimate-design",
+    "was": 3868.13
    }
   ],
   "realme-gt-8-pro": {
@@ -501,5 +507,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-24T11:06:45Z"
+ "updated": "2026-12-24T18:32:49Z"
 }

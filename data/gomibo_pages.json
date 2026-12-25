@@ -2616,5 +2616,16 @@
 "available": true,
 "ram_mb": 16384
 }
+},
+"https://www.gomibo.de/xiaomi-17/256gb-blau": {
+"lastmod": "",
+"fetched": "2026-12-25T03:14:06+00:00",
+"info": {
+"name": "Xiaomi 17 256GB Blau",
+"price": 784.0,
+"currency": "EUR",
+"available": false,
+"ram_mb": 12288
+}
 }
 }

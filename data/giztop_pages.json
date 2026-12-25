@@ -4402,5 +4402,18 @@
 ]
 ],
 "available": false
+},
+"https://www.giztop.com/oneplus-turbo-7-pro.html": {
+"name": "OnePlus Turbo 7 Pro",
+"lastmod": "2026-12-18T01:20:21+00:00",
+"low": 699.0,
+"fetched": "2026-12-25T08:15:29+00:00",
+"variants": [
+[
+"base",
+699.0
+]
+],
+"available": true
 }
 }

@@ -10994,3 +10994,7 @@ time,store,model_id,edition,storage,price,currency,available
 2026-12-25T08:30:29Z,averagedad,huawei-pura-80-ultra,global,16/512,1501.0,USD,1
 2026-12-25T08:30:29Z,averagedad,huawei-pura-80-ultra,china,16/1024,1632.0,USD,1
 2026-12-25T08:30:29Z,giztop,oneplus-turbo-7-pro,china,base,699.0,USD,1
+2026-12-25T09:00:34Z,giztop,oneplus-turbo-7-pro,china,12/256,699.0,USD,1
+2026-12-25T09:00:34Z,giztop,oneplus-turbo-7-pro,china,12/512,799.0,USD,1
+2026-12-25T09:00:34Z,giztop,oneplus-turbo-7-pro,china,16/512,899.0,USD,1
+2026-12-25T09:00:34Z,giztop,xiaomi-17-ultra-leica-edition,china,16/1024,1349.0,USD,1

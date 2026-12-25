@@ -38,6 +38,16 @@ def test_drop_ignores_sold_out_and_old_changes():
     assert derive.listing_drops(rows, RATES, NOW) == []
 
 
+def test_drop_ignores_prices_from_before_a_reread(monkeypatch):
+    monkeypatch.setattr(derive, "REREAD_FROM", {("s", "m", "china", "12/256"): "2026-10-10T00:00:00Z"})
+    rows = [row("2026-10-01T00:00:00Z", 1000), row("2026-10-10T00:00:00Z", 900)]
+    assert derive.listing_drops(rows, RATES, NOW) == []
+    (d,) = derive.listing_drops(rows + [row("2026-10-26T00:00:00Z", 800)], RATES, NOW)   # a later cut still counts
+    assert d["then"] == 900 and d["now"] == 800
+    other = [{**r, "storage": "16/512"} for r in rows]                                   # other sizes are not affected
+    assert len(derive.listing_drops(other, RATES, datetime(2026, 10, 12, tzinfo=UTC))) == 1
+
+
 def test_drop_converts_to_eur():
     rows = [row("2026-10-01T00:00:00Z", 1100, cur="USD"), row("2026-10-26T00:00:00Z", 1000, cur="USD")]
     (d,) = derive.listing_drops(rows, RATES, NOW)

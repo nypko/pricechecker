@@ -6,6 +6,11 @@ from .pricing import Settings, cost, unknowns
 
 MIN_PCT, MIN_EUR = 3, 20      # a "real" drop; the same rule as telegram.MIN_PCT / MIN_EUR
 OLDER_DAYS = 30               # how far back the Drops page looks for earlier drops in a week with none
+# Listings whose price could not be read for a while: {(store, model, edition, storage): first good reading}. Rows before
+# it stay in the history but are no base for a drop, since the day the price really changed is unknown.
+REREAD_FROM = {
+    ("giztop", "xiaomi-17-ultra-leica-edition", "china", "16/1024"): "2026-12-25T09:00:34Z",   # not read since October
+}
 _EU = Settings("EU", "", "card", "eur")
 
 
@@ -72,10 +77,12 @@ def listing_days(rows: list[dict], model_id: str) -> dict[tuple[str, str, str], 
 
 def listing_drops(rows: list[dict], rates: dict, now: datetime, window_days: int = 7) -> list[dict]:
     """The same store listing, its price `window_days` ago vs now. A listing with no price from then (a store
-    joining the site) is not a drop. real: at least 3% and EUR 20 below."""
+    joining the site) is not a drop, nor is a change from before its REREAD_FROM. real: at least 3% and EUR 20 below."""
     hist: dict[tuple, list[dict]] = {}
     for r in rows:
-        hist.setdefault((r["store"], r["model_id"], r["edition"], r["storage"]), []).append(r)
+        k = (r["store"], r["model_id"], r["edition"], r["storage"])
+        if r["time"] >= REREAD_FROM.get(k, ""):
+            hist.setdefault(k, []).append(r)
     cutoff = now - timedelta(days=window_days)
     out = []
     for (store, model, edition, storage), h in hist.items():

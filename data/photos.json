@@ -367,6 +367,14 @@
   "src_sha256": "ccc39ff69bb1f7c1b86d7df8e38424530ad5b4a67031f66dce7f2f6bbe9d169c",
   "url": "https://www.oneplus.com/content/dam/oneplus/2026/cn/launch/oneplus-16/assets/images-kv-phones-1-32ca0d.png.webp"
  },
+ "oneplus-turbo-7-pro": {
+  "files": {
+   "m": "e19961145c",
+   "s": "9a4644a8ac"
+  },
+  "src_sha256": "5880313349bb18877f1bf4560872cd79de4279a1f111000e663d5f5de2c77e11",
+  "url": "https://www.oneplus.com/content/dam/oneplus/2026/cn/oneplus-turbo-7-series/specs/oneplus-turbo-7-pro/1080-1080-purple.png"
+ },
  "oppo-find-n5": {
   "files": {
    "m": "2565039333",

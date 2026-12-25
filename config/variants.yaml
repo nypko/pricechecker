@@ -60,3 +60,5 @@ huawei-mate-90-air:   # added 2026-12-11
   china: {made: [12/256, 12/512], source: "https://consumer.huawei.com/cn/phones/mate90-air/specs/"}
 motorola-signature-27:   # added 2026-12-11
   global: {made: [12/512], source: "https://www.motorola.com/gb/en/p/phones/motorola-signature/motorola-signature-27/pmipmka46mm"}
+oneplus-turbo-7-pro:   # added 2026-12-25
+  china: {made: [12/256, 16/256, 12/512, 16/512], source: "https://www.oneplus.com/cn/turbo-7-pro/specs"}

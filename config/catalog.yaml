@@ -117,6 +117,9 @@ phones:
   - {id: xiaomi-17-max, edition: china, name: "Xiaomi 17 Max", announced: 2026-05-28}
   # added 2026-10-21 (announced dates from GSMArena's spec pages, checked that day): base models of tracked lines,
   # foldables and specials, flagship sub-brands (iQOO, Realme, Redmi) and the Xiaomi 17T pair
+  # added 2026-12-25 on the owner's request: a gaming phone a tier below the flagships (Snapdragon 8 Gen 5), launched in
+  # China 17 Dec 2026 (Beebom, Tencent News), model PYP110, China only so far. Giztop lists it.
+  - {id: oneplus-turbo-7-pro, edition: china, name: "OnePlus Turbo 7 Pro", announced: 2026-12-17}
   - {id: oneplus-15t, edition: china, name: "OnePlus 15T", announced: 2026-03-24}
   - {id: oppo-find-x9, edition: china, name: "Oppo Find X9", announced: 2025-10-16}
   - {id: vivo-x300, edition: china, name: "Vivo X300", announced: 2025-10-13}

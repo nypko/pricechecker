@@ -26,7 +26,7 @@ Prices are shown in USD / EUR / GBP / AUD using **each store's own price in that
 | Type | Used for | How |
 |---|---|---|
 | `shopify` | Wonda Mobile, The Mobile Marvel | public `/products.json`, asked once per currency (`?currency=`). Shopify allows ~1 request/min per IP across all shops, so requests are 2 min apart and a 429 is not retried until the next hour |
-| `magento` | Giztop | walks the phone category (`?p=N`), reads per-variant prices from tracked phones' product pages; store currency rates via its header currency switch, once a day |
+| `magento` | Giztop | walks the phone category (`?p=N`), reads per-variant prices (also memory sizes sold as custom options) from tracked phones' product pages; store currency rates via its header currency switch, once a day |
 | `sitemap` | Trading Shenzhen, Gomibo | product sitemap → tracked phones' pages (schema.org), cached by `<lastmod>` or `refresh_hours`. Gomibo: model from the URL, RAM from the page (`ram_pattern`), EU units only (`edition: global`) |
 | `feed` | Trading Shenzhen fallback, if it blocks scripts again | an affiliate product feed URL (CSV or XML) – ask your affiliate contact |
 | `official_api` | Amazon, AliExpress | API credentials (placeholders; client not written yet) |

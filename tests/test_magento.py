@@ -82,3 +82,31 @@ def test_a_failed_sitemap_falls_back_to_the_pages_read_before(monkeypatch, tmp_p
     broken = {k: v for k, v in PAGES.items() if "sitemap" not in k}
     offers, asked = run(monkeypatch, tmp_path, broken)   # unexpected request -> AssertionError inside get -> warning
     assert {o.model_id for o in offers} >= {"huawei-mate-x8", "oppo-find-x9-ultra"}
+
+
+def options_page(name, price, groups):
+    """A simple product whose memory sizes are custom options: each adds an amount to the page's price."""
+    cfg = {str(g): {str(g * 100 + n): {"prices": {"oldPrice": {"amount": str(add)}, "finalPrice": {"amount": add}}, "type": "fixed", "name": label}
+                    for n, (label, add) in enumerate(opts)} for g, opts in enumerate(groups, 1)}
+    return page(name, price) + '<script type="text/x-magento-init">{"#product_addtocart_form":{"priceOptions":{"optionConfig":' + json.dumps(cfg) + ',"controlContainer":".field"}}}</script>'
+
+
+def test_memory_sizes_sold_as_custom_options_get_their_own_prices(monkeypatch, tmp_path):
+    # Giztop's OnePlus Turbo 7 Pro and Xiaomi 17 Ultra Leica pages, 2026-12-25
+    url = "https://gz.example/huawei-mate-x8.html"
+    p = options_page("Huawei Mate X8", 699, [[("Grey", 0), ("Purple", 0)], [("12GB-256GB", 0), ("12GB-512GB", 100), ("16GB-1TB", 200)]])
+    offers, _ = run(monkeypatch, tmp_path, {**PAGES, url: p})
+    assert {o.storage: o.price for o in offers if o.model_id == "huawei-mate-x8"} == {"12/256": 699, "12/512": 799, "16/1024": 899}
+
+
+def test_options_without_a_memory_size_leave_the_page_price():
+    assert magento.option_variants(options_page("X", 699, [[("Grey", 0), ("Case", 20)]]), 699) is None
+    assert magento.option_variants(page("X", 699), 699) is None
+    assert magento.option_variants(options_page("X", 699, [[("12GB-256GB", 0)]]), None) is None
+    assert magento.option_variants('"optionConfig":{broken', 699) is None
+    assert magento.option_variants('"optionConfig":[]', 699) is None
+
+
+def test_a_memory_group_with_an_unreadable_size_or_price_is_not_half_read():
+    assert magento.option_variants(options_page("X", 699, [[("12GB-256GB", 0), ("Top version", 200)]]), 699) is None
+    assert magento.option_variants(options_page("X", 699, [[("12GB-256GB", 0), ("16GB-512GB", None)]]), 699) is None

@@ -138,6 +138,24 @@ def variants(page: str) -> list[tuple[str, float]] | None:
             for pid, p in cfg["optionPrices"].items()]
 
 
+def option_variants(page: str, price: float | None) -> list[tuple[str, float]] | None:
+    """[(storage, price)] when the memory sizes are custom options of a simple product: each adds its amount to the page's
+    price ("12GB-512GB" + $100). None without such options, or when a size or amount can't be read: the page's price then
+    stands alone, as "RAM/storage not listed", rather than some sizes missing."""
+    m = re.search(r'"optionConfig":\s*', page)
+    if not m or not price:
+        return None
+    try:
+        groups = json.JSONDecoder().raw_decode(page, m.end())[0]
+        for group in groups.values() if isinstance(groups, dict) else []:
+            sizes = [(storage_of(o.get("name")), o["prices"]["finalPrice"]["amount"]) for o in group.values()] if isinstance(group, dict) else []
+            if any(s != "base" for s, _ in sizes):
+                return None if any(s == "base" for s, _ in sizes) else [(s, round(price + float(add), 2)) for s, add in sizes]
+    except (ValueError, KeyError, TypeError, AttributeError):   # not the layout we know
+        pass
+    return None
+
+
 def fetch(store: str, cfg: dict, catalog: list[dict]) -> list[Offer]:
     base = cfg["base_url"].rstrip("/")
     tracked = {p["id"] for p in catalog}
@@ -198,7 +216,7 @@ def fetch(store: str, cfg: dict, catalog: list[dict]) -> list[Offer]:
                                     "fetched": now.isoformat(timespec="seconds")}
                 mid, fixed = phone(name)
                 if mid:   # only tracked phones' variants are kept; other pages are just remembered by title
-                    hit["variants"] = variants(page) or [(fixed or storage_of(split_title(name)[0]), info.get("price", low))]
+                    hit["variants"] = variants(page) or option_variants(page, info.get("price")) or [(fixed or storage_of(split_title(name)[0]), info.get("price", low))]
                     hit["available"] = 'class="stock unavailable"' not in page and info.get("available", True)
         keep.add(url)
         mid, fixed = phone(hit["name"])

@@ -3,9 +3,9 @@
   "currency": "USD",
   "rates": {
    "USD": 1.0,
-   "EUR": 0.941589,
-   "GBP": 0.78793,
-   "AUD": 1.56
+   "EUR": 0.940985,
+   "GBP": 0.787538,
+   "AUD": 1.552
   },
   "checked": [
    "USD",
@@ -14,16 +14,16 @@
    "GBP",
    "AUD"
   ],
-  "fetched": "2026-12-20T02:04:34+00:00"
+  "fetched": "2026-12-27T07:28:56+00:00"
  },
  "https://www.themobilemarvel.com": {
   "currency": "HKD",
   "rates": {
    "HKD": 1.0,
-   "USD": 0.1301775,
-   "EUR": 0.12202566,
-   "GBP": 0.101928192,
-   "AUD": 0.20143572
+   "USD": 0.13011528,
+   "EUR": 0.12161052,
+   "GBP": 0.101660646,
+   "AUD": 0.19943448
   },
   "checked": [
    "HKD",
@@ -32,7 +32,7 @@
    "GBP",
    "AUD"
   ],
-  "fetched": "2026-12-20T02:15:49+00:00"
+  "fetched": "2026-12-27T07:40:11+00:00"
  },
  "https://www.giztop.com": {
   "currency": "USD",

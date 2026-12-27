@@ -2684,15 +2684,15 @@
 1
 ],
 "gomibo|samsung-galaxy-s26|global|12/256": [
-712.0,
+718.0,
 1
 ],
 "gomibo|samsung-galaxy-s26|global|12/512": [
-851.0,
+846.0,
 1
 ],
 "gomibo|samsung-galaxy-z-flip-8|global|12/256": [
-896.0,
+897.0,
 1
 ],
 "gomibo|samsung-galaxy-z-flip-8|global|12/512": [
@@ -3065,6 +3065,10 @@
 ],
 "mobilemarvel|huawei-pura-x-max|china|16/512": [
 2112.0,
+1
+],
+"mobilemarvel|huawei-pura-x-max|global|12/512": [
+1855.0,
 1
 ],
 "mobilemarvel|huawei-pura-x-view|china|12/1024": [

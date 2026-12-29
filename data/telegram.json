@@ -22,7 +22,7 @@
   },
   "google-pixel-11": {
    "left": "",
-   "ref": 747.95
+   "ref": 724.95
   },
   "google-pixel-11-pro": {
    "left": "",
@@ -82,7 +82,7 @@
   },
   "huawei-mate-90": {
    "left": "import tax",
-   "ref": 948.24
+   "ref": 949.88
   },
   "huawei-mate-90-air": {
    "left": "import tax",
@@ -90,7 +90,7 @@
   },
   "huawei-mate-90-pro": {
    "left": "import tax",
-   "ref": 1174.24
+   "ref": 1176.26
   },
   "huawei-mate-90-pro-max": {
    "left": "",
@@ -106,11 +106,11 @@
   },
   "huawei-mate-x8": {
    "left": "",
-   "ref": 2234.22
+   "ref": 2244.1
   },
   "huawei-mate-xt-2-ultimate-design": {
    "left": "",
-   "ref": 3764.97
+   "ref": 3781.72
   },
   "huawei-pura-80-ultra": {
    "left": "",
@@ -118,15 +118,15 @@
   },
   "huawei-pura-90": {
    "left": "import tax",
-   "ref": 780.63
+   "ref": 781.97
   },
   "huawei-pura-90-plus": {
    "left": "import tax",
-   "ref": 1019.81
+   "ref": 1021.56
   },
   "huawei-pura-90-pro": {
    "left": "import tax",
-   "ref": 882.33
+   "ref": 883.85
   },
   "huawei-pura-90-pro-max": {
    "left": "",
@@ -336,6 +336,12 @@
     "eur": 3751.17,
     "slug": "huawei-mate-xt-2-ultimate-design",
     "was": 3868.13
+   },
+   {
+    "at": "2026-12-29T21:24:21Z",
+    "eur": 724.95,
+    "slug": "google-pixel-11",
+    "was": 747.95
    }
   ],
   "realme-gt-8-pro": {
@@ -448,7 +454,7 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 553.95
+   "ref": 584.95
   },
   "xiaomi-17t-pro": {
    "left": "",
@@ -475,5 +481,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-29T13:03:16Z"
+ "updated": "2026-12-29T21:24:21Z"
 }

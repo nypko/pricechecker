@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1192.95
+   "ref": 1194.95
   },
   "honor-magic-v6": {
    "left": "",
@@ -82,7 +82,7 @@
   },
   "huawei-mate-90": {
    "left": "import tax",
-   "ref": 948.18
+   "ref": 948.24
   },
   "huawei-mate-90-air": {
    "left": "import tax",
@@ -90,7 +90,7 @@
   },
   "huawei-mate-90-pro": {
    "left": "import tax",
-   "ref": 1174.16
+   "ref": 1174.24
   },
   "huawei-mate-90-pro-max": {
    "left": "",
@@ -118,15 +118,15 @@
   },
   "huawei-pura-90": {
    "left": "import tax",
-   "ref": 780.58
+   "ref": 780.63
   },
   "huawei-pura-90-plus": {
    "left": "import tax",
-   "ref": 1019.74
+   "ref": 1019.81
   },
   "huawei-pura-90-pro": {
    "left": "import tax",
-   "ref": 882.27
+   "ref": 882.33
   },
   "huawei-pura-90-pro-max": {
    "left": "",
@@ -493,5 +493,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-28T21:32:16Z"
+ "updated": "2026-12-29T04:03:02Z"
 }

@@ -18,11 +18,11 @@
   },
   "google-pixel-10-pro-xl": {
    "left": "",
-   "ref": 904.95
+   "ref": 850.95
   },
   "google-pixel-11": {
    "left": "",
-   "ref": 724.95
+   "ref": 730.95
   },
   "google-pixel-11-pro": {
    "left": "",
@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1194.95
+   "ref": 1210.95
   },
   "honor-magic-v6": {
    "left": "",
@@ -106,11 +106,11 @@
   },
   "huawei-mate-x8": {
    "left": "",
-   "ref": 2244.1
+   "ref": 2246.06
   },
   "huawei-mate-xt-2-ultimate-design": {
    "left": "",
-   "ref": 3781.72
+   "ref": 3784.66
   },
   "huawei-pura-80-ultra": {
    "left": "",
@@ -336,6 +336,12 @@
     "eur": 797.0,
     "slug": "oneplus-16",
     "was": 1127.13
+   },
+   {
+    "at": "2026-12-30T09:48:17Z",
+    "eur": 850.95,
+    "slug": "google-pixel-10-pro-xl",
+    "was": 904.95
    }
   ],
   "realme-gt-8-pro": {
@@ -448,7 +454,7 @@
   },
   "xiaomi-17t": {
    "left": "",
-   "ref": 584.95
+   "ref": 590.95
   },
   "xiaomi-17t-pro": {
    "left": "",
@@ -475,5 +481,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-30T02:18:27Z"
+ "updated": "2026-12-30T09:48:18Z"
 }

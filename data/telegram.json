@@ -182,7 +182,7 @@
   },
   "oneplus-16": {
    "left": "",
-   "ref": 1127.13
+   "ref": 797.0
   },
   "oneplus-turbo-7-pro": {
    "left": "shipping and import tax",
@@ -229,18 +229,6 @@
    "ref": 707.0
   },
   "posted": [
-   {
-    "at": "2026-12-16T01:04:03Z",
-    "eur": 1200.95,
-    "slug": "motorola-razr-70-ultra",
-    "was": 1293.95
-   },
-   {
-    "at": "2026-12-16T01:04:03Z",
-    "eur": 1039.95,
-    "slug": "google-pixel-11-pro-xl",
-    "was": 1074.95
-   },
    {
     "at": "2026-12-18T01:49:37Z",
     "eur": 1143.95,
@@ -342,6 +330,12 @@
     "eur": 724.95,
     "slug": "google-pixel-11",
     "was": 747.95
+   },
+   {
+    "at": "2026-12-30T02:18:27Z",
+    "eur": 797.0,
+    "slug": "oneplus-16",
+    "was": 1127.13
    }
   ],
   "realme-gt-8-pro": {
@@ -461,8 +455,8 @@
    "ref": 728.95
   },
   "xiaomi-18": {
-   "left": "shipping and import tax",
-   "ref": 820.07
+   "left": "",
+   "ref": 737.0
   },
   "xiaomi-18-fold": {
    "left": "",
@@ -481,5 +475,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-29T21:24:21Z"
+ "updated": "2026-12-30T02:18:27Z"
 }

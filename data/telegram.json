@@ -62,11 +62,11 @@
   },
   "honor-magic-v6": {
    "left": "",
-   "ref": 1469.13
+   "ref": 1477.11
   },
   "honor-robot-phone": {
    "left": "",
-   "ref": 1787.13
+   "ref": 1796.59
   },
   "huawei-mate-80": {
    "left": "import tax",
@@ -78,7 +78,7 @@
   },
   "huawei-mate-80-pro-max": {
    "left": "",
-   "ref": 1210.13
+   "ref": 1216.43
   },
   "huawei-mate-90": {
    "left": "import tax",
@@ -86,7 +86,7 @@
   },
   "huawei-mate-90-air": {
    "left": "import tax",
-   "ref": 1016.77
+   "ref": 1017.89
   },
   "huawei-mate-90-pro": {
    "left": "import tax",
@@ -94,27 +94,27 @@
   },
   "huawei-mate-90-pro-max": {
    "left": "",
-   "ref": 1681.13
+   "ref": 1689.77
   },
   "huawei-mate-90-rs": {
    "left": "",
-   "ref": 2295.13
+   "ref": 2306.19
   },
   "huawei-mate-x7": {
    "left": "",
-   "ref": 2019.13
+   "ref": 2028.85
   },
   "huawei-mate-x8": {
    "left": "",
-   "ref": 2253.27
+   "ref": 2352.25
   },
   "huawei-mate-xt-2-ultimate-design": {
    "left": "",
-   "ref": 3796.77
+   "ref": 3886.93
   },
   "huawei-pura-80-ultra": {
    "left": "",
-   "ref": 1445.13
+   "ref": 1452.61
   },
   "huawei-pura-90": {
    "left": "import tax",
@@ -130,15 +130,15 @@
   },
   "huawei-pura-90-pro-max": {
    "left": "",
-   "ref": 1140.13
+   "ref": 1145.87
   },
   "huawei-pura-90s-pro": {
    "left": "",
-   "ref": 964.13
+   "ref": 969.47
   },
   "huawei-pura-90s-pro-max": {
    "left": "",
-   "ref": 1114.13
+   "ref": 1120.39
   },
   "huawei-pura-x-max": {
    "left": "",
@@ -146,7 +146,7 @@
   },
   "huawei-pura-x-view": {
    "left": "",
-   "ref": 1140.13
+   "ref": 1145.87
   },
   "iqoo-15": {
    "left": "",
@@ -170,7 +170,7 @@
   },
   "motorola-signature-27": {
    "left": "",
-   "ref": 1681.93
+   "ref": 1686.83
   },
   "oneplus-15": {
    "left": "",
@@ -202,7 +202,7 @@
   },
   "oppo-find-x10-e": {
    "left": "import tax",
-   "ref": 882.79
+   "ref": 882.87
   },
   "oppo-find-x10-pro-max": {
    "left": "",
@@ -222,7 +222,7 @@
   },
   "oppo-find-x9s": {
    "left": "",
-   "ref": 1057.13
+   "ref": 1062.57
   },
   "oppo-find-x9s-pro": {
    "left": "",
@@ -356,7 +356,7 @@
   },
   "redmagic-12-pro-plus": {
    "left": "",
-   "ref": 1231.13
+   "ref": 1237.01
   },
   "redmi-k100-pro": {
    "left": "",
@@ -396,7 +396,7 @@
   },
   "sony-xperia-1-viii": {
    "left": "",
-   "ref": 1533.13
+   "ref": 1540.81
   },
   "vivo-x-fold-6": {
    "left": "",
@@ -408,7 +408,7 @@
   },
   "vivo-x300-fe": {
    "left": "",
-   "ref": 1036.13
+   "ref": 1041.99
   },
   "vivo-x300-pro": {
    "left": "",
@@ -484,8 +484,8 @@
   },
   "xiaomi-mix-flip-2": {
    "left": "",
-   "ref": 938.13
+   "ref": 943.01
   }
  },
- "updated": "2026-12-31T16:04:59Z"
+ "updated": "2026-12-31T22:13:51Z"
 }

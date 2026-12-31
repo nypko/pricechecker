@@ -58,7 +58,7 @@
   },
   "honor-magic-v5": {
    "left": "",
-   "ref": 1210.95
+   "ref": 1227.95
   },
   "honor-magic-v6": {
    "left": "",
@@ -86,7 +86,7 @@
   },
   "huawei-mate-90-air": {
    "left": "import tax",
-   "ref": 1015.74
+   "ref": 1016.77
   },
   "huawei-mate-90-pro": {
    "left": "import tax",
@@ -106,11 +106,11 @@
   },
   "huawei-mate-x8": {
    "left": "",
-   "ref": 2249.3
+   "ref": 2253.27
   },
   "huawei-mate-xt-2-ultimate-design": {
    "left": "",
-   "ref": 3790.84
+   "ref": 3796.77
   },
   "huawei-pura-80-ultra": {
    "left": "",
@@ -170,7 +170,7 @@
   },
   "motorola-signature-27": {
    "left": "",
-   "ref": 1900.95
+   "ref": 1681.93
   },
   "oneplus-15": {
    "left": "",
@@ -202,7 +202,7 @@
   },
   "oppo-find-x10-e": {
    "left": "import tax",
-   "ref": 880.92
+   "ref": 882.79
   },
   "oppo-find-x10-pro-max": {
    "left": "",
@@ -342,11 +342,17 @@
     "eur": 850.95,
     "slug": "google-pixel-10-pro-xl",
     "was": 904.95
+   },
+   {
+    "at": "2026-12-31T16:04:58Z",
+    "eur": 1681.93,
+    "slug": "motorola-signature-27",
+    "was": 1900.95
    }
   ],
   "realme-gt-8-pro": {
    "left": "",
-   "ref": 717.95
+   "ref": 775.95
   },
   "redmagic-12-pro-plus": {
    "left": "",
@@ -481,5 +487,5 @@
    "ref": 938.13
   }
  },
- "updated": "2026-12-31T07:10:27Z"
+ "updated": "2026-12-31T16:04:59Z"
 }

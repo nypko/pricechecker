@@ -2476,15 +2476,15 @@
 1
 ],
 "gomibo|apple-iphone-18-pro-max|global|12/1024": [
-2266.0,
+2272.0,
 1
 ],
 "gomibo|apple-iphone-18-pro-max|global|12/2048": [
-2766.0,
+2760.0,
 1
 ],
 "gomibo|apple-iphone-18-pro-max|global|12/256": [
-1506.0,
+1512.0,
 1
 ],
 "gomibo|apple-iphone-18-pro-max|global|12/512": [
@@ -2492,7 +2492,7 @@
 1
 ],
 "gomibo|apple-iphone-18-pro|global|12/1024": [
-2064.0,
+2070.0,
 1
 ],
 "gomibo|apple-iphone-18-pro|global|12/2048": [
@@ -2500,43 +2500,43 @@
 1
 ],
 "gomibo|apple-iphone-18-pro|global|12/256": [
-1381.0,
+1382.0,
 1
 ],
 "gomibo|apple-iphone-18-pro|global|12/512": [
-1563.0,
+1576.0,
 1
 ],
 "gomibo|apple-iphone-duo|global|12/1024": [
-3038.0,
+3044.0,
 0
 ],
 "gomibo|apple-iphone-duo|global|12/2048": [
-3793.0,
+3799.0,
 0
 ],
 "gomibo|apple-iphone-duo|global|12/256": [
-2293.0,
+2299.0,
 1
 ],
 "gomibo|apple-iphone-duo|global|12/512": [
-2546.0,
+2549.0,
 0
 ],
 "gomibo|google-pixel-10-pro-xl|global|16/256": [
-846.0,
+848.0,
 1
 ],
 "gomibo|google-pixel-10-pro|global|16/128": [
-735.0,
+741.0,
 1
 ],
 "gomibo|google-pixel-11-pro-xl|global|12/256": [
-1043.0,
+1042.0,
 1
 ],
 "gomibo|google-pixel-11-pro-xl|global|16/512": [
-1169.0,
+1167.0,
 0
 ],
 "gomibo|google-pixel-11-pro|global|12/256": [
@@ -2544,19 +2544,19 @@
 1
 ],
 "gomibo|google-pixel-11-pro|global|16/512": [
-1072.0,
+1071.0,
 1
 ],
 "gomibo|google-pixel-11|global|12/256": [
-725.0,
+729.0,
 1
 ],
 "gomibo|google-pixel-11|global|12/512": [
-866.0,
+867.0,
 0
 ],
 "gomibo|honor-magic-8-pro|global|12/512": [
-943.0,
+949.0,
 1
 ],
 "gomibo|honor-magic-8-pro|global|16/1024": [
@@ -2564,19 +2564,19 @@
 0
 ],
 "gomibo|honor-magic-v5|global|16/512": [
-1226.0,
+1224.0,
 1
 ],
 "gomibo|honor-magic-v6|global|16/1024": [
-1670.0,
+1664.0,
 1
 ],
 "gomibo|honor-magic-v6|global|16/512": [
-1501.0,
+1507.0,
 1
 ],
 "gomibo|motorola-razr-70-ultra|global|16/512": [
-1167.0,
+1166.0,
 1
 ],
 "gomibo|motorola-razr-fold|global|16/512": [
@@ -2588,7 +2588,7 @@
 1
 ],
 "gomibo|oneplus-15|global|12/256": [
-1483.0,
+1482.0,
 1
 ],
 "gomibo|oneplus-15|global|16/512": [
@@ -2604,11 +2604,11 @@
 1
 ],
 "gomibo|oppo-find-x10-pro-max|global|12/512": [
-1492.0,
+1483.0,
 1
 ],
 "gomibo|oppo-find-x10-pro-max|global|16/512": [
-1474.0,
+1476.0,
 1
 ],
 "gomibo|oppo-find-x10|global|12/256": [
@@ -2620,15 +2620,15 @@
 1
 ],
 "gomibo|oppo-find-x9-pro|global|16/512": [
-1156.0,
+1179.0,
 1
 ],
 "gomibo|oppo-find-x9-ultra|global|12/512": [
-1454.0,
+1457.0,
 1
 ],
 "gomibo|oppo-find-x9-ultra|global|16/1024": [
-1723.0,
+1729.0,
 1
 ],
 "gomibo|oppo-find-x9s|global|12/512": [
@@ -2640,19 +2640,19 @@
 1
 ],
 "gomibo|realme-gt-8-pro|global|12/256": [
-774.0,
+780.0,
 1
 ],
 "gomibo|realme-gt-8-pro|global|16/512": [
-881.0,
+878.0,
 1
 ],
 "gomibo|redmi-k100-pro-max|global|12/256": [
-768.0,
+774.0,
 1
 ],
 "gomibo|redmi-k100-pro-max|global|16/512": [
-982.0,
+988.0,
 1
 ],
 "gomibo|redmi-k100-pro|global|12/256": [
@@ -2660,31 +2660,31 @@
 1
 ],
 "gomibo|redmi-k100-pro|global|12/512": [
-707.0,
+713.0,
 1
 ],
 "gomibo|samsung-galaxy-s26-plus|global|12/256": [
-960.0,
+966.0,
 1
 ],
 "gomibo|samsung-galaxy-s26-plus|global|12/512": [
-1043.0,
+1049.0,
 1
 ],
 "gomibo|samsung-galaxy-s26-ultra|global|12/256": [
-1062.0,
+1068.0,
 1
 ],
 "gomibo|samsung-galaxy-s26-ultra|global|12/512": [
-1172.0,
+1178.0,
 1
 ],
 "gomibo|samsung-galaxy-s26-ultra|global|16/1024": [
-1542.0,
+1548.0,
 1
 ],
 "gomibo|samsung-galaxy-s26|global|12/128": [
-692.0,
+698.0,
 1
 ],
 "gomibo|samsung-galaxy-s26|global|12/256": [
@@ -2692,23 +2692,23 @@
 1
 ],
 "gomibo|samsung-galaxy-s26|global|12/512": [
-843.0,
+848.0,
 1
 ],
 "gomibo|samsung-galaxy-z-flip-8|global|12/256": [
-897.0,
+903.0,
 1
 ],
 "gomibo|samsung-galaxy-z-flip-8|global|12/512": [
-1045.0,
+1051.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|12/256": [
-1471.0,
+1468.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|12/512": [
-1685.0,
+1701.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|16/1024": [
@@ -2716,39 +2716,39 @@
 0
 ],
 "gomibo|samsung-galaxy-z-fold-8-ultra|global|16/512": [
-1675.0,
+1690.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8|global|12/256": [
-1379.0,
+1385.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8|global|12/512": [
-1523.0,
+1524.0,
 1
 ],
 "gomibo|samsung-galaxy-z-fold-8|global|16/1024": [
-1781.0,
+1787.0,
 1
 ],
 "gomibo|sony-xperia-1-viii|global|12/256": [
-1542.0,
+1547.0,
 1
 ],
 "gomibo|vivo-x-fold-6|global|12/512": [
-1893.0,
+1899.0,
 1
 ],
 "gomibo|vivo-x300-pro|global|16/512": [
-1110.0,
+1108.0,
 1
 ],
 "gomibo|vivo-x300-ultra|global|16/1024": [
-1570.0,
+1576.0,
 1
 ],
 "gomibo|vivo-x300-ultra|global|16/512": [
-1497.0,
+1503.0,
 1
 ],
 "gomibo|vivo-x500-pro-max|global|12/256": [
@@ -2776,7 +2776,7 @@
 0
 ],
 "gomibo|xiaomi-17-ultra|global|16/512": [
-1083.0,
+1089.0,
 1
 ],
 "gomibo|xiaomi-17t-pro|global|12/1024": [
@@ -2784,7 +2784,7 @@
 0
 ],
 "gomibo|xiaomi-17t-pro|global|12/512": [
-719.0,
+725.0,
 1
 ],
 "gomibo|xiaomi-17t|global|12/256": [
@@ -2804,19 +2804,19 @@
 0
 ],
 "gomibo|xiaomi-18-pro-max|global|12/256": [
-1593.0,
+1599.0,
 1
 ],
 "gomibo|xiaomi-18-pro-max|global|12/512": [
-1793.0,
+1799.0,
 1
 ],
 "gomibo|xiaomi-18-pro|global|12/256": [
-1393.0,
+1399.0,
 1
 ],
 "gomibo|xiaomi-18-pro|global|12/512": [
-1593.0,
+1599.0,
 1
 ],
 "mobilemarvel|apple-iphone-duo|china|12/1024": [

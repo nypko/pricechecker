@@ -1,9 +1,9 @@
 {
 "https://www.giztop.com/xiaomi-18-pro-max.html": {
 "name": "Xiaomi 18 Pro Max",
-"lastmod": "2026-12-16T06:45:10+00:00",
+"lastmod": "2026-12-31T12:23:12+00:00",
 "low": 999.0,
-"fetched": "2026-12-31T21:58:22+00:00",
+"fetched": "2027-01-01T02:53:29+00:00",
 "variants": [
 [
 "16/512",
@@ -3658,9 +3658,9 @@
 },
 "https://www.giztop.com/xiaomi-18-pro-global.html": {
 "name": "Xiaomi 18 Pro Global",
-"lastmod": "2026-12-12T14:51:24+00:00",
+"lastmod": "2026-12-31T12:15:21+00:00",
 "low": 1299.0,
-"fetched": "2026-12-31T21:58:22+00:00",
+"fetched": "2027-01-01T02:53:29+00:00",
 "variants": [
 [
 "base",

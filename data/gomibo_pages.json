@@ -2605,5 +2605,16 @@
 "available": false,
 "ram_mb": 16384
 }
+},
+"https://www.gomibo.de/poco-f9-pro/256gb-weiss": {
+"lastmod": "",
+"fetched": "2027-01-01T02:53:29+00:00",
+"info": {
+"name": "POCO F9 Pro 256GB Wei\u00df",
+"price": 629.0,
+"currency": "EUR",
+"available": false,
+"ram_mb": 12288
+}
 }
 }

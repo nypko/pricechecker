@@ -4,8 +4,7 @@ File: id; sources {china|global: {url, checked, lang?}}; key {chip, screen, batt
 groups {<group>: {<field>: value}}; bands {china|global: {lte: [int]|null, nr: [int]|null}} (null = the page publishes no list for that generation: unknown; not both null).
 A value is a string, null (not on the brand's page), {china: str|null, global: str|null} (the two pages disagree)
 or {value: str, from: china|global} (only that page lists the same hardware fact).
-bands_unpublished: [china|global]: versions whose spec page we read and found no band list on (the brand doesn't publish one).
-A version with no `sources` entry or no `bands` entry (and not in bands_unpublished) has not been read yet."""
+A version with no `sources` entry or no `bands` entry has not been read yet."""
 import datetime
 import re
 from functools import lru_cache
@@ -49,14 +48,14 @@ BRAND_HOSTS: dict[str, tuple[str, ...]] = {
     "google": ("google.com",),
     "honor": ("honor.com",),
     "huawei": ("huawei.com",),
-    "motorola": ("motorola.com", "lenovo.com.cn"),   # motorola.com/cn redirects to Lenovo's China shop
+    "motorola": ("motorola.com",),
     "oneplus": ("oneplus.com",),
     "oppo": ("oppo.com",),
     "realme": ("realme.com",),
     "redmagic": ("redmagic.gg", "redmagic.com"),   # Global store (global.redmagic.gg) and China shop (shop.redmagic.com)
     "redmi": ("mi.com", "xiaomi.com"),
-    "samsung": ("samsung.com", "samsung.com.cn"),   # samsung.com/cn redirects to samsung.com.cn
-    "sony": ("sony.com", "sony.co.uk", "sony.com.hk"),   # sony.com.hk: the Asian model (XQ-xx72/74) the stores sell
+    "samsung": ("samsung.com",),
+    "sony": ("sony.com", "sony.co.uk"),
     "vivo": ("vivo.com", "vivo.com.cn"),
     "xiaomi": ("xiaomi.com", "mi.com"),
     "iqoo": ("iqoo.com", "vivo.com", "vivo.com.cn"),
@@ -122,7 +121,7 @@ def validate(sheet: dict, brand: str | None = None) -> list[str]:
     if brand not in BRAND_HOSTS:
         out.append(f"{pid}: not in the catalog (no brand)")
     for k in sheet:
-        if k not in ("id", "sources", "key", "groups", "bands", "bands_unpublished", "photo"):
+        if k not in ("id", "sources", "key", "groups", "bands", "photo"):
             out.append(f"unknown top-level key {k}")
     for ver, s in (sheet.get("sources") or {}).items():
         if ver not in VERSIONS:
@@ -168,24 +167,7 @@ def validate(sheet: dict, brand: str | None = None) -> list[str]:
             else:
                 known = band_table()[kind]
                 out += [f"bands.{ver}.{kind}: band {x} is not in config/bands.yaml" for x in xs if x not in known]
-    unpub = sheet.get("bands_unpublished")
-    if unpub is not None:
-        if not isinstance(unpub, list):
-            out.append("bands_unpublished: list of versions")
-        else:
-            for ver in unpub:
-                if ver not in VERSIONS:
-                    out.append(f"bands_unpublished: {ver} is not china/global")
-                elif ver not in (sheet.get("sources") or {}):
-                    out.append(f"bands_unpublished: {ver} needs a sources entry (the page we read)")
-                elif ver in (sheet.get("bands") or {}):
-                    out.append(f"bands_unpublished: {ver} also has bands")
     return out
-
-
-def bands_unpublished(sheet: dict | None, edition: str) -> bool:
-    """Whether we read this version's spec page and it lists no bands (so they can't be checked, rather than not yet)."""
-    return edition in ((sheet or {}).get("bands_unpublished") or [])
 
 
 @lru_cache(maxsize=1)

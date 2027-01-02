@@ -26,7 +26,7 @@ Prices are shown in USD / EUR / GBP / AUD using **each store's own price in that
 | Type | Used for | How |
 |---|---|---|
 | `shopify` | Wonda Mobile, The Mobile Marvel | public `/products.json`, asked once per currency (`?currency=`). Shopify allows ~1 request/min per IP across all shops, so requests are 2 min apart and a 429 is not retried until the next hour |
-| `magento` | Giztop | walks the phone category (`?p=N`), reads per-variant prices (also memory sizes sold as custom options) from tracked phones' product pages; store currency rates via its header currency switch, once a day |
+| `magento` | Giztop | walks the phone category (`?p=N`), reads per-variant prices from tracked phones' product pages; store currency rates via its header currency switch, once a day |
 | `sitemap` | Trading Shenzhen, Gomibo | product sitemap → tracked phones' pages (schema.org), cached by `<lastmod>` or `refresh_hours`. Gomibo: model from the URL, RAM from the page (`ram_pattern`), EU units only (`edition: global`) |
 | `feed` | Trading Shenzhen fallback, if it blocks scripts again | an affiliate product feed URL (CSV or XML) – ask your affiliate contact |
 | `official_api` | Amazon, AliExpress | API credentials (placeholders; client not written yet) |
@@ -102,7 +102,7 @@ which an affiliate site is. Cloudflare Pages allows commercial use on the free p
 3. GitHub repo → Settings → Secrets and variables → Actions → New repository secret:
    `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (and later `TSZ_FEED_URL`).
    Optional repository *variable* `CF_PAGES_PROJECT` if the name `pricechecker` is taken on pages.dev.
-4. Actions → "Hourly price check" → Run workflow. Create the Pages project once, before the first run (`npm ci --prefix tools/deploy --ignore-scripts`, then `tools/deploy/node_modules/.bin/wrangler pages project create pricechecker --production-branch=main`); the site is at
+4. Actions → "Hourly price check" → Run workflow. The first run creates the Pages project; the site is at
    `https://<project>.pages.dev`. A custom domain can be added in Cloudflare → Workers & Pages → the project → Custom domains.
 
 ## Buyer reports (delivery time and import tax, from real orders)
@@ -116,9 +116,7 @@ Two sources, each reviewed by hand before it counts (`pricechecker/buyer_reports
 - **The form on each phone page** (`functions/api/report.js`, deployed with the site). In Cloudflare: Workers & Pages →
   KV → create a namespace (e.g. `doorprice-reports`); pricechecker → Settings → Bindings → add KV namespace binding
   `REPORTS`; Settings → Variables and secrets → add secret `REPORTS_ADMIN_KEY` (any long random string). Add the same
-  value as the GitHub secret `REPORTS_ADMIN_KEY`. The form takes reports on doorprice.app only (Cloudflare's rate limit
-  covers that domain, not the pages.dev addresses); to try it on another host, add the variable `REPORT_HOSTS`, e.g.
-  `doorprice.app,testing.pricechecker-87q.pages.dev`, to that deployment.
+  value as the GitHub secret `REPORTS_ADMIN_KEY`.
 
 New reports land in one GitHub issue, "Buyer reports to review". Open the links, then:
 

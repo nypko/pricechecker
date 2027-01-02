@@ -1,7 +1,6 @@
 # Phones shown on the site. id + edition must match how the code normalizes store titles
 # (run `python -m pricechecker.run` and check data/untracked.txt for models seen but not listed).
 # also: other names stores use for the same phone (normalized ids), e.g. "Mate 90 RS Ultimate Design" for the Mate 90 RS.
-# no_china: true when the brand sells no China version: every store listing then counts as the Global version.
 # ram: the RAM every unit has (GB), for Shopify listings that give storage only ("256GB" -> 12/256).
 # offers: product page URLs for 'webpage' stores (Giztop, Banggood, Geekbuying). Optional storage: "16/512".
 # Shopify and feed stores are matched automatically by id + edition.
@@ -37,9 +36,6 @@ phones:
   - {id: huawei-mate-90, edition: china, name: "Huawei Mate 90", announced: 2026-09-29}
   - {id: huawei-mate-90-pro, edition: china, name: "Huawei Mate 90 Pro", announced: 2026-09-29}
   - {id: huawei-mate-90-pro-max, edition: china, name: "Huawei Mate 90 Pro Max", announced: 2026-09-29}
-  # added 2026-12-11: the slim Mate 90, launched with the Mate X8 on 24 Nov 2026 (Beebom, gagadget), China only so far.
-  # Average Dad lists it (EU and UK store).
-  - {id: huawei-mate-90-air, edition: china, name: "Huawei Mate 90 Air", announced: 2026-11-24}
   - {id: huawei-pura-80-ultra, edition: global, name: "Huawei Pura 80 Ultra", announced: 2025-06-11}
   - {id: huawei-pura-90-pro, edition: china, name: "Huawei Pura 90 Pro", announced: 2026-04-20}
   - {id: huawei-pura-90-pro-max, edition: china, name: "Huawei Pura 90 Pro Max", announced: 2026-04-20}
@@ -55,9 +51,6 @@ phones:
   - {id: huawei-mate-x8, edition: china, name: "Huawei Mate X8", announced: 2026-11-24}
   - {id: motorola-razr-70-ultra, edition: china, name: "Motorola Razr 70 Ultra", announced: 2026-04-29}
   - {id: motorola-razr-fold, edition: china, name: "Motorola Razr Fold", announced: 2026-01-07}
-  # added 2026-12-11: unveiled 22 Sep 2026 at Snapdragon Summit (motorola.com press release), on sale since November.
-  # Gomibo sells the EU unit, 12/512 only.
-  - {id: motorola-signature-27, edition: global, name: "Motorola Signature 27", announced: 2026-09-22}
   - {id: oneplus-15, edition: global, name: "OnePlus 15", announced: 2025-10-27}
   - {id: oneplus-16, edition: china, name: "OnePlus 16", announced: 2026-10-12}   # China-only launch; stores' Global-ROM units are picked up as they appear
   - {id: oppo-find-n5, edition: global, name: "Oppo Find N5", announced: 2025-02-20}
@@ -74,9 +67,7 @@ phones:
   - {id: oppo-find-x9s-pro, edition: china, name: "Oppo Find X9s Pro", announced: 2026-04-21}
   # added 2026-11-13: Global only, launched with the Find X9 Ultra Global; oppo.com/cn has no Find X9s (China got the
   # Find X9s Pro, a different phone: 6.32", Dimensity 9500). The Mobile Marvel lists it.
-  # no_china (2026-12-13): Giztop's "OPPO Find X9s" has no "Global" in its title, so it read as a China version; its specs
-  # (Dimensity 9500s, 6.59", 7,025 mAh, 80 W) are this phone's, and Oppo's China site still lists no Find X9s.
-  - {id: oppo-find-x9s, edition: global, name: "Oppo Find X9s", announced: 2026-04-21, no_china: true}
+  - {id: oppo-find-x9s, edition: global, name: "Oppo Find X9s", announced: 2026-04-21}
   - {id: samsung-galaxy-s26, edition: china, name: "Samsung Galaxy S26", announced: 2026-02-25}
   - {id: samsung-galaxy-s26-plus, edition: china, name: "Samsung Galaxy S26+", announced: 2026-02-25}
   - {id: samsung-galaxy-s26-ultra, edition: china, name: "Samsung Galaxy S26 Ultra", announced: 2026-02-25}
@@ -111,15 +102,9 @@ phones:
   - {id: xiaomi-18-fold, edition: china, name: "Xiaomi 18 Fold", announced: 2026-09-07}
   - {id: xiaomi-18-pro, edition: china, name: "Xiaomi 18 Pro", announced: 2026-09-23}
   - {id: xiaomi-18-pro-max, edition: china, name: "Xiaomi 18 Pro Max", announced: 2026-09-23}
-  # added 2026-12-11: the base Xiaomi 18, launched on its own on 10 Dec 2026 (mi.com, Gizbot, Longbridge), China only so far
-  # (model M261DB). Giztop lists it.
-  - {id: xiaomi-18, edition: china, name: "Xiaomi 18", announced: 2026-12-10}
   - {id: xiaomi-17-max, edition: china, name: "Xiaomi 17 Max", announced: 2026-05-28}
   # added 2026-10-21 (announced dates from GSMArena's spec pages, checked that day): base models of tracked lines,
   # foldables and specials, flagship sub-brands (iQOO, Realme, Redmi) and the Xiaomi 17T pair
-  # added 2026-12-25 on the owner's request: a gaming phone a tier below the flagships (Snapdragon 8 Gen 5), launched in
-  # China 17 Dec 2026 (Beebom, Tencent News), model PYP110, China only so far. Giztop lists it.
-  - {id: oneplus-turbo-7-pro, edition: china, name: "OnePlus Turbo 7 Pro", announced: 2026-12-17}
   - {id: oneplus-15t, edition: china, name: "OnePlus 15T", announced: 2026-03-24}
   - {id: oppo-find-x9, edition: china, name: "Oppo Find X9", announced: 2025-10-16}
   - {id: vivo-x300, edition: china, name: "Vivo X300", announced: 2025-10-13}

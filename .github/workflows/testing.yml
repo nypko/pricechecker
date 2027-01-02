@@ -38,6 +38,8 @@ jobs:
         env:
           DOORPRICE_ENV: testing
         run: python -m pricechecker.run --build-only --offline
+      - name: Add the design mockups under /mock/
+        run: cp -r mockups build/mock
       - name: Install the deploy tool
         run: npm ci --prefix tools/deploy --ignore-scripts --no-audit --no-fund   # wrangler and its dependencies, locked by hash; no token in this step
       - name: Deploy as the "testing" branch
